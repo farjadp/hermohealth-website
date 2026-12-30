@@ -39,10 +39,34 @@ export const sources: Partial<Record<PageKey, Source[]>> = {
   ],
 };
 
+const linkedin = (id: string) => `https://www.linkedin.com/in/${id}/`;
+
 // Same order as `team.people` in each dictionary.
 export const founders = [
-  { name: "Saeidreza Babaei Ashkezari", photo: "saeidreza-babaei-ashkezari", linkedin: "https://www.linkedin.com/in/saeidreza-babaei-ashkezari-54a1701a6/" },
-  { name: "Dr. Hamid Jalilvand", photo: "hamid-jalilvand", linkedin: "https://www.linkedin.com/in/hamid-jalilvand-ba523667/" },
+  { name: "Saeidreza Babaei Ashkezari", photo: "saeidreza-babaei-ashkezari", linkedin: linkedin("saeidreza-babaei-ashkezari-54a1701a6") },
   { name: "Zahra Sadeghi Aghbash", photo: "zahra-sadeghi-aghbash" },
   { name: "Neda Sahebi Bazaz", photo: "neda-sahebi-bazaz" },
 ];
+
+export const advisor = {
+  name: "Dr. Hamid Jalilvand",
+  photo: "hamid-jalilvand",
+  linkedin: linkedin("hamid-jalilvand-ba523667"),
+  publications: [
+    {
+      title: "Hearing Aid or Tinnitus Masker: Which One Is the Best Treatment for Blast-Induced Tinnitus? The Results of a Long-Term Study on 974 Patients",
+      publisher: "Jalilvand, Pourbakht and Haghani, Audiology & Neurotology, 2015",
+      url: "https://pubmed.ncbi.nlm.nih.gov/25924663/",
+    },
+    {
+      title: "Audiological approach to treatment of blast-induced tinnitus",
+      publisher: "Jalilvand, ENT and Audiology News, 2016",
+      url: "https://www.entandaudiologynews.com/features/audiology-features/post/audiological-approach-to-treatment-of-blast-induced-tinnitus",
+    },
+    {
+      title: "Conceptual cognitive framework for tinnitus",
+      publisher: "Ghodratitoostani et al., with Jalilvand as co-author, Scientific Reports, 2024",
+      url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10965907",
+    },
+  ],
+};

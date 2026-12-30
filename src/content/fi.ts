@@ -231,7 +231,7 @@ const fi: Dict = {
           kind: "sources",
           title: "Lähteet",
           body: [
-            "Nämä julkaisut käsittelevät tinnitusta yleisesti. Yksikään niistä ei arvioi HermoHealthia. Perustajajäsenemme tohtori Hamid Jalilvand on yksi vuoden 2024 artikkelin kirjoittajista."
+            "Nämä julkaisut käsittelevät tinnitusta yleisesti. Yksikään niistä ei arvioi HermoHealthia. Vanhempi neuvonantajamme tohtori Hamid Jalilvand on yksi vuoden 2024 artikkelin kirjoittajista."
           ]
         }
       ],
@@ -381,7 +381,7 @@ const fi: Dict = {
           kind: "text",
           title: "Miksi Suomi",
           body: [
-            "Neljä perustajaa on perustamassa HermoHealthia uudeksi startupiksi Suomeen. Suomi on suunniteltu ensimmäinen markkinamme ja paikka, jossa haluamme validoida työmme.",
+            "Kolme perustajaa on perustamassa HermoHealthia uudeksi startupiksi Suomeen. Suomi on suunniteltu ensimmäinen markkinamme ja paikka, jossa haluamme validoida työmme.",
             "Haluamme oppia suomalaisilta kuulonhuollon ammattilaisilta ja tutkimusorganisaatioilta ennen kuin kasvamme laajemmin."
           ]
         }
@@ -755,8 +755,8 @@ const fi: Dict = {
     notFoundTitle: "Emme löytäneet tätä sivua.",
     notFoundText: "Sivu on voinut siirtyä, tai osoite voi olla puutteellinen.",
     goHome: "Etusivulle",
-    founders: "Ota yhteyttä perustajiin",
-    foundersText: "Tavoitat perustajat suoraan LinkedInissä.",
+    founders: "Ota yhteyttä tiimiin",
+    foundersText: "Tavoitat toimitusjohtajamme ja johtavan tutkijamme suoraan LinkedInissä.",
     emailText: "Voit kirjoittaa meille myös sähköpostitse."
   },
   labels: {
@@ -779,19 +779,26 @@ const fi: Dict = {
   team: {
     eyebrow: "Tiimimme",
     title: "Ihmiset HermoHealthin takana.",
-    description: "Tutustu perustajiin, jotka kehittävät HermoHealthia, ammattilaisten johtaman tinnitushoidon työtilaa.",
-    intro: "Neljä perustajaa, joiden tausta on digitaalisessa terveydessä, lääkinnällisissä laitteissa sekä mielenterveydessä ja hyvinvoinnissa. Jokainen on työskennellyt tässä hankkeessa yli kaksi vuotta.",
+    description: "Tutustu perustajiin ja vanhempaan neuvonantajaan, jotka kehittävät HermoHealthia, ammattilaisten johtaman tinnitushoidon työtilaa.",
+    intro: "Kolme perustajaa, joiden tausta on digitaalisessa terveydessä, lääkinnällisissä laitteissa sekä mielenterveydessä ja hyvinvoinnissa. Heitä ohjaa kokenut audiologian tutkija. Jokainen on työskennellyt tässä hankkeessa yli kaksi vuotta.",
     portrait: "Henkilökuva:",
     linkedin: "LinkedInissä",
     cta: "Tietoa HermoHealthista",
+    advisor: {
+      label: "Tieteellinen neuvonanto",
+      role: "Vanhempi neuvonantaja ja johtava tutkija",
+      bio: [
+        "Audiologi ja tohtori, joka on erikoistunut tinnitukseen ja kuulokojeisiin. Ohjaa HermoHealthin taustalla olevaa tutkimusta.",
+        "Toiminut audiologian apulaisprofessorina Shahid Beheshtin lääketieteellisessä yliopistossa Teheranissa ja työskennellyt 14 vuotta sellaisten veteraanien parissa, joilla on kuulon heikkenemistä ja tinnitusta. Ensimmäinen kirjoittaja pitkäaikaisessa tinnitustutkimuksessa, johon osallistui 974 potilasta."
+      ],
+      publications: "Valikoituja julkaisuja",
+      note: "Nämä julkaisut ovat HermoHealthista riippumattomia, eivätkä ne arvioi sitä.",
+      more: "Lue koko esittely"
+    },
     people: [
       {
         role: "Perustaja ja toimitusjohtaja",
         bio: "Johtaa HermoHealthia. Työskentelee digitaalisen terveyden, etälääketieteen ja lääkinnällisten laitteiden parissa."
-      },
-      {
-        role: "Perustajajäsen, tutkimus ja kehitys",
-        bio: "Johtaa tutkimusta ja kehitystä. Yli 10 vuoden kokemus lääkinnällisistä laitteista, digitaalisesta terveydestä ja etälääketieteestä."
       },
       {
         role: "Perustajajäsen ja markkinointijohtaja",

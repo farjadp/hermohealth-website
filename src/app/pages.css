@@ -86,7 +86,24 @@
 .founder-links b { margin-top: 4px; color: var(--hh-action); }
 .error-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 28px; }
 
+.advisor { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: clamp(28px, 4.5vw, 72px); align-items: start; margin-top: clamp(56px, 6vw, 96px); padding: clamp(24px, 4vw, 60px); border-radius: 18px; background: #0a292e; color: #dbe9e6; scroll-margin-top: 24px; }
+.advisor-full { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+.advisor img { width: 100%; height: auto; border-radius: 14px; }
+.advisor h2 { margin: 0; color: #fff; font-size: clamp(28px, 3vw, 46px); font-weight: 560; }
+.advisor h3 { margin: 38px 0 12px; color: #fff; font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+.advisor p { max-width: 65ch; margin: 0 0 16px; font-size: 18px; }
+.advisor .advisor-label { margin-bottom: 10px; color: #b0e3d4; font-size: 15px; }
+.advisor .advisor-role { margin: 8px 0 22px; color: var(--ice); font-size: 20px; font-weight: 550; }
+.advisor .advisor-note { margin: 18px 0 0; color: #b6d4d1; font-size: 15px; }
+.advisor .text-link, .advisor .source-list a { color: var(--ice); }
+.advisor .source-list li { border-color: #ffffff35; }
+.advisor .source-list li > span { color: #b6d4d1; }
+.advisor :focus-visible { outline-color: var(--ice); }
+.home-advisor { padding-top: clamp(20px, 3vw, 48px); }
+
 @media (max-width: 900px) {
+  .advisor, .advisor-full { grid-template-columns: minmax(0, 1fr); }
+  .advisor img { max-width: 260px; }
   .page-head.with-art { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .page-art { width: min(74%, 300px); margin-inline: auto; }
   .page-section { grid-template-columns: minmax(0, 1fr); gap: 24px; }
@@ -124,7 +141,7 @@
     .page-art g { transform-origin: 200px 200px; }
     :is(.art-research, .art-faq, .art-tinnitus, .art-privacy) g { animation: turn-art linear both; animation-timeline: scroll(); animation-range: 0 900px; }
     .page-photo img { animation: drift-photo linear both; animation-timeline: view(); }
-    :is(.inner-card, .step-list li, .notice, .page-section tbody tr, .founders-contact, .team-list li) { animation: rise-in ease-out both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    :is(.inner-card, .step-list li, .notice, .page-section tbody tr, .founders-contact, .team-list li, .advisor) { animation: rise-in ease-out both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
     .step-list li:not(:last-child)::before { animation: grow-down linear both; animation-timeline: view(); animation-range: entry 60% cover 45%; }
   }
 }

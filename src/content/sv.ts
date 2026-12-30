@@ -231,7 +231,7 @@ const sv: Dict = {
           kind: "sources",
           title: "Källor",
           body: [
-            "Publikationerna beskriver tinnitus i allmänhet. Ingen av dem utvärderar HermoHealth. Vår medgrundare dr Hamid Jalilvand är en av författarna till artikeln från 2024."
+            "Publikationerna beskriver tinnitus i allmänhet. Ingen av dem utvärderar HermoHealth. Vår seniora rådgivare dr Hamid Jalilvand är en av författarna till artikeln från 2024."
           ]
         }
       ],
@@ -381,7 +381,7 @@ const sv: Dict = {
           kind: "text",
           title: "Varför Finland",
           body: [
-            "HermoHealth håller på att startas som ett nytt företag i Finland av fyra medgrundare. Finland är vår tänkta första marknad och platsen där vi vill validera vårt arbete.",
+            "HermoHealth håller på att startas som ett nytt företag i Finland av tre medgrundare. Finland är vår tänkta första marknad och platsen där vi vill validera vårt arbete.",
             "Vi vill lära oss av hörselvårdspersonal och forskningsorganisationer där innan vi växer vidare."
           ]
         }
@@ -755,8 +755,8 @@ const sv: Dict = {
     notFoundTitle: "Vi kunde inte hitta sidan.",
     notFoundText: "Sidan kan ha flyttats eller så är adressen ofullständig.",
     goHome: "Till startsidan",
-    founders: "Kontakta grundarna",
-    foundersText: "Du når grundarna direkt på LinkedIn.",
+    founders: "Kontakta teamet",
+    foundersText: "Du når vår vd och vår ledande forskare direkt på LinkedIn.",
     emailText: "Du kan också mejla oss."
   },
   labels: {
@@ -779,19 +779,26 @@ const sv: Dict = {
   team: {
     eyebrow: "Vårt team",
     title: "Människorna bakom HermoHealth.",
-    description: "Möt grundarna som utvecklar HermoHealth, en arbetsyta för tinnitusvård ledd av vårdgivare.",
-    intro: "Fyra grundare med bakgrund inom digital hälsa, medicinteknik samt psykisk hälsa och välbefinnande. Alla har arbetat med projektet i mer än två år.",
+    description: "Möt grundarna och den seniora rådgivaren som utvecklar HermoHealth, en arbetsyta för tinnitusvård ledd av vårdgivare.",
+    intro: "Tre grundare med bakgrund inom digital hälsa, medicinteknik samt psykisk hälsa och välbefinnande, med vägledning av en erfaren forskare i audiologi. Alla har arbetat med projektet i mer än två år.",
     portrait: "Porträtt av",
     linkedin: "på LinkedIn",
     cta: "Om HermoHealth",
+    advisor: {
+      label: "Vetenskaplig rådgivning",
+      role: "Senior rådgivare och ledande forskare",
+      bio: [
+        "Audiolog med doktorsexamen, specialiserad på tinnitus och hörapparater. Vägleder forskningen bakom HermoHealth.",
+        "Har varit biträdande professor i audiologi vid Shahid Beheshti University of Medical Sciences i Teheran och har arbetat i 14 år med veteraner som har hörselnedsättning och tinnitus. Försteförfattare till en långtidsstudie om tinnitus med 974 patienter."
+      ],
+      publications: "Utvalda publikationer",
+      note: "Publikationerna är oberoende av HermoHealth och utvärderar det inte.",
+      more: "Läs hela profilen"
+    },
     people: [
       {
         role: "Grundare och vd",
         bio: "Leder HermoHealth. Arbetar med digital hälsa, telemedicin och medicinteknik."
-      },
-      {
-        role: "Medgrundare, forskning och utveckling",
-        bio: "Leder forskning och utveckling. Har mer än 10 års erfarenhet av medicinteknik, digital hälsa och telemedicin."
       },
       {
         role: "Medgrundare och marknadschef",

@@ -80,7 +80,7 @@ const pages: Pages = {
         { title: "Support can help", body: "Health authorities describe counselling, cognitive behavioural therapy, hearing aids and sound therapy as options for managing tinnitus." },
         { title: "There is no definitive cure", body: "No medicine is specifically approved for tinnitus. Be careful with products that promise a cure." },
       ] },
-      { kind: "sources", title: "Sources", body: ["These publications describe tinnitus in general. None of them evaluates HermoHealth. Our co-founder Dr. Hamid Jalilvand is one of the authors of the 2024 paper."] },
+      { kind: "sources", title: "Sources", body: ["These publications describe tinnitus in general. None of them evaluates HermoHealth. Our senior advisor Dr. Hamid Jalilvand is one of the authors of the 2024 paper."] },
     ],
     cta: { label: "Discuss research collaboration", href: "/contact#research" },
   },
@@ -134,7 +134,7 @@ const pages: Pages = {
         { title: "Access for everyone", body: "Plain language, readable design and several languages from the start." },
         { title: "Working together", body: "We want to learn from clinicians, researchers and people who live with tinnitus." },
       ] },
-      { kind: "text", title: "Why Finland", body: ["HermoHealth is being set up as a new startup in Finland by four co-founders. Finland is our intended first market and the place where we want to validate our work.", "We aim to learn from hearing-care professionals and research organizations there before we grow further."] },
+      { kind: "text", title: "Why Finland", body: ["HermoHealth is being set up as a new startup in Finland by three co-founders. Finland is our intended first market and the place where we want to validate our work.", "We aim to learn from hearing-care professionals and research organizations there before we grow further."] },
     ],
     cta: { label: "Meet the team", href: "/team" },
   },
@@ -263,16 +263,26 @@ const en = {
     inDevelopment: "Information about a product in development", madeBy: "Website made by", newTab: "opens in a new tab",
     sampleTitle: "Explore a sample record", sampleText: "Switch between visits to see how a clinician could trace a decision back to an earlier conversation. Choose “Show context” to see the reasoning behind each note.",
     notFoundEyebrow: "Page not found", notFoundTitle: "We couldn’t find that page.", notFoundText: "The page may have moved or the address may be incomplete.", goHome: "Go home",
-    founders: "Reach the founders", foundersText: "You can reach the founders directly on LinkedIn.", emailText: "You can also write to us by email.",
+    founders: "Reach the team", foundersText: "You can reach our CEO and our lead researcher directly on LinkedIn.", emailText: "You can also write to us by email.",
   },
   labels: { technology: "Technology", "care-program": "Care program", evidence: "Evidence", clinicians: "For clinicians", patients: "For patients", tinnitus: "About tinnitus", about: "About", team: "Team", research: "Research", roadmap: "Roadmap", faq: "FAQ", contact: "Contact", privacy: "Privacy", legal: "Legal notice", accessibility: "Accessibility" },
   team: {
-    eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders developing HermoHealth, a clinician-led workspace for tinnitus care.",
-    intro: "Four founders with backgrounds in digital health, medical devices, and mental health and wellbeing. Each has worked on this project for more than two years.",
+    eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders and the senior advisor developing HermoHealth, a clinician-led workspace for tinnitus care.",
+    intro: "Three founders with backgrounds in digital health, medical devices, and mental health and wellbeing, guided by a senior researcher in audiology. Each has worked on this project for more than two years.",
     portrait: "Portrait of", linkedin: "on LinkedIn", cta: "About HermoHealth",
+    advisor: {
+      label: "Scientific advice",
+      role: "Senior Advisor and Lead Researcher",
+      bio: [
+        "Audiologist with a doctorate, specialised in tinnitus and hearing aids. Guides the research behind HermoHealth.",
+        "Has been assistant professor of audiology at Shahid Beheshti University of Medical Sciences in Tehran, and has worked for 14 years with veterans who have hearing loss and tinnitus. First author of a long-term tinnitus study with 974 patients."
+      ],
+      publications: "Selected publications",
+      note: "These publications are independent of HermoHealth and do not evaluate it.",
+      more: "Read the full profile"
+    },
     people: [
       { role: "Founder and Chief Executive Officer", bio: "Leads HermoHealth. Works in digital health, telemedicine and medical devices." },
-      { role: "Co-founder, Research and Development", bio: "Leads research and development. Has more than 10 years of experience in medical devices, digital health and telemedicine." },
       { role: "Co-founder and Chief Marketing Officer", bio: "Leads marketing. Has 3 to 5 years of experience in mental health and wellbeing." },
       { role: "Co-founder and Chief Operating Officer", bio: "Leads operations. Has more than 10 years of experience in digital health, telemedicine and medical devices." },
     ],

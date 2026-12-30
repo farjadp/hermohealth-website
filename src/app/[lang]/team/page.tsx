@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { AdvisorPanel } from "@/components/advisor-panel";
 import { getDict } from "@/content";
 import { founders } from "@/content/links";
 import { href } from "@/lib/i18n";
@@ -37,6 +38,7 @@ export default async function Team({ params }: Props) {
           </li>
         ))}
       </ul>
+      <AdvisorPanel lang={lang} full />
       <div className="inner-cta">
         <Link className="button button-primary" href={href(lang, "/about")}>{team.cta} <span aria-hidden="true">→</span></Link>
       </div>

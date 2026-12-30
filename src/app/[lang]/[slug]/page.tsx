@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AdvisorPanel } from "@/components/advisor-panel";
 import { PageArt } from "@/components/page-art";
 import { PageSection } from "@/components/page-section";
 import { Workspace } from "@/components/visit-notes";
 import { SoundField } from "@/components/visuals";
 import { getDict } from "@/content";
-import { founders, sources } from "@/content/links";
+import { advisor, founders, sources } from "@/content/links";
 import { pageKeys, type PageKey } from "@/content/types";
 import { href } from "@/lib/i18n";
 import { contactEmail, pageMetadata } from "@/lib/site";
@@ -24,6 +25,8 @@ const photos: Partial<Record<PageKey, string>> = {
   clinicians: "conversation",
   "care-program": "portrait",
 };
+
+const withAdvisor: PageKey[] = ["about", "evidence", "research", "clinicians"];
 
 export const generateStaticParams = () => pageKeys.map((slug) => ({ slug }));
 
@@ -66,12 +69,12 @@ export default async function InfoPage({ params }: Props) {
           <h2>{t.common.founders}</h2>
           <p>{t.common.foundersText}</p>
           <div className="founder-links">
-            {founders.map((person, i) => person.linkedin && (
+            {[{ ...founders[0], role: t.team.people[0].role }, { ...advisor, role: t.team.advisor.role }].map((person) => (
               <a key={person.name} href={person.linkedin} target="_blank" rel="noopener noreferrer">
                 <Image src={`/images/team/${person.photo}.webp`} alt="" width={72} height={72} />
                 <span>
                   <strong>{person.name}</strong>
-                  {t.team.people[i].role}
+                  {person.role}
                   <b>LinkedIn <span aria-hidden="true">↗</span><span className="sr-only"> ({t.common.newTab})</span></b>
                 </span>
               </a>
@@ -94,6 +97,7 @@ export default async function InfoPage({ params }: Props) {
       {page.sections.map((section, i) => (
         <PageSection key={i} section={section} sources={sources[slug]} newTab={t.common.newTab} />
       ))}
+      {withAdvisor.includes(slug) && <AdvisorPanel lang={lang} />}
       {page.cta && (
         <div className="inner-cta">
           <Link className="button button-primary" href={href(lang, page.cta.href)}>

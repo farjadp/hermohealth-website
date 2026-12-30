@@ -1,7 +1,7 @@
 import type { Section } from "@/content/types";
-import type { sources as allSources } from "@/content/links";
+import { SourceList, type Source } from "./source-list";
 
-type Props = { section: Section; sources?: NonNullable<(typeof allSources)["evidence"]>; newTab: string };
+type Props = { section: Section; sources?: Source[]; newTab: string };
 
 export function PageSection({ section, sources, newTab }: Props) {
   const { kind, title, body = [], items = [], head = [], rows = [] } = section;
@@ -69,17 +69,7 @@ export function PageSection({ section, sources, newTab }: Props) {
           </table>
         )}
         {kind === "sources" && (
-          <ul className="source-list">
-            {sources?.map((source) => (
-              <li key={source.url}>
-                <a href={source.url} target="_blank" rel="noopener noreferrer">
-                  <span lang="en">{source.title}</span> <span aria-hidden="true">↗</span>
-                  <span className="sr-only"> ({newTab})</span>
-                </a>
-                <span lang="en">{source.publisher}</span>
-              </li>
-            ))}
-          </ul>
+          <SourceList items={sources ?? []} newTab={newTab} />
         )}
       </div>
     </section>

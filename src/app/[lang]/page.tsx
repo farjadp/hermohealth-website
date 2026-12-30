@@ -7,6 +7,7 @@ import { VisitNotes } from "@/components/visit-notes";
 import { ResearchPrint } from "@/components/research-print";
 import "./home.css";
 
+import { AdvisorPanel } from "@/components/advisor-panel";
 import { CarePath } from "@/components/care-path";
 import { EchoDots, NoiseDetail } from "@/components/sound-details";
 import { ReviewDesk } from "@/components/review-desk";
@@ -84,6 +85,9 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
       <ResearchPrint />
+      <div className="shell home-advisor">
+        <AdvisorPanel lang={lang} />
+      </div>
       <section className="questions shell chapter">
         <div className="chapter-label">
           05 / {patients.label}

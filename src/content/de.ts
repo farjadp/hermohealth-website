@@ -231,7 +231,7 @@ const de: Dict = {
           kind: "sources",
           title: "Quellen",
           body: [
-            "Diese Veröffentlichungen beschreiben Tinnitus allgemein. Keine davon bewertet HermoHealth. Unser Mitgründer Dr. Hamid Jalilvand gehört zu den Autoren des Artikels von 2024."
+            "Diese Veröffentlichungen beschreiben Tinnitus allgemein. Keine davon bewertet HermoHealth. Dr. Hamid Jalilvand, Senior-Beratung bei HermoHealth, hat den Artikel von 2024 mitverfasst."
           ]
         }
       ],
@@ -381,7 +381,7 @@ const de: Dict = {
           kind: "text",
           title: "Warum Finnland",
           body: [
-            "HermoHealth wird von vier Mitgründerinnen und Mitgründern als neues Start-up in Finnland aufgebaut. Finnland ist unser geplanter erster Markt und der Ort, an dem wir unsere Arbeit validieren wollen.",
+            "HermoHealth wird von drei Gründungsmitgliedern als neues Start-up in Finnland aufgebaut. Finnland ist unser geplanter erster Markt und der Ort, an dem wir unsere Arbeit validieren wollen.",
             "Wir möchten dort von Fachpersonen der Hörversorgung und von Forschungseinrichtungen lernen, bevor wir weiter wachsen."
           ]
         }
@@ -755,8 +755,8 @@ const de: Dict = {
     notFoundTitle: "Diese Seite haben wir nicht gefunden.",
     notFoundText: "Die Seite wurde vielleicht verschoben oder die Adresse ist unvollständig.",
     goHome: "Zur Startseite",
-    founders: "Die Gründer erreichen",
-    foundersText: "Sie erreichen die Gründer direkt auf LinkedIn.",
+    founders: "Das Team erreichen",
+    foundersText: "Sie erreichen unsere Geschäftsführung und unsere Forschungsleitung direkt auf LinkedIn.",
     emailText: "Sie können uns auch per E-Mail schreiben."
   },
   labels: {
@@ -779,19 +779,26 @@ const de: Dict = {
   team: {
     eyebrow: "Unser Team",
     title: "Die Menschen hinter HermoHealth.",
-    description: "Lernen Sie die Gründerinnen und Gründer kennen, die HermoHealth entwickeln, einen fachlich geleiteten Arbeitsbereich für die Tinnitus-Versorgung.",
-    intro: "Vier Gründungsmitglieder mit Erfahrung in digitaler Gesundheit, Medizinprodukten sowie psychischer Gesundheit und Wohlbefinden. Alle arbeiten seit mehr als zwei Jahren an diesem Projekt.",
+    description: "Lernen Sie das Gründungsteam und die Senior-Beratung kennen, die HermoHealth entwickeln, einen fachlich geleiteten Arbeitsbereich für die Tinnitus-Versorgung.",
+    intro: "Drei Gründungsmitglieder mit Erfahrung in digitaler Gesundheit, Medizinprodukten sowie psychischer Gesundheit und Wohlbefinden, wissenschaftlich begleitet durch langjährige Forschung in der Audiologie. Alle arbeiten seit mehr als zwei Jahren an diesem Projekt.",
     portrait: "Porträt von",
     linkedin: "auf LinkedIn",
     cta: "Über HermoHealth",
+    advisor: {
+      label: "Wissenschaftliche Beratung",
+      role: "Senior-Beratung und Forschungsleitung",
+      bio: [
+        "Promoviert in Audiologie, spezialisiert auf Tinnitus und Hörgeräte. Leitet die Forschung hinter HermoHealth an.",
+        "War in der Assistenzprofessur für Audiologie an der Shahid Beheshti University of Medical Sciences in Teheran tätig und hat 14 Jahre lang mit Veteranen gearbeitet, die Hörverlust und Tinnitus haben. Erstautorschaft einer Langzeitstudie zu Tinnitus mit 974 Patientinnen und Patienten."
+      ],
+      publications: "Ausgewählte Veröffentlichungen",
+      note: "Diese Veröffentlichungen sind unabhängig von HermoHealth und bewerten es nicht.",
+      more: "Ganzes Profil lesen"
+    },
     people: [
       {
         role: "Gründung und Geschäftsführung (CEO)",
         bio: "Leitet HermoHealth. Arbeitet in den Bereichen digitale Gesundheit, Telemedizin und Medizinprodukte."
-      },
-      {
-        role: "Mitgründung, Forschung und Entwicklung",
-        bio: "Leitet Forschung und Entwicklung. Mehr als 10 Jahre Erfahrung in Medizinprodukten, digitaler Gesundheit und Telemedizin."
       },
       {
         role: "Mitgründung und Marketingleitung (CMO)",

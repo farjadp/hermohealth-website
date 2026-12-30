@@ -13,6 +13,7 @@ function draw(
   t: number,
   mode: number,
   tilt: number,
+  form: number,
 ) {
   const scale = ctx.canvas.width / 800;
   ctx.setTransform(
@@ -38,7 +39,9 @@ function draw(
     seed = (seed * 16807) % 2147483647;
     return seed / 2147483647;
   }
-  if (mode === 3) return drawEar(ctx, t, tilt, noise);
+  if (mode === 3) return drawEar(ctx, t, tilt, noise, form, ctx.canvas.width < 800 ? 30 : 46);
+  ctx.scale(0.55 + 0.45 * form, 0.55 + 0.45 * form);
+  ctx.rotate((1 - form) * 0.9);
   const angle = [0.53, 0.22, 1.03][mode] + 0.17 * sin(t) + tilt;
   const ca = cos(angle),
     sa = sin(angle);
@@ -91,6 +94,7 @@ export function SoundField() {
   const clock = useRef(0);
   const [mode, setMode] = useState(3);
   const [paused, setPaused] = useState<boolean | null>(null);
+  const opened = useRef({ mode, at: 0 });
   useEffect(() => {
     const node = canvas.current!;
     const ctx = node.getContext("2d");
@@ -100,22 +104,34 @@ export function SoundField() {
       last = 0,
       tilt = 0,
       target = 0,
-      visible = true;
+      visible = true,
+      drawn = 0,
+      cost = 0;
+    // The shape gathers itself on arrival and after each change of artwork, not after a pause.
+    if (opened.current.mode !== mode) opened.current = { mode, at: 0 };
     const render = (now: number) => {
-      if (now - last >= 40 || !last) {
+      opened.current.at ||= now;
+      const progress = media.matches ? 1 : Math.min(1, (now - opened.current.at) / 1900);
+      const form = 1 - (1 - progress) ** 3;
+      // A slow device draws less often, so that scrolling stays smooth.
+      if (drawn) cost = cost * 0.7 + (performance.now() - drawn) * 0.3;
+      drawn = 0;
+      const pause = form < 1 ? Math.max(15, cost * 1.4) : Math.max(40, cost > 24 ? cost * 5 : 0);
+      if (now - last >= pause || !last) {
+        drawn = performance.now();
         if (last) clock.current += Math.min(60, now - last) * 0.00025;
         last = now;
         tilt += (target - tilt) * 0.08;
-        draw(ctx, clock.current, mode, tilt);
+        draw(ctx, clock.current, mode, tilt, form);
       }
-      if (visible && !(paused ?? media.matches))
+      if (visible && (form < 1 || !(paused ?? media.matches)))
         frame = requestAnimationFrame(render);
     };
     const refresh = () => {
       cancelAnimationFrame(frame);
-      last = 0;
+      last = drawn = 0;
       node.width = node.height = Math.min(
-        1500,
+        node.clientWidth < 600 ? 760 : 1500,
         Math.round(node.clientWidth * Math.min(devicePixelRatio, 2)),
       );
       render(performance.now());
@@ -129,16 +145,17 @@ export function SoundField() {
     if (paused === null) sync();
     media.addEventListener("change", sync);
     const move = (e: PointerEvent) => {
-      target = (e.offsetX / node.clientWidth - 0.5) * 0.65;
+      target = (e.clientX / window.innerWidth - 0.5) * 0.8;
     };
-    node.addEventListener("pointermove", move);
+    const stage = node.closest<HTMLElement>(".stage") ?? node;
+    stage.addEventListener("pointermove", move);
     window.addEventListener("resize", refresh);
     refresh();
     return () => {
       observer.disconnect();
       cancelAnimationFrame(frame);
       media.removeEventListener("change", sync);
-      node.removeEventListener("pointermove", move);
+      stage.removeEventListener("pointermove", move);
       window.removeEventListener("resize", refresh);
     };
   }, [paused, mode]);

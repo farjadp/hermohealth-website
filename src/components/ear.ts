@@ -61,15 +61,19 @@ export function drawEar(
   time: number,
   tilt: number,
   random: () => number,
+  /** 0: a loose cloud, 1: the finished ear. */
+  form = 1,
+  strands = 46,
 ) {
   contours ??= sampleFolds();
+  const loose = (1 - form) ** 2;
   const turn = tilt + 0.11 * Math.sin(time);
   ctx.save();
   ctx.rotate(0.08);
   ctx.scale(1.04 * Math.cos(turn), 0.94);
   for (const [index, points] of contours.entries()) {
-    for (let strand = 0; strand < 46; strand++) {
-      const phase = (strand * 2 * Math.PI) / 46;
+    for (let strand = 0; strand < strands; strand++) {
+      const phase = (strand * 2 * Math.PI) / strands;
       const dust = strand % 3 === 0;
       const spread = dust ? 1 + random() * 1.8 : 1;
       ctx.beginPath();
@@ -78,9 +82,11 @@ export function drawEar(
         const depth = Math.sin(a);
         const offset =
           spread * (Math.cos(a) + 0.22 * Math.sin(19 * u + time + phase * 2));
+        const swirl = strand * 0.7 + index * 1.9 + u * 5;
         const px =
-          x + nx * offset + turn * (depth * 26 + Math.sin(u * 5 + index) * 58);
-        const py = y + ny * offset + depth * 5;
+          x + loose * 380 * Math.cos(swirl) + nx * offset + turn * (depth * 26 + Math.sin(u * 5 + index) * 58);
+        const py =
+          y + loose * 300 * Math.sin(swirl * 1.3) + ny * offset + depth * 5;
         if (dust) {
           const size = random() * 2 + 0.7;
           ctx.rect(

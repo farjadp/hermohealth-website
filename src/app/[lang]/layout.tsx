@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { I18nProvider } from "@/components/i18n";
+import { Motion } from "@/components/motion";
 import { JsonLd } from "@/components/json-ld";
 import { getDict } from "@/content";
 import { siteData } from "@/lib/structured-data";
@@ -12,6 +13,7 @@ import "../globals.css";
 import "../pages.css";
 import "../articles.css";
 import "../product.css";
+import "../motion.css";
 
 type Props = { children: React.ReactNode; params: Promise<{ lang: string }> };
 
@@ -43,6 +45,7 @@ export default async function RootLayout({ children, params }: Props) {
           <Header />
           {children}
           <Footer />
+          <Motion />
         </I18nProvider>
       </body>
     </html>

@@ -107,10 +107,10 @@ test("the product section puts the chosen screen in the laptop", async ({ page }
   await page.goto("/");
   const tabs = page.locator(".show-tabs button");
   await expect(tabs).toHaveCount(4);
-  await expect(page.locator('.show-screen[data-place="0"] img')).toHaveAttribute("src", /radar/);
-  await tabs.nth(0).click();
-  await expect(tabs.nth(0)).toHaveAttribute("aria-pressed", "true");
-  await expect(page.locator('.show-screen[data-place="0"] img')).toHaveAttribute("src", /audiogram/);
+  await expect(page.locator('.show-screen[data-place="0"] > img')).toHaveAttribute("src", /audiogram/);
+  await tabs.nth(2).click();
+  await expect(tabs.nth(2)).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('.show-screen[data-place="0"] > img')).toHaveAttribute("src", /radar/);
 });
 
 test("a team photo never stands alone outside the team page", async ({ page }) => {
@@ -118,5 +118,41 @@ test("a team photo never stands alone outside the team page", async ({ page }) =
     await page.goto(path);
     await expect(page.locator('main img[src*="team"]')).toHaveCount(photos);
     await expect(page.locator("main")).toContainText("Dr. Hamid Jalilvand");
+  }
+});
+
+test("the product screens change with the scroll and stand still with reduced motion", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  const show = page.locator(".show");
+  const front = page.locator('.show-screen[data-place="0"] > img');
+  for (const [part, name] of [[0.1, "audiogram"], [0.35, "scanner"], [0.6, "radar"], [0.9, "zen"], [0.35, "scanner"]] as const) {
+    await show.evaluate((node, p) => {
+      const box = node.getBoundingClientRect();
+      scrollTo({ top: scrollY + box.top + p * (box.height - innerHeight), behavior: "instant" });
+    }, part);
+    await expect(front).toHaveAttribute("src", new RegExp(name));
+    await expect(page.locator(".show-stage")).toBeInViewport({ ratio: 0.95 });
+    await expect(page.locator(".show-tabs")).toBeInViewport({ ratio: 0.95 });
+  }
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.reload();
+  expect(await show.evaluate((node) => node.clientHeight / innerHeight)).toBeLessThan(2);
+  await expect(page.locator(".live")).toHaveCount(0);
+  await expect(page.locator(".wait")).toHaveCount(0);
+});
+
+test("everything that slides in ends up visible", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  for (const path of ["/", "/care-program", "/team", "/fi/evidence"]) {
+    await page.goto(path);
+    await expect.poll(() => page.locator(".wait").count()).toBeGreaterThan(0);
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.7) {
+        scrollTo({ top: y, behavior: "instant" });
+        await new Promise((done) => setTimeout(done, 80));
+      }
+    });
+    await expect(page.locator(".wait")).toHaveCount(0);
   }
 });

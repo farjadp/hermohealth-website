@@ -176,22 +176,11 @@
   @keyframes draw-line { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
   @keyframes appear-dot { from { opacity: 0; } }
   @keyframes rise-in { from { opacity: 0; transform: translateY(22px); } }
-  @keyframes grow-down { from { transform: scaleY(0); } }
-  @keyframes turn-art { to { transform: rotate(28deg); } }
-  @keyframes drift-photo { from { transform: scale(1.14) translateY(-3%); } to { transform: scale(1.02) translateY(2%); } }
   .page-art path { stroke-dasharray: 1; animation: draw-line 1.5s cubic-bezier(0.4, 0, 0.2, 1) backwards; }
   .page-art circle { animation: appear-dot 0.6s ease-out backwards; }
   .page-head > div > * { animation: rise-in 0.7s cubic-bezier(0.18, 0.74, 0.26, 1) backwards; }
   .page-head .intro { animation-delay: 0.12s; }
   .faq-section details[open] p { animation: rise-in 0.35s ease-out; }
-  /* Scroll-linked motion, only where the browser supports it. Without it the page is simply still. */
-  @supports (animation-timeline: view()) {
-    .page-art g { transform-origin: 200px 200px; }
-    :is(.art-research, .art-faq, .art-tinnitus, .art-privacy) g { animation: turn-art linear both; animation-timeline: scroll(); animation-range: 0 900px; }
-    .page-photo img { animation: drift-photo linear both; animation-timeline: view(); }
-    :is(.inner-card, .step-list li, .notice, .page-section tbody tr, .founders-contact, .team-list li, .advisor) { animation: rise-in ease-out both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
-    .step-list li:not(:last-child)::before { animation: grow-down linear both; animation-timeline: view(); animation-range: entry 60% cover 45%; }
-  }
 }
 
 /* Long Finnish, Swedish and German words on small screens. */

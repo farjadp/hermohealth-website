@@ -8,7 +8,7 @@ import { LanguageRow } from "./language-switch";
 const legal = ["privacy", "legal", "accessibility"] as const;
 const groups = [
   { title: "product", links: ["technology", "care-program", "evidence", "roadmap"] },
-  { title: "audiences", links: ["clinicians", "patients", "tinnitus", "research"] },
+  { title: "audiences", links: ["clinicians", "patients", "tinnitus", "articles", "research"] },
   { title: "company", links: ["about", "team", "faq", "contact"] },
 ] as const;
 

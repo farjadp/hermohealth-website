@@ -18,7 +18,7 @@ export const languageUrls = (path: string) => ({
   "x-default": siteUrl + path,
 });
 
-export function pageMetadata(lang: Lang, path: string, title: string, description: string): Metadata {
+export function pageMetadata(lang: Lang, path: string, title: string, description: string, image = "/images/og_share_1200x630.png"): Metadata {
   return {
     title,
     description,
@@ -29,7 +29,7 @@ export function pageMetadata(lang: Lang, path: string, title: string, descriptio
       url: siteUrl + href(lang, path),
       siteName: "HermoHealth",
       locale: locales[lang],
-      images: ["/images/og_share_1200x630.png"],
+      images: [{ url: image, width: 1200, height: 630 }],
       type: "website",
     },
   };

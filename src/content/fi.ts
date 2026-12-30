@@ -725,7 +725,7 @@ const fi: Dict = {
     emailText: "Voit kirjoittaa meille myös sähköpostitse."
   },
   labels: {
-    technology: "Teknologia",
+    articles: "Artikkelit", technology: "Teknologia",
     "care-program": "Hoitopolku",
     evidence: "Näyttö",
     clinicians: "Ammattilaisille",
@@ -774,6 +774,15 @@ const fi: Dict = {
         bio: "Johtaa operatiivista toimintaa. Yli 10 vuoden kokemus digitaalisesta terveydestä, etälääketieteestä ja lääkinnällisistä laitteista."
       }
     ]
+  },
+  articles: {
+    metaTitle: "Artikkeleita tinnituksesta: syyt, uni, äänet ja hoito", title: "Tinnitus selkokielellä.",
+    description: "Kaksikymmentä lyhyttä artikkelia tinnituksesta ja kuulosta: syyt, uni, kuulontutkimus, hoidot, melu ja lapset. Lähteet mainitaan jokaisessa.",
+    intro: "Lyhyitä vastauksia yleisiin kysymyksiin tinnituksesta ja kuulosta. Jokaisen artikkelin lopussa on sen lähteet.",
+    home: ["Luettavaa", "tinnituksesta."], all: "Kaikki artikkelit", shuffle: "Näytä kolme muuta",
+    answer: "Lyhyt vastaus", faq: "Lisää kysymyksiä", sources: "Lähteet", next: "Lue seuraavaksi",
+    publisher: "Julkaisija", updated: "Päivitetty", minutes: "min lukuaika",
+    note: "Yleistä tietoa, ei lääketieteellistä neuvontaa. Puhu omasta terveydestäsi terveydenhuollon ammattilaisen kanssa.",
   },
   home: {
     h1: [

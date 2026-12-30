@@ -3,10 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdvisorPanel } from "@/components/advisor-panel";
+import { ArticleCards } from "@/components/article-cards";
 import { PageArt } from "@/components/page-art";
 import { PageSection } from "@/components/page-section";
 import { Workspace } from "@/components/visit-notes";
 import { getDict } from "@/content";
+import type { ArticleKey } from "@/content/articles";
 import { advisor, founders, sources } from "@/content/links";
 import { pageKeys, type PageKey } from "@/content/types";
 import { href } from "@/lib/i18n";
@@ -27,6 +29,10 @@ const photos: Partial<Record<PageKey, string>> = {
   "care-program": "portrait",
 };
 
+const reading: Partial<Record<PageKey, ArticleKey[]>> = {
+  tinnitus: ["causes-of-tinnitus", "when-to-see-a-doctor", "sound-therapy"],
+  patients: ["prepare-for-appointment", "hearing-test", "tinnitus-and-sleep"],
+};
 const withAdvisor: PageKey[] = ["about", "evidence", "research", "clinicians"];
 
 export const generateStaticParams = () => pageKeys.map((slug) => ({ slug }));
@@ -93,6 +99,12 @@ export default async function InfoPage({ params }: Props) {
         <PageSection key={i} section={section} sources={sources[slug]} newTab={t.common.newTab} />
       ))}
       {withAdvisor.includes(slug) && <AdvisorPanel lang={lang} />}
+      {reading[slug] && (
+        <section className="read-next">
+          <h2>{t.articles.next}</h2>
+          <ArticleCards lang={lang} heading="h3" slugs={reading[slug]} />
+        </section>
+      )}
       {page.cta && (
         <div className="inner-cta">
           <Link className="button button-primary" href={href(lang, page.cta.href)}>

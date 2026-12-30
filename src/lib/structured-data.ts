@@ -1,4 +1,5 @@
 import type { Lang, Page, PageKey } from "@/content/types";
+import { articleSources, articlesUpdated, type Article, type ArticleKey } from "@/content/articles";
 import { href } from "./i18n";
 import { contactEmail, siteUrl } from "./site";
 
@@ -47,3 +48,41 @@ export function pageData(lang: Lang, slug: PageKey, page: Page) {
     ],
   };
 }
+
+export function articleData(lang: Lang, slug: ArticleKey, article: Article, listName: string) {
+  const url = siteUrl + href(lang, `/articles/${slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbs(lang, [[listName, "/articles"], [article.title, `/articles/${slug}`]]),
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        mainEntityOfPage: url,
+        headline: article.title,
+        description: article.description,
+        abstract: article.answer,
+        image: [`${siteUrl}/images/articles/${slug}.webp`, `${siteUrl}/images/articles/share/${slug}.jpg`],
+        inLanguage: lang,
+        datePublished: articlesUpdated,
+        dateModified: articlesUpdated,
+        author: { "@id": organizationId },
+        publisher: { "@id": organizationId },
+        about: { "@type": "MedicalCondition", name: "Tinnitus" },
+        citation: articleSources(slug).map(({ title, publisher, url }) => ({ "@type": "CreativeWork", name: title, publisher, url })),
+      },
+      { "@type": "FAQPage", "@id": `${url}#faq`, inLanguage: lang, mainEntity: questions([{ title: article.title, body: article.answer }, ...article.faq]) },
+    ],
+  };
+}
+
+export const listData = (lang: Lang, name: string, description: string, items: { slug: string; title: string }[]) => ({
+  "@context": "https://schema.org",
+  "@graph": [
+    breadcrumbs(lang, [[name, "/articles"]]),
+    {
+      "@type": "CollectionPage", url: siteUrl + href(lang, "/articles"), name, description, inLanguage: lang, isPartOf: { "@id": websiteId },
+      mainEntity: { "@type": "ItemList", itemListElement: items.map(({ slug, title }, i) => ({ "@type": "ListItem", position: i + 1, name: title, url: siteUrl + href(lang, `/articles/${slug}`) })) },
+    },
+  ],
+});

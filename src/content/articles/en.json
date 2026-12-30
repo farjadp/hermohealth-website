@@ -1,0 +1,984 @@
+{
+ "what-is-tinnitus": {
+  "sections": [
+   {
+    "title": "What does tinnitus sound like?",
+    "blocks": [
+     "Ringing is the word most people use, but others hear a hum, a whoosh, a roar or a hiss. Some hear something closer to music. The sound can sit in one ear, in both, or seem to come from the middle of the head. It may be there all day or come and go.",
+     "In rare cases a doctor can hear it too, with a stethoscope. That is called objective tinnitus, and it often has a cause that can be treated."
+    ]
+   },
+   {
+    "title": "How many people have it?",
+    "blocks": [
+     "A 2022 review in JAMA Neurology pooled the results of dozens of surveys. It estimated that 14.4% of adults have tinnitus and 2.3% have a severe form. That comes to more than 740 million adults worldwide.",
+     "Age matters. The estimate was just under 10% for people aged 18 to 44 and almost 24% for those over 65. The review found no clear difference between men and women."
+    ]
+   },
+   {
+    "title": "Where does the sound come from?",
+    "blocks": [
+     "Nobody has the full answer yet. One leading theory is that damage in the inner ear changes the signals sent to the brain, and the hearing part of the brain then produces a sound of its own. Areas that handle attention and emotion may be involved as well, which could explain why the same sound ruins one person’s day and barely registers with another."
+    ]
+   },
+   {
+    "title": "Does it go away?",
+    "blocks": [
+     "It can. Tinnitus after a loud concert or an ear infection often fades by itself. Doctors call it chronic once it has lasted three months. Chronic tinnitus is less likely to disappear, although some people do lose it after years, and many learn to notice it less."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is tinnitus a disease?",
+    "body": "No. It is a symptom, and most people who have it also have some hearing loss."
+   },
+   {
+    "title": "Can tinnitus make me deaf?",
+    "body": "No. The World Health Organization says that tinnitus does not cause hearing loss. It can make it harder to concentrate on what someone is saying, and that may feel like poor hearing."
+   }
+  ],
+  "title": "What is tinnitus, and how common is it?",
+  "description": "Tinnitus is a sound you hear without an outside source. What it can sound like, how many people have it, and how long it tends to last.",
+  "alt": "An ear with rings of sound spreading inside it",
+  "answer": "Tinnitus is hearing a sound, such as ringing, buzzing or hissing, that has no source outside your body. About 14% of adults have it in some form and about 2% have it severely. It is usually harmless, and there are ways to make it easier to live with."
+ },
+ "causes-of-tinnitus": {
+  "sections": [
+   {
+    "title": "What are the most common causes?",
+    "blocks": [
+     "Most people with tinnitus have some hearing loss, whether from age or from noise. Loud sound harms the tiny hair cells of the inner ear. The damage may pass, or it may stay.",
+     [
+      "Hearing loss that comes with age",
+      "Loud noise at work, at concerts or through headphones",
+      "A plug of earwax or an ear infection",
+      "Some medicines, mostly at high doses",
+      "A blow to the head or an injury to the neck"
+     ]
+    ]
+   },
+   {
+    "title": "Which causes are less common?",
+    "blocks": [
+     "Ménière’s disease can cause tinnitus together with dizziness and hearing loss. So can tension in the jaw, for example from grinding your teeth. Doctors also see tinnitus with thyroid problems, anaemia, migraine and diabetes.",
+     "A benign tumour on the balance nerve, called a vestibular schwannoma, is a rare cause. It is one reason why a doctor may order a scan if you hear the sound in one ear only."
+    ]
+   },
+   {
+    "title": "Does stress cause tinnitus?",
+    "blocks": [
+     "People often notice tinnitus for the first time during a hard period, and many say it gets louder under stress. Researchers have found a link between the two but have not shown that stress is the cause."
+    ]
+   },
+   {
+    "title": "Can the cause be treated?",
+    "blocks": [
+     "Sometimes. When earwax is the problem, removing it can end the noise. The same goes for an infection that clears up. If the cause is lasting hearing loss, the aim shifts to making the tinnitus less bothersome."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can coffee cause tinnitus?",
+    "body": "The evidence is unclear. The World Health Organization lists caffeine, alcohol and smoking as possible factors and notes that researchers do not agree."
+   },
+   {
+    "title": "Why is my tinnitus only in one ear?",
+    "body": "Earwax or hearing loss on that side may explain it. Have it checked anyway if it lasts, because one-sided tinnitus sometimes needs a scan."
+   }
+  ],
+  "title": "What causes tinnitus?",
+  "description": "Hearing loss and loud noise are the most common causes of tinnitus. Here are the others, including the ones a doctor can treat.",
+  "alt": "Coloured threads from many directions meeting at one point",
+  "answer": "Hearing loss and exposure to loud noise are behind most tinnitus. Earwax, ear infections, certain medicines and injuries to the head or neck can also set it off. Sometimes nobody finds a cause, and that does not mean something has been missed."
+ },
+ "when-to-see-a-doctor": {
+  "sections": [
+   {
+    "title": "Which signs are an emergency?",
+    "blocks": [
+     "Call 112 or go to the nearest emergency department if tinnitus comes with any of these:",
+     [
+      "a recent head injury",
+      "hearing that suddenly drops in one or both ears",
+      "weakness in the muscles of the face",
+      "a feeling that the room is spinning"
+     ],
+     "Sudden hearing loss is easy to put down to a blocked ear. Do not wait to see if it clears. The British guideline asks for a specialist review within 24 hours when hearing has dropped within three days or less during the past month.",
+     "If tinnitus has brought you to the point of thinking about ending your life, call 112 now. It is a medical emergency like the others on this list, and there is help."
+    ]
+   },
+   {
+    "title": "When is a normal appointment enough?",
+    "blocks": [
+     "See a doctor if you hear the sound most of the time, if it is getting worse, or if it keeps you awake or makes you anxious or low. Go as well if it is only in one ear or follows the rhythm of your heart.",
+     "Did it start after a loud night out? It will often settle by itself. If it does not, have your hearing tested."
+    ]
+   },
+   {
+    "title": "What will the doctor do?",
+    "blocks": [
+     "Expect questions about when it began, what medicines you take and how it affects your day. The doctor will look in your ears for wax or infection. You may be sent for a hearing test, or to an ear, nose and throat specialist.",
+     "Most people do not need a scan. Doctors order one mainly when the tinnitus is one-sided, beats with the pulse or comes with other symptoms."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is tinnitus usually a sign of something serious?",
+    "body": "No. It is rarely linked to a serious illness. The signs above are there to catch the few cases that are."
+   },
+   {
+    "title": "Should I go even if nothing can cure it?",
+    "body": "Yes. Some causes can be treated, and there is good support for the rest."
+   }
+  ],
+  "title": "When should you see a doctor about tinnitus?",
+  "description": "Some signs with tinnitus need emergency care, others need an appointment. A short guide to telling them apart.",
+  "alt": "A stethoscope lying in a loose loop",
+  "answer": "Go to emergency care if tinnitus starts after a head injury, or comes with sudden hearing loss, a weak face or a spinning feeling. Book an ordinary appointment if it has lasted three months, keeps getting worse, beats with your pulse or affects your sleep or mood."
+ },
+ "tinnitus-and-sleep": {
+  "sections": [
+   {
+    "title": "Why does it seem louder in bed?",
+    "blocks": [
+     "During the day your surroundings compete with the tinnitus: traffic, voices, a fan. At night that competition is gone and your attention has nowhere else to go. Worrying about not sleeping keeps you alert, and the more alert you are, the easier it is to hear the sound."
+    ]
+   },
+   {
+    "title": "How common are sleep problems with tinnitus?",
+    "blocks": [
+     "Common, though the numbers vary. In one review most studies found insomnia in more than 40% of people with tinnitus. The single study that used a proper diagnostic interview found 27%."
+    ]
+   },
+   {
+    "title": "What can you try at home?",
+    "blocks": [
+     [
+      "Play a soft sound, such as rain or a fan, at a level just loud enough to blend with the tinnitus.",
+      "Go to bed and get up at the same time, weekends included.",
+      "Skip coffee and alcohol in the evening.",
+      "Save hard exercise for earlier in the day.",
+      "Try slow breathing, or tense and release one muscle group at a time."
+     ],
+     "Give it a few weeks. One bad night tells you little."
+    ]
+   },
+   {
+    "title": "What if that is not enough?",
+    "blocks": [
+     "CBT-I is a short course that works on the habits and thoughts that keep insomnia going. In a 2022 randomised trial it reduced tinnitus distress and improved sleep more than standard audiology care or a sleep support group did. Few trials have looked at people with tinnitus so far. For insomnia in general the research is much larger.",
+     "A sleep problem that has gone on for months deserves an appointment of its own. Mention the tinnitus and the sleep together."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Should I wear earplugs to bed?",
+    "body": "Usually not for tinnitus. Earplugs make the room quieter, so the tinnitus can stand out more."
+   },
+   {
+    "title": "Is it safe to leave sound on all night?",
+    "body": "Yes, if it is quiet. Keep it well below the level of normal conversation."
+   }
+  ],
+  "title": "Why is tinnitus worse at night, and what helps you sleep?",
+  "description": "A quiet bedroom makes tinnitus stand out. What research says about tinnitus and insomnia, and what you can try tonight.",
+  "alt": "A moon over a quiet bedroom window",
+  "answer": "In a quiet room there is nothing to cover the sound, so tinnitus stands out. Low background sound, a steady sleep schedule and relaxation exercises help some people. If poor sleep has become a habit, ask about cognitive behavioural therapy for insomnia, known as CBT-I."
+ },
+ "tinnitus-and-hearing-loss": {
+  "sections": [
+   {
+    "title": "Which one comes first?",
+    "blocks": [
+     "Usually the hearing loss. When the inner ear is damaged, the brain gets a weaker signal for some pitches. One theory says that the hearing centre in the brain turns up its own activity in response, and that you hear the result as tinnitus.",
+     "It does not work the other way round. Tinnitus does not damage your hearing."
+    ]
+   },
+   {
+    "title": "Can you have one without the other?",
+    "blocks": [
+     "Yes. Plenty of people with hearing loss never get tinnitus, and some people with tinnitus have a normal hearing test. A standard test does not measure everything, so a normal result does not mean you imagined the sound."
+    ]
+   },
+   {
+    "title": "What does hearing loss feel like at first?",
+    "blocks": [
+     "It tends to creep up. High sounds go first, so birdsong fades and speech sounds mumbled, above all in a noisy café. You may find yourself blaming other people for not speaking clearly.",
+     [
+      "You often ask people to repeat themselves",
+      "The television is louder than others like it",
+      "Phone calls are tiring"
+     ]
+    ]
+   },
+   {
+    "title": "What should you do about it?",
+    "blocks": [
+     "Book a hearing test. If it finds a loss that matters, a hearing aid gives you back the sounds you were missing, and some people notice their tinnitus less with one. Protect the hearing you have: noise adds to the damage."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Will my tinnitus get worse as my hearing gets worse?",
+    "body": "Not always. Some people’s tinnitus stays the same for years while their hearing changes."
+   },
+   {
+    "title": "I hear well. Do I still need a test?",
+    "body": "Yes, if the tinnitus lasts. Early hearing loss is easy to miss without one."
+   }
+  ],
+  "title": "How are tinnitus and hearing loss connected?",
+  "description": "Most people with tinnitus have some hearing loss, often without knowing it. Why they go together and why a hearing test is worth it.",
+  "alt": "Hills that slope down from left to right like a hearing chart",
+  "answer": "Hearing loss is the most important risk factor for tinnitus, and most people with tinnitus have some degree of it. The loss may be too small to notice in daily life. A hearing test shows it, and treating it can make tinnitus easier to handle."
+ },
+ "hearing-test": {
+  "sections": [
+   {
+    "title": "What are the main tests?",
+    "blocks": [
+     "Pure tone audiometry is the one with the button. The tones get softer until you no longer hear them, first in one ear and then in the other.",
+     "In speech audiometry you repeat words. It shows how well you follow people talking, which a tone cannot tell. Tympanometry uses a small soft tip in the ear canal and gentle changes in air pressure to check how your eardrum moves."
+    ]
+   },
+   {
+    "title": "Is there a test for the tinnitus itself?",
+    "blocks": [
+     "No machine can measure what you hear. Some clinics let you match your tinnitus to a tone. The British guideline advises against doing that as part of an assessment, and recommends asking how tinnitus affects your life.",
+     "You may get a questionnaire for this. Your answers give the clinic something to compare with later."
+    ]
+   },
+   {
+    "title": "How do you read the result?",
+    "blocks": [
+     "The result is a chart called an audiogram. Low pitches are on the left and high ones on the right. The further down a mark sits, the louder a sound had to be before you heard it. A line that drops to the right is typical of age or noise.",
+     "Ask for a copy. It is useful the next time you are tested."
+    ]
+   },
+   {
+    "title": "How should you prepare?",
+    "blocks": [
+     [
+      "Stay away from loud noise the day before if you can.",
+      "Bring earlier results and a list of your medicines.",
+      "Say so if tones make your tinnitus flare up or if some sounds hurt."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "What if the test is normal?",
+    "body": "Then the common pitches are fine. You can still have tinnitus, and you can still get help for it."
+   },
+   {
+    "title": "Does a hearing test make tinnitus worse?",
+    "body": "The tones are mostly soft. Some people notice their tinnitus more for a short time because they have been listening so hard."
+   }
+  ],
+  "title": "What happens in a hearing test for tinnitus?",
+  "description": "From headphones and tones to the audiogram: what to expect at a hearing test, how long it takes and what the result means.",
+  "alt": "Headphones with a row of tones going from loud to soft",
+  "answer": "You sit in a quiet room with headphones on and press a button each time you hear a tone. The whole visit takes between 15 minutes and an hour, and none of it should hurt. The result shows how well you hear at different pitches, which helps explain the tinnitus."
+ },
+ "tinnitus-questionnaires": {
+  "sections": [
+   {
+    "title": "What do the questions cover?",
+    "blocks": [
+     "The Tinnitus Functional Index (TFI) asks about the past week. You rate each item from 0 to 10. The questions cover how intrusive the sound is, your sense of control, concentration, sleep, hearing, relaxation, quality of life and feelings.",
+     "The Tinnitus Handicap Inventory (THI) is older and simpler. You answer yes, sometimes or no."
+    ]
+   },
+   {
+    "title": "Why not just measure the loudness?",
+    "blocks": [
+     "Because loudness says little about the burden. Two people can describe the same soft hiss, and one sleeps soundly while the other has stopped going out. What a clinic needs to know is what tinnitus stops you from doing."
+    ]
+   },
+   {
+    "title": "What counts as a real change?",
+    "blocks": [
+     "Scores move a little from week to week for no particular reason. The team behind the TFI suggested that a drop of about 13 points is meaningful. A later British study of research volunteers was stricter and recommended 23 points for that group.",
+     "So do not read much into a change of four or five points."
+    ]
+   },
+   {
+    "title": "What can a score not tell you?",
+    "blocks": [
+     "It cannot find the cause. It cannot tell a doctor whether you need a scan. And it depends on how you feel that week, so a hard month at work can push it up. The number is best used to start a conversation and to compare with your own earlier score."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can I fill one in at home?",
+    "body": "You can, but go through the result with a professional who can see the rest of the picture."
+   },
+   {
+    "title": "Are they suitable for children?",
+    "body": "The adult versions have not been validated for children. Clinics use simpler scales, drawing or play."
+   }
+  ],
+  "title": "How do you measure something only you can hear?",
+  "description": "Clinics use questionnaires such as the TFI and THI to see how tinnitus affects your life. What the scores mean, and what they cannot tell.",
+  "alt": "A sheet of paper with a row of sliders set at different points",
+  "answer": "No device can record tinnitus, so clinics measure its effect on your life. The two best known questionnaires, the Tinnitus Functional Index and the Tinnitus Handicap Inventory, each have 25 questions and a score from 0 to 100. A higher score means more trouble."
+ },
+ "sound-therapy": {
+  "sections": [
+   {
+    "title": "What is sound therapy?",
+    "blocks": [
+     "Any planned use of sound to make tinnitus less noticeable. It can be a fan, a phone playing rain, a bedside sound machine, or a generator worn in the ear like a hearing aid. The sound may cover the tinnitus, pull your attention elsewhere or help you get used to it."
+    ]
+   },
+   {
+    "title": "What does the research say?",
+    "blocks": [
+     "The Cochrane review from 2018 gathered eight trials with 590 adults. None of them compared sound therapy with a waiting list or a placebo. In the one study that compared hearing aids with sound generators, both groups improved by a similar amount.",
+     "Low certainty is not the same as proof that it fails. It means that we do not know how much of the benefit comes from the sound."
+    ]
+   },
+   {
+    "title": "How can you try it?",
+    "blocks": [
+     [
+      "Pick a sound you find dull or pleasant. Avoid anything you start listening to.",
+      "Set it so that you can still hear the tinnitus faintly behind it.",
+      "Start with the times that are hardest, such as reading or falling asleep.",
+      "Keep the volume low, especially with earphones."
+     ],
+     "You do not need to buy anything to find out if this suits you. A free app or an open window will do."
+    ]
+   },
+   {
+    "title": "When is it not enough?",
+    "blocks": [
+     "If tinnitus makes you anxious or keeps you from living as you want, sound alone is unlikely to fix that. Cognitive behavioural therapy has stronger evidence for that kind of distress, and the two can be combined."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is white noise better than other sounds?",
+    "body": "We have not found good evidence that one sound works best. Use the one you like."
+   },
+   {
+    "title": "Can sound therapy cure tinnitus?",
+    "body": "No. The aim is to notice it less."
+   }
+  ],
+  "title": "Does sound therapy help with tinnitus?",
+  "description": "Sound therapy uses background sound to make tinnitus less noticeable. What the evidence shows, what is still unknown and how to try it safely.",
+  "alt": "Rain falling on a calm sea beside a small speaker",
+  "answer": "Many people find that soft background sound brings relief, above all in quiet rooms and at bedtime. The research is thinner than the marketing suggests. A Cochrane review found no good evidence that sound therapy devices beat no treatment, mostly because the right studies had not been done."
+ },
+ "cognitive-behavioural-therapy": {
+  "sections": [
+   {
+    "title": "Why use talking therapy for a sound?",
+    "blocks": [
+     "Because much of the suffering comes from what follows the sound: “This will never stop. I will not sleep. I cannot do my job.” Thoughts like these raise the alarm, and the alarm keeps your attention on the tinnitus. CBT works on that loop.",
+     "None of this means the tinnitus is in your imagination. The sound is real to you, and so is the strain."
+    ]
+   },
+   {
+    "title": "What do you do in the sessions?",
+    "blocks": [
+     "You learn to spot the thoughts that make a bad moment worse and to test whether they hold up. You also go back, step by step, to things you have been avoiding, such as quiet rooms or evenings with friends. Relaxation exercises are often part of it. Courses in the trials ran for 3 to 22 weeks, in person or online."
+    ]
+   },
+   {
+    "title": "How strong is the evidence?",
+    "blocks": [
+     "The review covered 2,733 people. Compared with no treatment, CBT lowered the score on a 100-point tinnitus scale by about 11 points, and 7 points is seen as a change that matters. The authors rated most of this evidence as low certainty.",
+     "Serious side effects were rare. The review found no trials that followed people for 6 or 12 months, so the long-term effect is less clear."
+    ]
+   },
+   {
+    "title": "How do you get it?",
+    "blocks": [
+     "Ask your doctor or audiologist what is offered near you. A therapist who knows tinnitus is ideal. If there is none, one with experience of anxiety or insomnia can still help."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Does CBT work online?",
+    "body": "It can. In a randomised trial in the United States, online CBT guided by an audiologist lowered tinnitus distress more than weekly check-ins did."
+   },
+   {
+    "title": "Do I need to be depressed to have CBT?",
+    "body": "No. It is meant for anyone whose tinnitus gets in the way."
+   }
+  ],
+  "title": "What can cognitive behavioural therapy do for tinnitus?",
+  "description": "CBT does not remove the sound. It can make tinnitus less distressing, and it has more trials behind it than most options.",
+  "alt": "A tangled thread that turns into a smooth line",
+  "answer": "Cognitive behavioural therapy (CBT) does not make tinnitus quieter. It changes how you react to it, so it takes up less of your life. A Cochrane review of 28 trials found that CBT may reduce the impact of tinnitus by the end of treatment."
+ },
+ "hearing-aids-and-tinnitus": {
+  "sections": [
+   {
+    "title": "How would a hearing aid change tinnitus?",
+    "blocks": [
+     "It makes the world louder, and that leaves the tinnitus with more competition. Conversations also take less effort, so you end the day less tired. Some hearing aids have a built-in sound generator as well."
+    ]
+   },
+   {
+    "title": "What does the evidence say?",
+    "blocks": [
+     "It is modest. In one trial in the 2018 Cochrane review, people improved about as much with hearing aids as with sound generators. Three small trials found no clear difference between ordinary hearing aids and models with built-in sound.",
+     "In other words, there is no strong reason to pay extra for the tinnitus feature before you have tried a normal hearing aid."
+    ]
+   },
+   {
+    "title": "Who should consider one?",
+    "blocks": [
+     "The British guideline is practical here. It says that a hearing aid can be considered when someone has tinnitus and hearing loss, even if they manage conversations well. It advises against offering one to people whose hearing is normal."
+    ]
+   },
+   {
+    "title": "What should you expect in the first weeks?",
+    "blocks": [
+     "Everyday sounds may seem louder than you remember. Your own voice can sound odd. That usually settles as you get used to it, and the clinic can adjust the settings.",
+     [
+      "Wear it for part of each day at first, and build up.",
+      "Note where it helps and where it does not.",
+      "Go back for the follow-up visit. Fine-tuning is part of the job."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Will the tinnitus stop when I take the hearing aid out?",
+    "body": "It will probably seem as it was before. Some people have a short period of relief afterwards."
+   },
+   {
+    "title": "Do hearing aids make tinnitus worse?",
+    "body": "That is not expected with a well-fitted one. If yours seems to, tell the clinic, because the settings may be too loud."
+   }
+  ],
+  "title": "Do hearing aids help with tinnitus?",
+  "description": "If you have hearing loss as well as tinnitus, a hearing aid may help with both. What to expect, and when it is not the right choice.",
+  "alt": "A small hearing aid with soft waves of sound around it",
+  "answer": "They can, if you also have hearing loss. A hearing aid brings back everyday sounds, and those make the tinnitus less obvious. If your hearing is normal, guidelines advise against one for tinnitus alone."
+ },
+ "tinnitus-and-stress": {
+  "sections": [
+   {
+    "title": "What have studies found?",
+    "blocks": [
+     "A 2021 review looked at 50 studies of stress and tinnitus in adults. People often reported louder, more troubling tinnitus when they were stressed. The link was stronger in some studies than in others, depending on how stress was measured, and the authors asked for better research.",
+     "Anxiety and low mood are also more common in people with chronic tinnitus than you might expect. Which one leads to the other is hard to untangle."
+    ]
+   },
+   {
+    "title": "Why do the two feed each other?",
+    "blocks": [
+     "Stress makes you watchful. If you see the tinnitus as a threat, your brain keeps checking on it, and checking makes it stand out. Then you sleep badly, cope less well the next day, and the sound seems worse again.",
+     "Some people come to treat their tinnitus as a gauge. When it gets loud, they take it as a sign to slow down."
+    ]
+   },
+   {
+    "title": "What helps?",
+    "blocks": [
+     [
+      "Set aside a little time to relax every day, even when you feel fine. It is a skill and takes practice.",
+      "Move your body in a way that suits your fitness.",
+      "Keep seeing people and doing things you enjoy.",
+      "Write down the thought that comes with a bad moment, then ask what you would say to a friend who had it."
+     ],
+     "Drinking more, or spending days in bed, feels like relief at first and tends to keep the stress going."
+    ]
+   },
+   {
+    "title": "When should you ask for help?",
+    "blocks": [
+     "If you feel anxious or low most days, tell your doctor. That deserves treatment in its own right, whatever the tinnitus does. If you have thoughts of harming yourself, call 112 now."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Will my tinnitus go away when the stress does?",
+    "body": "Perhaps. More often it stays but bothers you less."
+   },
+   {
+    "title": "Is relaxation enough by itself?",
+    "body": "For mild trouble it may be. If tinnitus runs your day, cognitive behavioural therapy is a better bet."
+   }
+  ],
+  "title": "Does stress make tinnitus worse?",
+  "description": "Many people hear tinnitus more when life is hard. What research shows about stress and tinnitus, and how to break the circle.",
+  "alt": "A storm cloud over the sea with calm water at the edge",
+  "answer": "Many people say so, and studies back them up in part: tinnitus often feels louder and more bothersome during stress. Researchers have not shown that stress causes tinnitus. You can work on the stress even when the sound itself will not budge."
+ },
+ "safe-listening": {
+  "sections": [
+   {
+    "title": "How does loudness change the safe time?",
+    "blocks": [
+     "Decibels do not work like kilometres. Each step up shortens the time quickly. These are the weekly limits from the World Health Organization:",
+     [
+      "80 dB: 40 hours",
+      "85 dB: 12 hours 30 minutes",
+      "90 dB: 4 hours",
+      "95 dB: 1 hour 15 minutes",
+      "100 dB: 20 minutes",
+      "105 dB: 8 minutes"
+     ],
+     "For comparison, normal conversation is around 60 dB."
+    ]
+   },
+   {
+    "title": "How do you know how loud your headphones are?",
+    "blocks": [
+     "Many phones and smartwatches estimate it for you. Look in the hearing or sound settings, where you can often set a warning as well. Without that, use the 60% rule.",
+     "Noise-cancelling headphones help on trains and planes, because you no longer turn the music up to beat the engine."
+    ]
+   },
+   {
+    "title": "What about concerts and clubs?",
+    "blocks": [
+     "Stand away from the loudspeakers. Wear earplugs that fit: roll them thin, pull your ear up and back, push the plug in and hold it until it has expanded. Take ten minutes somewhere quiet every hour."
+    ]
+   },
+   {
+    "title": "What if your ears ring afterwards?",
+    "blocks": [
+     "Ringing or muffled hearing after a loud night is a warning. It often passes, but repeated exposure can leave permanent damage. Give your ears a rest from noise. If the ringing stays, get a hearing test."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Are headphones worse than earbuds?",
+    "body": "What counts is the sound level at your ear and how long it lasts. A good fit helps with both types, since you need less volume."
+   },
+   {
+    "title": "Can I listen to music if I already have tinnitus?",
+    "body": "Yes, at a safe level. Quiet music is a relief for many people."
+   }
+  ],
+  "title": "How loud is too loud for music and headphones?",
+  "description": "Safe listening depends on volume and time. The weekly limits from the World Health Organization, and simple ways to stay under them.",
+  "alt": "A concert loudspeaker and a pair of earplugs",
+  "answer": "At 80 decibels you can listen for about 40 hours a week. At 90 decibels it is only 4 hours, and at 100 decibels 20 minutes. Keep your phone at 60% of full volume or lower, and wear earplugs at concerts."
+ },
+ "noise-at-work": {
+  "sections": [
+   {
+    "title": "What do the three numbers mean?",
+    "blocks": [
+     "The directive on noise at work, 2003/10/EC, sets two action values and one limit. They refer to average exposure over a working day or week.",
+     [
+      "80 dB is the lower action value.",
+      "85 dB is the upper action value.",
+      "87 dB is the limit, measured with hearing protection taken into account."
+     ],
+     "Countries can be stricter than this, so check your national rules too."
+    ]
+   },
+   {
+    "title": "What does the employer have to do?",
+    "blocks": [
+     "Assess the noise, measure it when needed and keep the assessment up to date. Then reduce it at the source: a quieter machine, a screen, a different way of working. Hearing protection comes last, for the noise that is left. It has to fit you.",
+     "Workers must also get information and training about the risks, and hearing checks must be available where the risk calls for them."
+    ]
+   },
+   {
+    "title": "How do you know it is too loud?",
+    "blocks": [
+     "A rough sign: you have to raise your voice to talk to someone two metres away. A sound level app on your phone gives an estimate, though not proof. Certain chemicals and vibration can add to the risk, so mention those too."
+    ]
+   },
+   {
+    "title": "What if you already have tinnitus from work?",
+    "blocks": [
+     "See a doctor and say what you do for a living. Ask for a hearing test and keep a copy. In many countries hearing damage from work can be recognised as an occupational disease, and records from the time make that easier."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can I refuse ear defenders because they are uncomfortable?",
+    "body": "Ask for another type instead. Earplugs, earmuffs and moulded protection feel quite different, and the employer has to provide something that fits."
+   },
+   {
+    "title": "Is noise below 80 dB safe?",
+    "body": "Hearing damage is unlikely below that level. It can still be tiring and make it hard to concentrate."
+   }
+  ],
+  "title": "Noise at work: what are your employer’s duties?",
+  "description": "EU rules set limits for noise at work at 80, 85 and 87 decibels. What they mean, and what to do if your ears ring after a shift.",
+  "alt": "Ear defenders resting on two gear wheels",
+  "answer": "In the EU an employer has to act once daily noise reaches 80 decibels, and has more duties from 85. The level reaching your ear must never exceed 87 decibels, counting the effect of hearing protection. If your ears ring after a shift, report it and have your hearing checked."
+ },
+ "medicines-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Which medicines are known for it?",
+    "blocks": [
+     [
+      "Aspirin, at the very high doses once used for joint disease. Ordinary doses rarely do it.",
+      "Other anti-inflammatory painkillers, mostly at high doses.",
+      "Aminoglycoside antibiotics such as gentamicin, given in hospital for serious infections.",
+      "Platinum-based cancer medicines such as cisplatin.",
+      "Quinine and some other malaria medicines, at treatment doses.",
+      "Strong water tablets called loop diuretics, at large doses."
+     ],
+     "Hospitals know about these risks. During some cancer treatments your hearing is tested along the way."
+    ]
+   },
+   {
+    "title": "Why does the leaflet for my tablets mention tinnitus?",
+    "blocks": [
+     "Leaflets list everything that people reported, including rare effects. For many common medicines tinnitus is reported in fewer than one in a thousand users, and some of those people would have got it anyway. Being ill or worried can also make you notice a sound that was there before."
+    ]
+   },
+   {
+    "title": "What should you do if it started after a new medicine?",
+    "blocks": [
+     "Write down the date you started, the dose and the date you first heard the sound. Then call your doctor or pharmacist. They may lower the dose or find an alternative, or explain why another cause is more likely.",
+     "Do not wait if you also lose hearing or feel dizzy."
+    ]
+   },
+   {
+    "title": "Is the damage permanent?",
+    "blocks": [
+     "Mostly not. Tinnitus from a medicine usually goes away after it is stopped. Some hospital antibiotics and cancer medicines are the exception, because they can harm the inner ear for good. Doctors use them when the illness is the greater danger."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can I take a painkiller for a headache if I have tinnitus?",
+    "body": "For most people an ordinary dose is fine. A few are sensitive even to small amounts, so ask a pharmacist if you have noticed a pattern."
+   },
+   {
+    "title": "Is there a medicine that treats tinnitus?",
+    "body": "No medicine is approved for it. Some help with sleep or anxiety that comes along with it."
+   }
+  ],
+  "title": "Which medicines can cause tinnitus?",
+  "description": "Some medicines can cause tinnitus, mostly at high doses. Which ones, why you should not stop on your own, and what to ask.",
+  "alt": "A medicine bottle and a few round tablets",
+  "answer": "High doses of aspirin and other anti-inflammatory painkillers, some hospital antibiotics, some cancer medicines and quinine can cause tinnitus. It often fades when the medicine is changed. Never stop a prescribed medicine on your own. Talk to the doctor who prescribed it."
+ },
+ "supplements-and-cures": {
+  "sections": [
+   {
+    "title": "What about ginkgo?",
+    "blocks": [
+     "The 2022 Cochrane review included 1,915 people. Two studies could be combined on a 100-point scale. In those, people who took ginkgo scored about one point better than those who took a placebo, which is too little to notice. The authors were unsure of the result because the studies were small or poorly run.",
+     "Ginkgo is not harmless for everyone. The review warns that serious harm was not studied in people who take it with other medicines. If you use blood thinners, ask your doctor first."
+    ]
+   },
+   {
+    "title": "And vitamins, zinc or magnesium?",
+    "blocks": [
+     "The US National Institute on Deafness and Other Communication Disorders says that vitamins, herbs and supplements have not been proven to work for tinnitus. If a blood test shows that you lack something, treat that. Do not expect the sound to go with it."
+    ]
+   },
+   {
+    "title": "How do you spot a bad claim?",
+    "blocks": [
+     [
+      "It promises a cure, or a result within days.",
+      "It relies on personal stories and does not name a single study.",
+      "It says doctors are hiding something.",
+      "It wants payment up front for a long course.",
+      "It claims to work for every kind of tinnitus."
+     ],
+     "A story from a happy customer may be true and still prove nothing. Tinnitus goes up and down by itself, and people tend to buy a remedy when it is at its worst."
+    ]
+   },
+   {
+    "title": "What is worth your money?",
+    "blocks": [
+     "Start with a hearing test. If you have hearing loss, look into hearing aids. If tinnitus upsets you, cognitive behavioural therapy has better evidence than anything sold in a jar. Soft background sound costs nothing to try."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is betahistine useful?",
+    "body": "The British guideline says that it should not be offered for tinnitus. It is sometimes prescribed for Ménière’s disease, which is a different matter."
+   },
+   {
+    "title": "Are new treatments being studied?",
+    "body": "Yes. Researchers are testing methods that combine sound with mild electrical stimulation, among others. Ask for the published results before you pay for one."
+   }
+  ],
+  "title": "Do supplements or “tinnitus cures” work?",
+  "description": "Ginkgo, vitamins and miracle devices are sold for tinnitus. What trials found, and how to spot a claim you should not trust.",
+  "alt": "A ginkgo leaf under a magnifying glass",
+  "answer": "No supplement has been shown to work for tinnitus, and there is no cure at present. Ginkgo has been tested most. A Cochrane review of 12 trials found that it may make little or no difference. Be wary of anything sold with the word “cure”."
+ },
+ "pulsatile-tinnitus": {
+  "sections": [
+   {
+    "title": "How is it different from ordinary tinnitus?",
+    "blocks": [
+     "Ordinary tinnitus is a steady ring or hiss. Pulsatile tinnitus has a beat. To check, put a finger on your wrist and compare the rhythm.",
+     "Sometimes a doctor can hear it as well, by placing a stethoscope near the ear or on the neck."
+    ]
+   },
+   {
+    "title": "What can cause it?",
+    "blocks": [
+     "Either the blood flow has changed or you have become more aware of it.",
+     [
+      "Faster flow in the whole body, for example with anaemia, an overactive thyroid, pregnancy or hard exercise",
+      "Rough or narrowed vessels, as in hardening of the arteries",
+      "Unusual vessels near the ear, some of them linked to growths that are mostly benign",
+      "Raised pressure around the brain, which also brings headaches and changes in vision",
+      "A blocked or damaged middle ear, which lets you hear your own body more clearly"
+     ]
+    ]
+   },
+   {
+    "title": "Which tests should you expect?",
+    "blocks": [
+     "The doctor will look at your eardrums, listen to your neck and test your hearing. A blood test can show anaemia or a thyroid problem. The British guideline recommends a scan for pulsatile tinnitus, usually MRI or CT, sometimes with images of the vessels.",
+     "It may take a while to get through all of this. A clear scan is good news, even if it leaves the sound unexplained."
+    ]
+   },
+   {
+    "title": "What can be done?",
+    "blocks": [
+     "If there is a cause, treating it may stop the sound. If there is none, the same things help as with other tinnitus: background sound, relaxation and cognitive behavioural therapy.",
+     "Go to emergency care if it starts suddenly together with a severe headache, weakness, trouble speaking or loss of vision."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is it dangerous?",
+    "body": "Mostly not. A few causes are serious, and that is the reason to get it checked."
+   },
+   {
+    "title": "I only hear it lying on one side. Does that count?",
+    "body": "It may simply be the pillow against your ear. Mention it if it goes on or if you also hear it sitting up."
+   }
+  ],
+  "title": "Why do I hear my heartbeat in my ear?",
+  "description": "Pulsatile tinnitus follows the rhythm of your heart. It often has a cause that can be found, so it is worth having it checked.",
+  "alt": "A heartbeat line that runs along a branching vessel",
+  "answer": "A whoosh or thump in time with your pulse is called pulsatile tinnitus. You are probably hearing blood flow near the ear. It often has a cause that doctors can find, and sometimes treat, so see a doctor even if it does not bother you."
+ },
+ "hyperacusis": {
+  "sections": [
+   {
+    "title": "What does it feel like?",
+    "blocks": [
+     "The trigger is usually something that others hardly notice: coins, a dog, a vacuum cleaner, somebody chewing. It can affect one ear or both, and it may start overnight or build up over years.",
+     "Two related problems have their own names. Misophonia is anger or disgust at particular sounds. Phonophobia is fear of sound."
+    ]
+   },
+   {
+    "title": "What causes it?",
+    "blocks": [
+     "Often nobody can say. It sometimes follows a sudden loud bang or a head injury. It is also seen with migraine, Ménière’s disease, Bell’s palsy, Lyme disease and autism. Many children go through a phase of being sensitive to sound and grow out of it."
+    ]
+   },
+   {
+    "title": "Why not just avoid noise?",
+    "blocks": [
+     "It is the natural response, and in the short term it works. Over time, though, your hearing gets used to the quiet, and normal sound feels even louder when you return to it.",
+     [
+      "Use earplugs where it really is loud, such as a building site or a concert.",
+      "Take them out for shops, offices and family dinners.",
+      "Keep a little soft sound around you at home.",
+      "Try slow breathing when a sound catches you off guard."
+     ]
+    ]
+   },
+   {
+    "title": "How is it treated?",
+    "blocks": [
+     "If there is an underlying illness, that comes first. Beyond that, a hearing specialist can guide you through sound therapy, which starts quietly and builds up over months. Cognitive behavioural therapy helps with the fear of the next loud sound. If a sound in therapy hurts, stop and tell your clinic."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Is hyperacusis the same as very good hearing?",
+    "body": "No. You do not hear softer sounds than other people. The sounds you hear feel stronger. You can have hyperacusis and hearing loss together."
+   },
+   {
+    "title": "Can it get better?",
+    "body": "It can. Sound therapy and cognitive behavioural therapy may help, and children often become less sensitive as they grow. Expect it to take time."
+   }
+  ],
+  "title": "What is hyperacusis, when everyday sounds hurt?",
+  "description": "With hyperacusis, ordinary sounds feel far too loud or even painful. How it relates to tinnitus and why hiding from sound backfires.",
+  "alt": "A teacup and spoon sending out large waves of sound",
+  "answer": "Hyperacusis means that ordinary sounds, such as clinking cups or a passing car, feel far too loud and sometimes hurt. It often comes together with tinnitus. Treatment is gradual and uses gentle sound. Wearing earplugs all day tends to make it worse."
+ },
+ "tinnitus-in-children": {
+  "sections": [
+   {
+    "title": "How common is it?",
+    "blocks": [
+     "It depends on how you ask. Studies of children in general have reported anything from about 5% to 46%. In a large Polish study of more than 43,000 children aged 11 to 13, about 3% had tinnitus constantly or regularly, and 9% of those with hearing loss did.",
+     "In the same study only 1.4% of parents said that their child had mentioned it."
+    ]
+   },
+   {
+    "title": "Which signs should you look for?",
+    "blocks": [
+     [
+      "Trouble falling asleep, or fear of quiet rooms",
+      "Hands over the ears, or complaints about noise",
+      "Drifting off in class, or problems following the teacher",
+      "Talk of a “beep”, “bees” or “a sound in my head”"
+     ],
+     "Any of these can have other causes too. They are a reason to ask."
+    ]
+   },
+   {
+    "title": "How do you talk about it?",
+    "blocks": [
+     "Ask openly and calmly, for example: “Do you ever hear a sound when it is quiet?” If the answer is yes, tell them that lots of people do and that it is not dangerous. Children take their cue from you, so try to keep any worry out of your voice.",
+     "Let a young child draw the sound or give it a silly name."
+    ]
+   },
+   {
+    "title": "What help is there?",
+    "blocks": [
+     "Start with a hearing test, because glue ear and hearing loss can be treated. A clinic can then suggest soft sound at bedtime, relaxation and support at school. Therapies that use talking and stories are recommended in Britain.",
+     "The evidence in children is thin. Treatments have hardly been tested in children, so advice rests on experience and on studies in adults."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Will my child grow out of it?",
+    "body": "Some do. Others keep it and stop paying attention to it."
+   },
+   {
+    "title": "Should school know?",
+    "body": "Yes, if it affects lessons. A seat away from noise, or permission to have quiet background sound during tests, can be enough."
+   }
+  ],
+  "title": "Can children have tinnitus?",
+  "description": "Children can have tinnitus and rarely mention it. The signs to look for, how to talk about it and where to get help.",
+  "alt": "A child’s hand holding a seashell to listen to",
+  "answer": "Yes. A 2022 review put the figure at around 13% of children, although estimates vary a lot. Children rarely bring it up. They may think that everybody hears it. Most are not troubled by it, but some need help with sleep or school."
+ },
+ "prepare-for-appointment": {
+  "sections": [
+   {
+    "title": "What should you write down?",
+    "blocks": [
+     [
+      "When it started, and what was going on at the time",
+      "One ear, both ears or the head",
+      "Steady, on and off, or beating with your pulse",
+      "What makes it better or worse",
+      "Other symptoms: hearing, dizziness, pain, headaches",
+      "What it has stopped you from doing"
+     ],
+     "The last point matters most. “I no longer read in the evening” tells a clinician more than “it is loud”."
+    ]
+   },
+   {
+    "title": "Should you keep a diary?",
+    "blocks": [
+     "For a week, yes. Note the time, the place and how much it bothered you from 0 to 10. After that, stop. Recording tinnitus for months keeps your attention on it, which is the opposite of what you want."
+    ]
+   },
+   {
+    "title": "What can you ask?",
+    "blocks": [
+     [
+      "What do you think is causing this?",
+      "Do I need a hearing test or a scan, and why or why not?",
+      "What can I try now, and how long before I judge it?",
+      "Who do I contact if it gets worse?",
+      "When do we meet again?"
+     ]
+    ]
+   },
+   {
+    "title": "What if you leave with nothing new?",
+    "blocks": [
+     "It happens, and hearing “you will have to live with it” hurts. Ask about the next step before you go: a hearing test, a referral, a therapist, a patient association. Agree on a date. If you feel you were not heard, it is reasonable to ask for a second opinion."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can I bring someone along?",
+    "body": "Yes, and it is a good idea. Two people remember more than one, and someone who lives with you may have noticed other changes."
+   },
+   {
+    "title": "Should I send my notes to HermoHealth?",
+    "body": "Please do not. We do not provide care, and your health details belong with you and your clinician."
+   }
+  ],
+  "title": "How do you prepare for a tinnitus appointment?",
+  "description": "Ten minutes of notes can make a short appointment far more useful. What to write down, what to bring and what to ask.",
+  "alt": "An open notebook with a pencil and a cup",
+  "answer": "Write down when the sound began, what it is like, when it bothers you most and what you want to be able to do again. Bring your list of medicines and any earlier hearing tests. Pick your three most important questions and ask them first."
+ },
+ "tinnitus-apps": {
+  "sections": [
+   {
+    "title": "What kinds of apps are there?",
+    "blocks": [
+     "Most play sounds. Others let you track your tinnitus, test your hearing or measure how loud a room is. A smaller group offers exercises from cognitive behavioural therapy."
+    ]
+   },
+   {
+    "title": "What did reviews find?",
+    "blocks": [
+     "A review published in 2020 looked at 87 apps linked to tinnitus and found no clinical validation of apps for CBT in tinnitus. A later one analysed 21 apps in German. Their average quality was 3.4 out of 5, and only one had been studied at all, in small studies without a control group.",
+     "Elements that are known to help, such as working with unhelpful thoughts, were rare."
+    ]
+   },
+   {
+    "title": "What works better?",
+    "blocks": [
+     "Online courses with a person behind them. In a randomised trial with 158 adults in the United States, audiologist-guided online CBT lowered tinnitus distress more than weekly check-ins did. In a British study, people who had done such a programme still had the benefit after a year, although that follow-up had no comparison group.",
+     "The catch is that you have to do the work. In the American trial fewer than half filled in the last questionnaire."
+    ]
+   },
+   {
+    "title": "What should you check first?",
+    "blocks": [
+     [
+      "Who made it, and is there a clinician involved?",
+      "Does it name a study, and is the study about this app?",
+      "Does it promise a cure? Then skip it.",
+      "What happens to your health data, and can you delete it?",
+      "What does it cost after the trial period?"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Can an app replace a hearing test?",
+    "body": "No. It can hint at a problem. A proper test needs a quiet room and checked equipment."
+   },
+   {
+    "title": "Is HermoHealth a tinnitus app?",
+    "body": "No. We are developing software for hearing-care professionals. It is not available yet, and it has not been shown to help patients."
+   }
+  ],
+  "title": "Are tinnitus apps worth using?",
+  "description": "There are hundreds of tinnitus apps and few have been tested. What research says, and a short checklist before you download one.",
+  "alt": "A phone with a sound wave leaving the screen",
+  "answer": "Some are useful, for instance for playing soft sound at night. Few have been tested. The best evidence is for structured online programmes of cognitive behavioural therapy with support from a professional. Check who made an app and what it does with your data."
+ }
+}

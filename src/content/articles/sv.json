@@ -1,0 +1,984 @@
+{
+ "what-is-tinnitus": {
+  "sections": [
+   {
+    "title": "Hur låter tinnitus?",
+    "blocks": [
+     "De flesta säger att det ringer i öronen, men andra hör surr, dån, sus eller väsande. En del hör något som liknar musik. Ljudet kan sitta i ena örat, i båda eller kännas som om det kommer mitt inifrån huvudet. Det kan finnas hela dagen eller komma och gå.",
+     "I sällsynta fall kan också en läkare höra ljudet med stetoskop. Det kallas objektiv tinnitus och har ofta en orsak som går att behandla."
+    ]
+   },
+   {
+    "title": "Hur många har det?",
+    "blocks": [
+     "En översikt i JAMA Neurology 2022 samlade tiotals undersökningar. Den uppskattade att 14,4 procent av alla vuxna har tinnitus och att 2,3 procent har svår tinnitus. Det är mer än 740 miljoner vuxna i världen.",
+     "Åldern spelar roll. Uppskattningen var knappt 10 procent bland personer mellan 18 och 44 år och nästan 24 procent över 65. Mellan män och kvinnor fanns ingen tydlig skillnad."
+    ]
+   },
+   {
+    "title": "Var kommer ljudet ifrån?",
+    "blocks": [
+     "Forskarna har inget fullständigt svar än. En ledande teori är att en skada i innerörat förändrar signalerna till hjärnan, och att hjärnans hörselområde börjar skapa ett eget ljud. Områden som styr uppmärksamhet och känslor kan också vara inblandade. Det kan förklara varför samma ljud förstör en dag och knappt märks en annan."
+    ]
+   },
+   {
+    "title": "Går det över?",
+    "blocks": [
+     "Det kan det göra. Tinnitus efter en högljudd konsert eller en öroninflammation avtar ofta av sig själv. När den har varat i tre månader kallas den kronisk. Kronisk tinnitus försvinner mer sällan, men hos en del går den över efter flera år, och många lägger med tiden mindre märke till den."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är tinnitus en sjukdom?",
+    "body": "Nej. Det är ett symtom, och de flesta som har det har också någon grad av hörselnedsättning."
+   },
+   {
+    "title": "Kan tinnitus göra mig döv?",
+    "body": "Nej. Enligt Världshälsoorganisationen WHO orsakar tinnitus inte hörselnedsättning. Däremot kan den göra det svårare att koncentrera sig på tal, och det kan kännas som om man hör dåligt."
+   }
+  ],
+  "title": "Vad är tinnitus, och hur vanligt är det?",
+  "description": "Tinnitus är ett ljud utan yttre källa. Hur det kan låta, hur många som har det och hur länge det brukar hålla i sig.",
+  "alt": "Ett öra med ljudringar som sprider sig inifrån",
+  "answer": "Tinnitus betyder att du hör ett ljud, till exempel ringningar, surr eller väsande, som inte har någon källa utanför kroppen. Ungefär 14 procent av alla vuxna har någon form av tinnitus och omkring 2 procent har svår tinnitus. Det är oftast ofarligt, och det finns sätt att göra det lättare att leva med."
+ },
+ "causes-of-tinnitus": {
+  "sections": [
+   {
+    "title": "Vilka orsaker är vanligast?",
+    "blocks": [
+     "De flesta med tinnitus har fått sämre hörsel av ålder eller buller. Starka ljud skadar de små hårcellerna i innerörat. Skadan kan gå över eller bli kvar.",
+     [
+      "Hörselnedsättning som kommer med åldern",
+      "Starkt buller på jobbet, på konserter eller i hörlurar",
+      "Vaxpropp eller öroninflammation",
+      "Vissa läkemedel, oftast i höga doser",
+      "Ett slag mot huvudet eller en nackskada"
+     ]
+    ]
+   },
+   {
+    "title": "Vilka är mindre vanliga?",
+    "blocks": [
+     "Ménières sjukdom kan ge tinnitus tillsammans med yrsel och hörselnedsättning. Det kan också spända käkar, till exempel om du gnisslar tänder. Tinnitus har dessutom setts vid sköldkörtelsjukdom, blodbrist, migrän och diabetes.",
+     "En sällsynt orsak är en godartad tumör på balansnerven, ett vestibularisschwannom. Det är ett skäl till att läkaren kan vilja göra en röntgenundersökning när ljudet bara finns på ena sidan."
+    ]
+   },
+   {
+    "title": "Orsakar stress tinnitus?",
+    "blocks": [
+     "Många lägger märke till sin tinnitus under en tung period och säger att stress gör den starkare. Forskarna ser ett samband men har inte visat att stress är orsaken."
+    ]
+   },
+   {
+    "title": "Går orsaken att behandla?",
+    "blocks": [
+     "Ibland. Om det är vax kan ljudet försvinna när vaxet tas bort. Detsamma gäller en inflammation som läker. När orsaken är en bestående hörselnedsättning blir målet att tinnitusen ska störa mindre."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kan kaffe orsaka tinnitus?",
+    "body": "Underlaget är oklart. WHO nämner koffein, alkohol och tobak som möjliga faktorer och skriver att studierna inte är överens."
+   },
+   {
+    "title": "Varför har jag tinnitus bara i ena örat?",
+    "body": "Det kan bero på vax eller en hörselnedsättning på den sidan. Låt undersöka det om det håller i sig, för ensidig tinnitus kräver ibland en röntgenundersökning."
+   }
+  ],
+  "title": "Vad beror tinnitus på?",
+  "description": "Hörselnedsättning och buller ligger bakom det mesta av all tinnitus. Här är de andra orsakerna, och de som läkaren kan behandla.",
+  "alt": "Färgade trådar som möts i en punkt från olika håll",
+  "answer": "Oftast finns en hörselnedsättning eller tid i starkt buller bakom. Vaxproppar, öroninflammation, vissa läkemedel och skador på huvud eller nacke kan också utlösa tinnitus. Ibland hittar man ingen orsak, och det betyder inte att något har missats."
+ },
+ "when-to-see-a-doctor": {
+  "sections": [
+   {
+    "title": "Vilka tecken är akuta?",
+    "blocks": [
+     "Ring 112 eller åk till närmaste akutmottagning om tinnitusen kommer tillsammans med något av detta:",
+     [
+      "en ny huvudskada",
+      "plötsligt sämre hörsel på ett eller båda öronen",
+      "svaga muskler i ansiktet",
+      "en känsla av att rummet snurrar"
+     ],
+     "Plötslig hörselförlust är lätt att skylla på ett igentäppt öra. Vänta inte för att se om det går över. Enligt brittiska riktlinjer ska en specialist bedöma dig inom 24 timmar om hörseln har försvunnit under högst tre dagar den senaste månaden.",
+     "Om tinnitus har fått dig att tänka på att avsluta ditt liv, ring 112 nu. Det är lika akut som allt annat på listan, och det finns hjälp."
+    ]
+   },
+   {
+    "title": "När räcker en vanlig tid?",
+    "blocks": [
+     "Sök vård om du hör ljudet större delen av tiden, om det blir värre eller om det gör dig sömnlös, orolig eller nedstämd. Gör det också om det bara hörs i ena örat eller följer hjärtslagen.",
+     "Började det efter en högljudd kväll? Det lugnar sig ofta av sig själv. Annars bör du göra ett hörseltest."
+    ]
+   },
+   {
+    "title": "Vad gör läkaren?",
+    "blocks": [
+     "Läkaren frågar när det började, vilka läkemedel du tar och hur det påverkar dina dagar. Därefter tittar läkaren i öronen efter vax eller infektion. Du kan få en remiss till hörselprov eller till en öron-, näs- och halsläkare.",
+     "De flesta behöver ingen röntgenundersökning. Den är aktuell främst när tinnitusen sitter på ena sidan, slår i takt med pulsen eller kommer med andra symtom."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är tinnitus oftast ett tecken på något allvarligt?",
+    "body": "Nej. Den hänger sällan ihop med en allvarlig sjukdom. Tecknen ovan hjälper till att hitta de få fall där den gör det."
+   },
+   {
+    "title": "Är det någon mening att gå om det inte finns något botemedel?",
+    "body": "Ja. Vissa orsaker går att behandla, och för övriga finns bra stöd."
+   }
+  ],
+  "title": "När ska du söka vård för tinnitus?",
+  "description": "Vissa tecken vid tinnitus kräver akut vård, andra en vanlig tid. En kort guide till skillnaden.",
+  "alt": "Ett stetoskop i en lös ögla",
+  "answer": "Åk till en akutmottagning om tinnitusen börjar efter en huvudskada eller kommer med plötslig hörselförlust, svaghet i ansiktet eller yrsel där allt snurrar. Boka en vanlig tid om den har varat i tre månader, blir värre, slår i takt med pulsen eller påverkar sömn eller humör."
+ },
+ "tinnitus-and-sleep": {
+  "sections": [
+   {
+    "title": "Varför känns den starkare i sängen?",
+    "blocks": [
+     "På dagen konkurrerar omgivningen med tinnitusen: trafik, röster, en fläkt. På natten finns ingen konkurrens, och uppmärksamheten har inget annat att fästa sig vid. Oro över sömnen håller dig vaken, och ju vaknare du är, desto lättare hör du ljudet."
+    ]
+   },
+   {
+    "title": "Hur vanliga är sömnproblem?",
+    "blocks": [
+     "Vanliga, även om siffrorna varierar. I en översikt fann de flesta studierna sömnlöshet hos över 40 procent av dem som har tinnitus. Den enda studien med en riktig diagnostisk intervju kom fram till 27 procent."
+    ]
+   },
+   {
+    "title": "Vad kan du prova hemma?",
+    "blocks": [
+     [
+      "Spela ett mjukt ljud, till exempel regn eller en fläkt, precis så högt att det blandas med tinnitusen.",
+      "Gå och lägg dig och stig upp vid samma tid, även på helgen.",
+      "Hoppa över kaffe och alkohol på kvällen.",
+      "Lägg hård träning tidigare på dagen.",
+      "Prova långsam andning, eller spänn och slappna av en muskelgrupp i taget."
+     ],
+     "Ge det några veckor. En dålig natt säger inte så mycket."
+    ]
+   },
+   {
+    "title": "Vad gör du om det inte räcker?",
+    "blocks": [
+     "KBT-I är ett kort behandlingsprogram som arbetar med de vanor och tankar som håller sömnlösheten vid liv. I en randomiserad studie från 2022 minskade det besvären av tinnitus och förbättrade sömnen mer än vanlig audiologisk vård eller en sömngrupp. Än så länge har få studier gällt personer med tinnitus. Om sömnlöshet i allmänhet finns det mycket mer forskning.",
+     "Sömnproblem som har pågått i månader förtjänar en egen läkartid. Berätta då om både tinnitusen och sömnen."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ska jag sova med öronproppar?",
+    "body": "Oftast inte på grund av tinnitus. Proppar gör rummet tystare, och då kan tinnitusen märkas mer."
+   },
+   {
+    "title": "Går det bra att ha ljud på hela natten?",
+    "body": "Ja, om det är svagt. Håll det tydligt under vanlig samtalsnivå."
+   }
+  ],
+  "title": "Varför är tinnitus värre på natten, och vad hjälper dig att sova?",
+  "description": "I ett tyst sovrum märks tinnitus mer. Vad forskningen säger om tinnitus och sömnlöshet, och vad du kan prova redan i kväll.",
+  "alt": "En måne över ett tyst sovrumsfönster",
+  "answer": "I ett tyst rum finns inget som täcker ljudet, så tinnitusen märks tydligare. Svagt bakgrundsljud, fasta sovtider och avslappning hjälper en del. Om dålig sömn har blivit ett mönster, fråga efter kognitiv beteendeterapi mot sömnlöshet, KBT-I."
+ },
+ "tinnitus-and-hearing-loss": {
+  "sections": [
+   {
+    "title": "Vilket kommer först?",
+    "blocks": [
+     "Oftast hörselnedsättningen. När innerörat är skadat får hjärnan svagare signaler för vissa tonhöjder. Enligt en teori ökar hjärnans hörselcentrum då sin egen aktivitet, och resultatet hörs som tinnitus.",
+     "Åt andra hållet fungerar det inte. Tinnitus skadar inte hörseln."
+    ]
+   },
+   {
+    "title": "Kan man ha det ena utan det andra?",
+    "blocks": [
+     "Ja. Många med hörselnedsättning får aldrig tinnitus, och en del med tinnitus har ett normalt hörselprov. Ett vanligt prov mäter inte allt, så ett normalt resultat betyder inte att du inbillade dig ljudet."
+    ]
+   },
+   {
+    "title": "Hur märks en begynnande hörselnedsättning?",
+    "blocks": [
+     "Den smyger sig på. De höga tonerna försvinner först, så fågelsången tystnar och tal låter mumlande, särskilt på ett bullrigt kafé. Du kanske tycker att andra talar otydligt.",
+     [
+      "Du ber ofta folk att upprepa sig",
+      "Teven står högre än de andra vill",
+      "Telefonsamtal gör dig trött"
+     ]
+    ]
+   },
+   {
+    "title": "Vad bör du göra åt det?",
+    "blocks": [
+     "Boka ett hörselprov. Om nedsättningen har betydelse ger hörapparater tillbaka en del av ljuden som saknas, och vissa märker sin tinnitus mindre när de bär dem. Skydda den hörsel du har kvar, för buller lägger till ny skada."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Blir tinnitusen värre när hörseln blir sämre?",
+    "body": "Inte alltid. Hos en del är tinnitusen oförändrad i flera år medan hörseln ändras."
+   },
+   {
+    "title": "Jag hör bra. Behöver jag ändå ett prov?",
+    "body": "Ja, om tinnitusen håller i sig. En tidig hörselnedsättning är lätt att missa utan prov."
+   }
+  ],
+  "title": "Hur hänger tinnitus och hörselnedsättning ihop?",
+  "description": "De flesta med tinnitus har också en hörselnedsättning, ofta utan att veta om det. Varför de följs åt och varför ett hörselprov är värt besväret.",
+  "alt": "Kullar som sluttar från vänster till höger som en hörselkurva",
+  "answer": "Hörselnedsättning är den viktigaste riskfaktorn för tinnitus, och de flesta med tinnitus har någon grad av den. Den kan vara så lätt att du inte märker något i vardagen. Ett hörselprov visar den, och behandling kan göra det lättare att leva med tinnitusen också."
+ },
+ "hearing-test": {
+  "sections": [
+   {
+    "title": "Vilka är de viktigaste proven?",
+    "blocks": [
+     "Tonaudiometri är provet med knappen. Tonerna blir svagare tills du inte hör dem längre, först i ena örat och sedan i det andra.",
+     "Vid ett talprov upprepar du ord. Det visar hur bra du uppfattar tal, vilket en ton inte kan göra. Vid tympanometri sätts en liten mjuk propp i hörselgången, och en lätt ändring av lufttrycket visar hur trumhinnan rör sig."
+    ]
+   },
+   {
+    "title": "Kan man mäta själva tinnitusen?",
+    "blocks": [
+     "Ingen maskin kan mäta det du hör. På en del ställen får du jämföra din tinnitus med en ton. Den brittiska riktlinjen avråder från att använda det i bedömningen och rekommenderar att man i stället frågar hur tinnitusen påverkar livet.",
+     "Du kan också få ett frågeformulär. Svaren går att jämföra med senare."
+    ]
+   },
+   {
+    "title": "Hur läser man resultatet?",
+    "blocks": [
+     "Resultatet är en kurva som kallas audiogram. Låga toner står till vänster och höga till höger. Ju längre ner en markering sitter, desto starkare måste ljudet vara innan du hörde det. En kurva som sluttar nedåt åt höger är typisk för ålder eller buller.",
+     "Be om en kopia. Den är bra att ha nästa gång."
+    ]
+   },
+   {
+    "title": "Hur förbereder du dig?",
+    "blocks": [
+     [
+      "Undvik starkt buller dagen före om du kan.",
+      "Ta med tidigare resultat och en lista över dina läkemedel.",
+      "Säg till om ljud gör tinnitusen värre eller om vissa ljud gör ont."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Vad gör jag om resultatet är normalt?",
+    "body": "Då hör du de vanliga tonerna bra. Du kan ändå ha tinnitus, och du kan ändå få hjälp med den."
+   },
+   {
+    "title": "Blir tinnitusen värre av ett hörselprov?",
+    "body": "Tonerna är för det mesta svaga. En del märker tinnitusen mer en stund efteråt, eftersom de har lyssnat så noga."
+   }
+  ],
+  "title": "Vad händer vid ett hörselprov för tinnitus?",
+  "description": "Hörlurar, pip och ett audiogram: vad som händer vid ett hörselprov, hur lång tid det tar och vad resultatet betyder.",
+  "alt": "Hörlurar och en rad toner från stark till svag",
+  "answer": "Du sitter i ett tyst rum med hörlurar och trycker på en knapp varje gång du hör en ton. Besöket tar mellan 15 minuter och en timme och ska inte göra ont. Resultatet visar hur bra du hör olika tonhöjder, och det hjälper till att förklara tinnitus."
+ },
+ "tinnitus-questionnaires": {
+  "sections": [
+   {
+    "title": "Vad handlar frågorna om?",
+    "blocks": [
+     "Tinnitus Functional Index (TFI) gäller den senaste veckan. Du svarar från 0 till 10 på varje fråga. De handlar om hur påträngande ljudet är, känslan av kontroll, koncentration, sömn, hörsel, avkoppling, livskvalitet och känslor.",
+     "Tinnitus Handicap Inventory (THI) är äldre och enklare. Du svarar ja, ibland eller nej."
+    ]
+   },
+   {
+    "title": "Varför mäter man inte bara styrkan?",
+    "blocks": [
+     "Därför att styrkan säger lite om besväret. Två personer kan beskriva samma svaga väsande, och den ena sover gott medan den andra har slutat gå ut. Kliniken behöver veta vad tinnitusen hindrar dig från att göra."
+    ]
+   },
+   {
+    "title": "Vad är en verklig förändring?",
+    "blocks": [
+     "Poängen rör sig lite från vecka till vecka utan särskilt skäl. De som utvecklade TFI föreslog att en sänkning på ungefär 13 poäng betyder något. En senare brittisk studie med frivilliga var strängare och rekommenderade 23 poäng för den gruppen.",
+     "Dra alltså inga stora slutsatser av fyra eller fem poäng."
+    ]
+   },
+   {
+    "title": "Vad kan poängen inte säga?",
+    "blocks": [
+     "Den säger inget om orsaken. Den visar inte läkaren om du behöver röntgas. Den påverkas också av hur veckan har varit, så en tung månad på jobbet kan höja den. Siffran gör störst nytta som början på ett samtal och som jämförelse med dina egna tidigare resultat."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kan jag fylla i ett formulär hemma?",
+    "body": "Ja, men gå igenom resultatet med någon i vården som kan se resten av bilden."
+   },
+   {
+    "title": "Finns det formulär för barn?",
+    "body": "Vuxenversionerna är inte validerade för barn. Kliniker använder enklare skalor, teckningar eller lek."
+   }
+  ],
+  "title": "Hur mäter man ett ljud som bara du hör?",
+  "description": "Kliniker använder frågeformulär som TFI och THI för att ta reda på hur tinnitus påverkar livet. Vad poängen säger och inte säger.",
+  "alt": "Ett papper med reglage i olika lägen",
+  "answer": "Ingen apparat kan spela in tinnitus, så klinikerna mäter vad den gör med ditt liv. Två kända formulär, Tinnitus Functional Index och Tinnitus Handicap Inventory, har 25 frågor var och en skala från 0 till 100. Högre poäng betyder större problem."
+ },
+ "sound-therapy": {
+  "sections": [
+   {
+    "title": "Vad är ljudterapi?",
+    "blocks": [
+     "All planerad användning av ljud för att tinnitusen ska märkas mindre. Ljudet kan komma från en fläkt, en telefon, en apparat på nattduksbordet eller en liten enhet i örat som liknar en hörapparat. Det kan dölja tinnitusen, dra bort uppmärksamheten från den eller hjälpa dig att vänja dig."
+    ]
+   },
+   {
+    "title": "Vad säger forskningen?",
+    "blocks": [
+     "Cochrane-översikten från 2018 omfattade åtta studier med 590 vuxna. Ingen jämförde ljudterapi med väntelista eller placebo. I den enda studien som ställde hörapparater mot ljudgeneratorer blev båda grupperna ungefär lika mycket bättre.",
+     "Svagt underlag bevisar inte att en metod är verkningslös. Det betyder att vi inte kan säga hur stor del av hjälpen som kommer från ljudet."
+    ]
+   },
+   {
+    "title": "Hur kan du prova?",
+    "blocks": [
+     [
+      "Välj ett ljud som du tycker är tråkigt eller behagligt. Undvik sådant som du börjar lyssna på.",
+      "Ställ in det så att du fortfarande hör tinnitusen svagt bakom.",
+      "Börja med dina svåraste stunder, till exempel när du läser eller ska somna.",
+      "Håll volymen låg, särskilt i hörlurar."
+     ],
+     "Du behöver inte köpa något för att ta reda på om det passar dig. En gratisapp eller ett öppet fönster räcker."
+    ]
+   },
+   {
+    "title": "När räcker det inte?",
+    "blocks": [
+     "Om tinnitusen gör dig orolig eller hindrar dig från att leva som du vill lär ljud inte lösa det ensamt. För den sortens besvär har kognitiv beteendeterapi starkare stöd, och de två går att kombinera."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är vitt brus bättre än andra ljud?",
+    "body": "Vi har inte hittat något bra underlag för att ett visst ljud fungerar bäst. Använd det du tycker om."
+   },
+   {
+    "title": "Kan ljudterapi bota tinnitus?",
+    "body": "Nej. Målet är att du ska lägga märke till den mer sällan."
+   }
+  ],
+  "title": "Hjälper ljudterapi mot tinnitus?",
+  "description": "Ljudterapi använder bakgrundsljud så att tinnitus märks mindre. Vad studierna visar, vad man inte vet och hur du provar säkert.",
+  "alt": "Regn över ett lugnt hav bredvid en liten högtalare",
+  "answer": "Många tycker att ett mjukt bakgrundsljud hjälper, särskilt i tysta rum och vid läggdags. Forskningsstödet är svagare än reklamen antyder. En Cochrane-översikt fann inga bra belägg för att ljudapparater är bättre än ingen behandling, främst för att rätt studier inte hade gjorts."
+ },
+ "cognitive-behavioural-therapy": {
+  "sections": [
+   {
+    "title": "Varför samtalsbehandling mot ett ljud?",
+    "blocks": [
+     "För att en stor del av lidandet kommer av det som händer efter ljudet: ”Det här tar aldrig slut. Jag kommer inte att sova. Jag klarar inte jobbet.” Sådana tankar höjer beredskapen, och beredskapen håller kvar uppmärksamheten vid tinnitusen. KBT arbetar med den cirkeln.",
+     "Det betyder inte att du inbillar dig tinnitusen. Ljudet är verkligt för dig, och det är besvären också."
+    ]
+   },
+   {
+    "title": "Vad gör man på träffarna?",
+    "blocks": [
+     "Du lär dig upptäcka tankar som gör en svår stund värre och prova om de stämmer. Du går också steg för steg tillbaka till sådant du har undvikit, till exempel tysta rum eller kvällar med vänner. Avslappning ingår ofta. I studierna pågick behandlingen i 3 till 22 veckor, på plats eller via nätet."
+    ]
+   },
+   {
+    "title": "Hur starkt är underlaget?",
+    "blocks": [
+     "Översikten omfattade 2 733 personer. Jämfört med ingen behandling sänkte KBT poängen på en tinnitusskala med 100 steg med ungefär 11, och 7 poäng räknas som en betydelsefull förändring. Författarna bedömde att det mesta av underlaget var svagt.",
+     "Allvarliga biverkningar var sällsynta. Översikten hittade inga studier som följde deltagarna i 6 eller 12 månader, så effekten på längre sikt är mer osäker."
+    ]
+   },
+   {
+    "title": "Hur får du KBT?",
+    "blocks": [
+     "Fråga läkaren eller audionomen vad som finns där du bor. En terapeut som kan tinnitus är bäst. Finns ingen sådan kan någon med erfarenhet av ångest eller sömnlöshet också hjälpa."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Fungerar KBT på nätet?",
+    "body": "Det kan den göra. I en randomiserad studie i USA minskade nätbaserad KBT med stöd av audionom tinnitusbesvären mer än kontakt en gång i veckan."
+   },
+   {
+    "title": "Måste jag vara deprimerad för att få KBT?",
+    "body": "Nej. Den är till för alla vars liv påverkas av tinnitus."
+   }
+  ],
+  "title": "Vad kan KBT göra mot tinnitus?",
+  "description": "KBT tar inte bort ljudet. Den kan minska besvären av tinnitus och är bättre undersökt än de flesta andra metoder.",
+  "alt": "Ett trassligt garn som blir en jämn linje",
+  "answer": "Kognitiv beteendeterapi, KBT, gör inte tinnitusen svagare. Den förändrar hur du reagerar på den, så att ljudet tar mindre plats i livet. En Cochrane-översikt av 28 studier visade att KBT kan minska tinnitusens påverkan när behandlingen är slut."
+ },
+ "hearing-aids-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Hur kan en hörapparat påverka tinnitus?",
+    "blocks": [
+     "Den förstärker ljuden omkring dig, så tinnitusen får mer konkurrens. Samtal tar dessutom mindre kraft, och du är piggare på kvällen. Vissa hörapparater har också en egen ljudgenerator."
+    ]
+   },
+   {
+    "title": "Vad visar studierna?",
+    "blocks": [
+     "Underlaget är blygsamt. I en studie i Cochrane-översikten från 2018 hjälpte hörapparater ungefär lika mycket som ljudgeneratorer. Tre små studier såg ingen tydlig skillnad mellan vanliga hörapparater och sådana med inbyggd ljudgenerator.",
+     "Betala alltså inte extra för en tinnitusfunktion innan du har provat en vanlig hörapparat."
+    ]
+   },
+   {
+    "title": "Vem bör överväga det?",
+    "blocks": [
+     "Den brittiska riktlinjen är praktisk. Hörapparat kan övervägas när någon har tinnitus och hörselnedsättning, även om samtal fungerar bra. Den rekommenderas inte till personer med normal hörsel."
+    ]
+   },
+   {
+    "title": "Vad kan du vänta dig de första veckorna?",
+    "blocks": [
+     "Vardagsljud kan verka starkare än du väntat dig. Din egen röst kan låta konstig. Det brukar gå över när du vänjer dig, och inställningarna går att ändra.",
+     [
+      "Bär apparaten en del av dagen i början och öka sedan.",
+      "Anteckna var den hjälper och var den inte gör det.",
+      "Gå på återbesöket. Finjustering är en vanlig del av det hela."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Försvinner tinnitusen när jag tar ut hörapparaten?",
+    "body": "Den känns troligen som förut. En del märker att lättnaden sitter i en stund."
+   },
+   {
+    "title": "Kan hörapparater göra tinnitusen värre?",
+    "body": "En väl inställd apparat bör inte göra det. Om din verkar göra det, säg till, för inställningarna kan vara för starka."
+   }
+  ],
+  "title": "Hjälper hörapparat mot tinnitus?",
+  "description": "Har du både hörselnedsättning och tinnitus kan en hörapparat hjälpa mot båda. Vad du kan vänta dig, och när den är fel val.",
+  "alt": "En liten hörapparat med mjuka ljudvågor omkring",
+  "answer": "Det kan den göra om du också har en hörselnedsättning. Hörapparaten ger tillbaka vardagens ljud, och bland dem märks tinnitusen mindre. Har du normal hörsel avråder riktlinjerna från hörapparat enbart mot tinnitus."
+ },
+ "tinnitus-and-stress": {
+  "sections": [
+   {
+    "title": "Vad har studierna visat?",
+    "blocks": [
+     "En översikt från 2021 gick igenom 50 studier om stress och tinnitus hos vuxna. Många berättade att tinnitusen var starkare och mer irriterande när de var stressade. Sambandet var tydligare i vissa studier än i andra, beroende på hur stressen mättes, och författarna efterlyste bättre forskning.",
+     "Personer med långvarig tinnitus har också ofta ångest och nedstämdhet. Det är svårt att säga vad som leder till vad."
+    ]
+   },
+   {
+    "title": "Varför driver de på varandra?",
+    "blocks": [
+     "Stress gör dig vaksam. Om du ser tinnitusen som ett hot kontrollerar hjärnan den hela tiden, och då märks den mer. Sedan sover du dåligt, orkar mindre nästa dag, och ljudet känns värre igen.",
+     "En del börjar använda tinnitusen som mätare. När den stiger vet de att det är dags att dra ner på takten."
+    ]
+   },
+   {
+    "title": "Vad hjälper?",
+    "blocks": [
+     [
+      "Ta tid för avslappning varje dag, även bra dagar. Det är en färdighet som kräver övning.",
+      "Rör på dig på ett sätt som passar din ork.",
+      "Träffa folk och gör sådant du tycker om.",
+      "Skriv ner tanken som kommer i en svår stund och fråga dig vad du skulle säga till en vän."
+     ],
+     "Alkohol eller att stanna i sängen känns skönt först men håller ofta stressen vid liv."
+    ]
+   },
+   {
+    "title": "När är det dags att be om hjälp?",
+    "blocks": [
+     "Om du är orolig eller nedstämd de flesta dagar, berätta det för en läkare. Det går att behandla oavsett vad tinnitusen gör. Om du tänker på att skada dig själv, ring 112 nu."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Försvinner tinnitusen när stressen släpper?",
+    "body": "Kanske. Oftare finns den kvar men stör mindre."
+   },
+   {
+    "title": "Räcker det med avslappning?",
+    "body": "Vid lätta besvär kan det räcka. Om tinnitusen styr dina dagar är kognitiv beteendeterapi ett bättre val."
+   }
+  ],
+  "title": "Blir tinnitus värre av stress?",
+  "description": "Många hör sin tinnitus tydligare när livet är tungt. Vad forskningen säger om stress, och hur du bryter cirkeln.",
+  "alt": "Ett åskmoln över havet, med lugnt vatten vid kanten",
+  "answer": "Många säger det, och studierna ger dem delvis rätt: tinnitus upplevs ofta som starkare och jobbigare under stress. Forskarna har inte visat att stress orsakar tinnitus. Stressen går att påverka, även när ljudet är oförändrat."
+ },
+ "safe-listening": {
+  "sections": [
+   {
+    "title": "Hur förändrar volymen den säkra tiden?",
+    "blocks": [
+     "Decibel fungerar inte som kilometer. Varje steg uppåt kortar tiden snabbt. Det här är Världshälsoorganisationens gränser per vecka:",
+     [
+      "80 dB: 40 timmar",
+      "85 dB: 12 timmar 30 minuter",
+      "90 dB: 4 timmar",
+      "95 dB: 1 timme 15 minuter",
+      "100 dB: 20 minuter",
+      "105 dB: 8 minuter"
+     ],
+     "Som jämförelse ligger ett vanligt samtal på omkring 60 dB."
+    ]
+   },
+   {
+    "title": "Hur vet du hur högt hörlurarna låter?",
+    "blocks": [
+     "Många telefoner och klockor gör en uppskattning åt dig. Leta i inställningarna för hörsel eller ljud, där du ofta också kan ställa in en varning. Saknas funktionen kan du följa 60-procentsregeln.",
+     "Brusreducerande hörlurar är bra på tåg och flyg, eftersom du slipper höja musiken över motorn."
+    ]
+   },
+   {
+    "title": "Hur gör du på konserter och klubbar?",
+    "blocks": [
+     "Stå långt från högtalarna. Använd öronproppar som sitter rätt: rulla proppen smal, dra örat uppåt och bakåt, för in den och håll kvar tills den har svällt. Ta tio minuter på en tystare plats varje timme."
+    ]
+   },
+   {
+    "title": "Vad gör du om det ringer efteråt?",
+    "blocks": [
+     "Ringningar eller dov hörsel efter en högljudd kväll är en varning. Det går ofta över, men upprepad exponering kan ge skador som blir kvar. Låt öronen vila från buller. Om ringningarna fortsätter, gör ett hörselprov."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är hörlurar som täcker örat bättre än öronsnäckor?",
+    "body": "Det avgörande är ljudnivån vid örat och hur länge du lyssnar. Bra passform hjälper i båda fallen, eftersom du behöver mindre volym."
+   },
+   {
+    "title": "Kan jag lyssna på musik om jag redan har tinnitus?",
+    "body": "Ja, på säker volym. Svag musik hjälper många."
+   }
+  ],
+  "title": "Hur högt är för högt för musik och hörlurar?",
+  "description": "Säker lyssning handlar om volym och tid. WHO:s gränser per vecka, och enkla sätt att hålla sig under dem.",
+  "alt": "En konserthögtalare och ett par öronproppar",
+  "answer": "Vid 80 decibel kan du lyssna ungefär 40 timmar i veckan. Vid 90 decibel är gränsen bara 4 timmar, och vid 100 decibel 20 minuter. Håll telefonen på högst 60 procent och använd öronproppar på konserter."
+ },
+ "noise-at-work": {
+  "sections": [
+   {
+    "title": "Vad betyder de tre siffrorna?",
+    "blocks": [
+     "Bullerdirektivet 2003/10/EG har två insatsvärden och ett gränsvärde. De gäller genomsnittlig exponering under en arbetsdag eller arbetsvecka.",
+     [
+      "80 dB är det lägre insatsvärdet.",
+      "85 dB är det övre insatsvärdet.",
+      "87 dB är gränsvärdet, där hörselskydden räknas in."
+     ],
+     "Länder får ha strängare regler, så kontrollera också vad som gäller nationellt."
+    ]
+   },
+   {
+    "title": "Vad måste arbetsgivaren göra?",
+    "blocks": [
+     "Bedöma bullret, mäta det vid behov och hålla bedömningen aktuell. Därefter ska bullret minskas vid källan: en tystare maskin, en skärm, ett annat arbetssätt. Hörselskydd kommer sist, för det buller som är kvar. De måste passa dig.",
+     "Arbetstagarna ska också få information och utbildning om riskerna, och hörseln ska kunna följas upp när risken kräver det."
+    ]
+   },
+   {
+    "title": "Hur vet du om det är för högt?",
+    "blocks": [
+     "Ett grovt tecken: du måste höja rösten för att prata med någon på två meters avstånd. En ljudmätare i telefonen ger en uppskattning, inget bevis. Vissa kemikalier och vibrationer kan öka risken, så nämn dem också."
+    ]
+   },
+   {
+    "title": "Vad gör du om du redan har fått tinnitus av jobbet?",
+    "blocks": [
+     "Gå till läkare och berätta vad du arbetar med. Be om ett hörselprov och spara en kopia. I många länder kan hörselskador av arbetet godkännas som arbetsskada, och det går lättare med anteckningar från rätt tid."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Får jag låta bli hörselskydden om de är obekväma?",
+    "body": "Be om en annan sort i stället. Proppar, kåpor och formgjutna skydd känns olika, och arbetsgivaren ska skaffa sådana som passar."
+   },
+   {
+    "title": "Är buller under 80 dB säkert?",
+    "body": "Hörselskador är osannolika under den nivån. Buller kan ändå trötta dig och störa koncentrationen."
+   }
+  ],
+  "title": "Buller på jobbet: vad måste arbetsgivaren göra?",
+  "description": "EU:s regler sätter gränser för buller på jobbet vid 80, 85 och 87 decibel. Vad de betyder och vad du gör om det ringer efter skiftet.",
+  "alt": "Hörselkåpor ovanpå två kugghjul",
+  "answer": "I EU måste arbetsgivaren agera när det dagliga bullret når 80 decibel, och skyldigheterna ökar från 85 decibel. Bullret som når örat får aldrig överstiga 87 decibel, med hörselskydden inräknade. Om det ringer i öronen efter skiftet, rapportera det och kontrollera hörseln."
+ },
+ "medicines-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Vilka läkemedel är kända för det?",
+    "blocks": [
+     [
+      "Acetylsalicylsyra i de mycket höga doser som förr gavs mot ledsjukdom. Vanliga doser ger det sällan.",
+      "Andra antiinflammatoriska medel, oftast i höga doser.",
+      "Aminoglykosider som gentamicin, som ges på sjukhus mot allvarliga infektioner.",
+      "Platinabaserade cancerläkemedel som cisplatin.",
+      "Kinin och vissa andra malariamedel i behandlingsdoser.",
+      "Starka vätskedrivande medel, så kallade loopdiuretika, i höga doser."
+     ],
+     "Sjukhusen känner till riskerna. Under en del cancerbehandlingar kontrolleras hörseln regelbundet."
+    ]
+   },
+   {
+    "title": "Varför står tinnitus i bipacksedeln?",
+    "blocks": [
+     "Bipacksedeln tar upp allt som användare har rapporterat, även sällsynta biverkningar. För många vanliga läkemedel är det färre än en av tusen som uppger tinnitus, och några av dem skulle ha fått det ändå. Att vara sjuk eller orolig kan också göra att du märker ett ljud som redan fanns."
+    ]
+   },
+   {
+    "title": "Vad gör du om den kom efter ett nytt läkemedel?",
+    "blocks": [
+     "Skriv ner startdatum, dos och dagen då du först hörde ljudet. Ring sedan läkaren eller apoteket. Dosen kan sänkas eller läkemedlet bytas, eller så får du veta varför en annan orsak är mer trolig.",
+     "Vänta inte om du också hör sämre eller blir yr."
+    ]
+   },
+   {
+    "title": "Är skadan bestående?",
+    "blocks": [
+     "Oftast inte. Tinnitus av läkemedel går vanligen över när läkemedlet sätts ut. Undantagen är vissa sjukhusantibiotika och cancerläkemedel, som kan ge bestående skador i innerörat. De används när sjukdomen är det större hotet."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kan jag ta värktabletter mot huvudvärk om jag har tinnitus?",
+    "body": "För de flesta går en vanlig dos bra. Några få är känsliga även för små mängder, så fråga på apoteket om du har märkt ett samband."
+   },
+   {
+    "title": "Finns det något läkemedel mot tinnitus?",
+    "body": "Inget är godkänt för det. Vissa hjälper mot sömnlöshet eller ångest som kan följa med."
+   }
+  ],
+  "title": "Vilka läkemedel kan ge tinnitus?",
+  "description": "En del läkemedel kan ge tinnitus, oftast i höga doser. Vilka de är, varför du inte ska sluta på egen hand och vad du kan fråga.",
+  "alt": "En medicinburk och några runda tabletter",
+  "answer": "Höga doser av acetylsalicylsyra och andra antiinflammatoriska medel, vissa sjukhusantibiotika, en del cancerläkemedel och kinin kan ge tinnitus. Den avtar ofta när behandlingen ändras. Sluta aldrig med ett ordinerat läkemedel på egen hand. Prata med den som skrev ut det."
+ },
+ "supplements-and-cures": {
+  "sections": [
+   {
+    "title": "Vad vet man om ginkgo?",
+    "blocks": [
+     "Cochrane-översikten från 2022 omfattade 1 915 personer. Två studier gick att räkna ihop på en skala med 100 poäng. I dem fick de som tog ginkgo ungefär en poäng bättre resultat än de som fick placebo, och så små skillnader märker man inte. Författarna kallade resultatet osäkert, eftersom studierna var små eller bristfälliga.",
+     "Ginkgo är inte ofarligt för alla. Översikten påpekar att allvarliga biverkningar inte har undersökts hos personer som tar andra läkemedel. Tar du blodförtunnande medel ska du fråga läkaren först."
+    ]
+   },
+   {
+    "title": "Hur är det med vitaminer, zink eller magnesium?",
+    "blocks": [
+     "Det amerikanska hörselinstitutet NIDCD skriver att vitaminer, örter och kosttillskott inte har visats fungera mot tinnitus. Om ett blodprov visar en brist ska den behandlas. Räkna inte med att ljudet försvinner då."
+    ]
+   },
+   {
+    "title": "Hur känner du igen ett dåligt löfte?",
+    "blocks": [
+     [
+      "Det lovar bot eller resultat på några dagar.",
+      "Det bygger på berättelser och nämner ingen studie.",
+      "Det påstår att läkare döljer något.",
+      "Du ska betala i förväg för en lång kur.",
+      "Det sägs fungera mot alla sorters tinnitus."
+     ],
+     "En nöjd kunds historia kan vara sann och ändå inte bevisa något. Tinnitus varierar av sig själv, och folk köper oftast hjälp när den är som värst."
+    ]
+   },
+   {
+    "title": "Vad är bättre att lägga pengar på?",
+    "blocks": [
+     "Börja med ett hörselprov. Har du en hörselnedsättning, ta reda på mer om hörapparater. Om tinnitusen gör dig orolig har kognitiv beteendeterapi bättre stöd än något på burk. Att prova svagt bakgrundsljud kostar ingenting."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Hjälper betahistin?",
+    "body": "Enligt den brittiska riktlinjen ska det inte erbjudas mot tinnitus. Det skrivs ibland ut mot Ménières sjukdom, som är en annan sak."
+   },
+   {
+    "title": "Testas nya behandlingar?",
+    "body": "Ja. Forskare prövar bland annat metoder som kombinerar ljud med svag elektrisk stimulering. Be att få se publicerade resultat innan du betalar."
+   }
+  ],
+  "title": "Fungerar kosttillskott eller ”botemedel” mot tinnitus?",
+  "description": "Ginkgo, vitaminer och mirakelapparater säljs mot tinnitus. Vad studierna kom fram till och hur du känner igen ett tveksamt löfte.",
+  "alt": "Ett ginkgoblad under ett förstoringsglas",
+  "answer": "Inget kosttillskott har visats fungera mot tinnitus, och det finns inget botemedel i dag. Ginkgo biloba är mest undersökt. En Cochrane-översikt av 12 studier kom fram till att det kan ha liten eller ingen effekt. Var försiktig med allt som säljs med ordet ”bota”."
+ },
+ "pulsatile-tinnitus": {
+  "sections": [
+   {
+    "title": "Hur skiljer den sig från vanlig tinnitus?",
+    "blocks": [
+     "Vanlig tinnitus är ett jämnt ringande eller väsande. Den pulserande har en rytm. Du kan kontrollera det genom att lägga ett finger på handleden och jämföra takten.",
+     "Ibland hör läkaren den också, med stetoskopet nära örat eller på halsen."
+    ]
+   },
+   {
+    "title": "Vad kan det bero på?",
+    "blocks": [
+     "Antingen har blodflödet förändrats eller så har du blivit mer uppmärksam på det.",
+     [
+      "Snabbare flöde i hela kroppen, till exempel vid blodbrist, överaktiv sköldkörtel, graviditet eller hård träning",
+      "Ojämna eller trånga blodkärl, som vid kärlsjukdom",
+      "Ovanliga kärl nära örat, en del av dem vid tumörer som oftast är godartade",
+      "Högt tryck runt hjärnan, som också ger huvudvärk och synförändringar",
+      "Ett igentäppt eller skadat mellanöra, som gör att kroppens egna ljud hörs mer"
+     ]
+    ]
+   },
+   {
+    "title": "Vilka undersökningar kan du vänta dig?",
+    "blocks": [
+     "Läkaren tittar på trumhinnorna, lyssnar på halsen och undersöker hörseln. Ett blodprov kan visa blodbrist eller problem med sköldkörteln. Den brittiska riktlinjen rekommenderar bilddiagnostik vid pulserande tinnitus, oftast magnetkamera eller datortomografi, ibland av blodkärlen.",
+     "Det kan ta tid att bli klar med allt. En normal undersökning är goda nyheter, även om ljudet förblir oförklarat."
+    ]
+   },
+   {
+    "title": "Vad går att göra?",
+    "blocks": [
+     "Om man hittar en orsak kan behandling få ljudet att upphöra. Annars hjälper samma saker som vid annan tinnitus: bakgrundsljud, avslappning och kognitiv beteendeterapi.",
+     "Åk till akuten om ljudet börjar plötsligt tillsammans med svår huvudvärk, svaghet, svårt att tala eller synförlust."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är det farligt?",
+    "body": "Oftast inte. Några få orsaker är allvarliga, och därför bör det undersökas."
+   },
+   {
+    "title": "Jag hör det bara när jag ligger på sidan. Räknas det?",
+    "body": "Det kan bara vara kudden mot örat. Nämn det om det fortsätter eller om du också hör det när du sitter upp."
+   }
+  ],
+  "title": "Varför hör jag mina hjärtslag i örat?",
+  "description": "Pulserande tinnitus slår i takt med hjärtat. Den har ofta en orsak som går att hitta, så den bör undersökas.",
+  "alt": "En pulskurva som följer ett förgrenat blodkärl",
+  "answer": "Ett sus eller dunkande i takt med pulsen kallas pulserande tinnitus. Troligen hör du blodet som strömmar nära örat. Det finns ofta en orsak som går att hitta och ibland behandla, så gå till läkare även om ljudet inte stör dig."
+ },
+ "hyperacusis": {
+  "sections": [
+   {
+    "title": "Hur känns det?",
+    "blocks": [
+     "Det som utlöser är ofta ett ljud som andra knappt märker: mynt, en hund, en dammsugare, någon som tuggar. Det kan gälla ett eller båda öronen och börja över en natt eller växa fram under flera år.",
+     "Två närliggande problem har egna namn. Misofoni är ilska eller avsky mot vissa ljud. Fonofobi är rädsla för ljud."
+    ]
+   },
+   {
+    "title": "Vad beror det på?",
+    "blocks": [
+     "Ofta vet ingen. Ibland kommer det efter en plötslig smäll eller en huvudskada. Det ses också vid migrän, Ménières sjukdom, Bells pares, borrelia och autism. Många barn är ljudkänsliga en period och växer ifrån det."
+    ]
+   },
+   {
+    "title": "Varför inte bara undvika buller?",
+    "blocks": [
+     "Det är en naturlig reaktion, och den hjälper för stunden. Med tiden vänjer sig hörseln vid tystnad, och då känns vanliga ljud ännu starkare.",
+     [
+      "Använd öronproppar där det verkligen är högt, som på en byggplats eller en konsert.",
+      "Ta ut dem i affären, på kontoret och vid familjens middagsbord.",
+      "Ha lite svagt ljud omkring dig hemma.",
+      "Andas långsamt när ett ljud överraskar dig."
+     ]
+    ]
+   },
+   {
+    "title": "Hur behandlas det?",
+    "blocks": [
+     "Finns en sjukdom bakom behandlas den först. Annars kan en hörselspecialist vägleda dig genom ljudterapi som börjar svagt och byggs upp under flera månader. Kognitiv beteendeterapi hjälper mot rädslan för nästa starka ljud. Om ljudet i terapin gör ont, sluta och säg till kliniken."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Är hyperakusi samma sak som mycket bra hörsel?",
+    "body": "Nej. Du hör inte svagare ljud än andra. De ljud du hör känns starkare. Hyperakusi och hörselnedsättning kan förekomma samtidigt."
+   },
+   {
+    "title": "Kan det bli bättre?",
+    "body": "Ja, det kan det. Ljudterapi och kognitiv beteendeterapi kan hjälpa, och barn blir ofta mindre känsliga när de växer. Räkna med att det tar tid."
+   }
+  ],
+  "title": "Vad är hyperakusi, eller ljudöverkänslighet?",
+  "description": "Vid hyperakusi låter vanliga ljud alldeles för högt, eller till och med gör ont. Sambandet med tinnitus och varför undvikande slår tillbaka.",
+  "alt": "En tekopp och en sked med överdrivet stora ljudvågor",
+  "answer": "Vid hyperakusi känns vanliga ljud, som koppar som klirrar eller en bil som kör förbi, alldeles för starka och ibland smärtsamma. Det förekommer ofta tillsammans med tinnitus. Behandlingen är stegvis och använder svagt ljud. Öronproppar hela dagen gör det oftast värre."
+ },
+ "tinnitus-in-children": {
+  "sections": [
+   {
+    "title": "Hur vanligt är det?",
+    "blocks": [
+     "Det beror på hur man frågar. Studier av barn i allmänhet har gett siffror från ungefär 5 till 46 procent. En stor polsk studie undersökte över 43 000 barn mellan 11 och 13 år. Omkring 3 procent hade ständig eller regelbunden tinnitus, och bland barn med hörselnedsättning var det 9 procent.",
+     "I samma studie uppgav bara 1,4 procent av föräldrarna att barnet hade nämnt det."
+    ]
+   },
+   {
+    "title": "Vilka tecken kan du se?",
+    "blocks": [
+     [
+      "Svårt att somna, eller rädsla för tysta rum",
+      "Händer för öronen eller klagomål på buller",
+      "Tankar som vandrar i klassrummet, eller svårt att följa läraren",
+      "Prat om ”pipet”, ”bina” eller ”ljudet i huvudet”"
+     ],
+     "De kan ha andra förklaringar. Se dem som en anledning att fråga."
+    ]
+   },
+   {
+    "title": "Hur pratar man om det?",
+    "blocks": [
+     "Fråga öppet och lugnt, till exempel: ”Hör du något ljud ibland när det är tyst?” Om svaret är ja, berätta att många gör det och att det inte är farligt. Barn läser av dig, så försök hålla oron borta från rösten.",
+     "Små barn kan rita ljudet eller ge det ett roligt namn."
+    ]
+   },
+   {
+    "title": "Vilken hjälp finns?",
+    "blocks": [
+     "Börja med ett hörselprov, eftersom vätska i mellanörat och hörselnedsättning går att behandla. Därefter kan vården föreslå svagt ljud vid läggdags, avslappning och stöd i skolan. Brittiska råd nämner också samtal och berättelser som terapi.",
+     "För barn är underlaget tunt. Behandlingar har knappt prövats på barn, så råden bygger på erfarenhet och på forskning om vuxna."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Växer barnet ifrån det?",
+    "body": "En del gör det. Hos andra finns det kvar, men de slutar lägga märke till det."
+   },
+   {
+    "title": "Ska skolan få veta?",
+    "body": "Ja, om det påverkar inlärningen. En plats långt från buller eller svagt bakgrundsljud under prov kan räcka."
+   }
+  ],
+  "title": "Kan barn ha tinnitus?",
+  "description": "Barn kan ha tinnitus men berättar sällan om det. Vilka tecken du kan se, hur du frågar och vilken hjälp som finns.",
+  "alt": "En barnhand som håller upp en snäcka för att lyssna",
+  "answer": "Ja. En översikt från 2022 uppskattade att ungefär 13 procent av barn har det, även om siffrorna varierar mycket. Barn tar sällan upp det. De kan tro att alla hör det. De flesta störs inte, men en del behöver hjälp med sömn eller skola."
+ },
+ "prepare-for-appointment": {
+  "sections": [
+   {
+    "title": "Vad bör du skriva ner?",
+    "blocks": [
+     [
+      "När det började och vad som hände då",
+      "Ena örat, båda öronen eller huvudet",
+      "Jämnt, då och då eller i takt med pulsen",
+      "Vad som gör det värre eller lättare",
+      "Andra symtom: hörsel, yrsel, smärta, huvudvärk",
+      "Vad det har hindrat dig från att göra"
+     ],
+     "Den sista punkten är viktigast. ”Jag läser inte längre på kvällen” säger vården mer än ”det är starkt”."
+    ]
+   },
+   {
+    "title": "Är det bra att föra dagbok?",
+    "blocks": [
+     "En vecka, ja. Anteckna tid, plats och hur mycket ljudet störde från 0 till 10. Sluta sedan. Att skriva i månader håller uppmärksamheten vid tinnitusen, och det vill du inte."
+    ]
+   },
+   {
+    "title": "Vilka frågor kan du ställa?",
+    "blocks": [
+     [
+      "Vad tror du att det här beror på?",
+      "Behöver jag ett hörselprov eller en röntgenundersökning, och varför?",
+      "Vad kan jag prova nu, och när vet jag om det hjälper?",
+      "Vem kontaktar jag om det blir värre?",
+      "När ses vi igen?"
+     ]
+    ]
+   },
+   {
+    "title": "Vad gör du om du går därifrån utan något nytt?",
+    "blocks": [
+     "Det händer, och orden ”du får lära dig leva med det” gör ont. Fråga om nästa steg innan du går: hörselprov, remiss, terapeut, patientförening. Bestäm ett datum. Om du inte känner dig hörd är det helt i sin ordning att be om en andra bedömning."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Får jag ta med någon?",
+    "body": "Ja, och det är en bra idé. Två minns mer än en, och den du bor med kan ha märkt sådant som du inte har sett."
+   },
+   {
+    "title": "Ska jag skicka mina anteckningar till HermoHealth?",
+    "body": "Nej, gör inte det. Vi ger ingen vård, och dina hälsouppgifter hör hemma hos dig och den som behandlar dig."
+   }
+  ],
+  "title": "Hur förbereder du ett besök om tinnitus?",
+  "description": "Tio minuters anteckningar kan göra ett kort besök mycket mer användbart. Vad du skriver ner, tar med och frågar.",
+  "alt": "En öppen anteckningsbok med en penna och en kopp",
+  "answer": "Skriv ner när ljudet började, hur det är, när det stör mest och vad du vill kunna göra igen. Ta med en läkemedelslista och gamla hörselprov. Välj dina tre viktigaste frågor och ställ dem först."
+ },
+ "tinnitus-apps": {
+  "sections": [
+   {
+    "title": "Vilka sorter finns?",
+    "blocks": [
+     "De flesta spelar ljud. Andra låter dig följa din tinnitus, testa hörseln eller mäta ljudnivån i ett rum. En mindre grupp erbjuder övningar från kognitiv beteendeterapi."
+    ]
+   },
+   {
+    "title": "Vad kom översikterna fram till?",
+    "blocks": [
+     "En översikt från 2020 tittade på 87 appar med koppling till tinnitus och hittade ingen klinisk validering av appar med KBT mot tinnitus. En senare översikt bedömde 21 appar på tyska. Kvaliteten låg i snitt på 3,4 av 5, och bara en hade testats, i små studier utan jämförelsegrupp.",
+     "Delar som man vet hjälper, som att arbeta med skadliga tankar, saknades ofta."
+    ]
+   },
+   {
+    "title": "Vad fungerar bättre?",
+    "blocks": [
+     "Nätkurser med en människa bakom. I en randomiserad studie i USA med 158 vuxna minskade nätbaserad KBT med stöd av audionom tinnitusbesvären mer än kontakt en gång i veckan. I en brittisk studie hade de som gick programmet kvar nyttan efter ett år, även om den uppföljningen saknade jämförelsegrupp.",
+     "Arbetet måste du ändå göra själv. I den amerikanska studien fyllde färre än hälften i det sista formuläret."
+    ]
+   },
+   {
+    "title": "Vad bör du kontrollera först?",
+    "blocks": [
+     [
+      "Vem har gjort den, och finns det någon från vården med?",
+      "Nämns en studie, och gäller den just den här appen?",
+      "Lovar den bot? Hoppa över den.",
+      "Vad händer med dina hälsouppgifter, och kan du radera dem?",
+      "Vad kostar den efter provperioden?"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kan en app ersätta ett hörselprov?",
+    "body": "Nej. Den kan tyda på ett problem. Ett riktigt prov kräver ett tyst rum och kontrollerad utrustning."
+   },
+   {
+    "title": "Är HermoHealth en tinnitusapp?",
+    "body": "Nej. Vi utvecklar programvara för personal inom hörselvården. Den finns inte att få än, och det är inte visat att den hjälper patienter."
+   }
+  ],
+  "title": "Är tinnitusappar värda att använda?",
+  "description": "Det finns hundratals appar mot tinnitus, och få har testats. Vad forskningen säger, och en kort checklista innan du laddar ner.",
+  "alt": "En telefon med en ljudvåg som lämnar skärmen",
+  "answer": "Vissa är användbara, till exempel för att spela svagt ljud på natten. Få har testats. Bäst stöd finns för nätbaserade program med kognitiv beteendeterapi och hjälp av en behandlare. Ta reda på vem som har gjort appen och vad som händer med dina uppgifter."
+ }
+}

@@ -725,7 +725,7 @@ const de: Dict = {
     emailText: "Sie können uns auch per E-Mail schreiben."
   },
   labels: {
-    technology: "Technologie",
+    articles: "Artikel", technology: "Technologie",
     "care-program": "Versorgungsweg",
     evidence: "Evidenz",
     clinicians: "Für Fachpersonen",
@@ -774,6 +774,15 @@ const de: Dict = {
         bio: "Leitet das operative Geschäft. Mehr als 10 Jahre Erfahrung in digitaler Gesundheit, Telemedizin und Medizinprodukten."
       }
     ]
+  },
+  articles: {
+    metaTitle: "Artikel über Tinnitus: Ursachen, Schlaf, Klang, Hilfe", title: "Tinnitus, verständlich erklärt.",
+    description: "Zwanzig kurze Artikel über Tinnitus und Hören: Ursachen, Schlaf, Hörtest, Therapien, Lärm und Kinder. Jeder Artikel nennt seine Quellen.",
+    intro: "Kurze Antworten auf häufige Fragen zu Tinnitus und Hören. Jeder Artikel nennt die Veröffentlichungen, auf denen er beruht.",
+    home: ["Lesenswertes über", "Tinnitus."], all: "Alle Artikel", shuffle: "Drei andere zeigen",
+    answer: "Kurze Antwort", faq: "Weitere Fragen", sources: "Quellen", next: "Weiterlesen",
+    publisher: "Herausgeber", updated: "Aktualisiert", minutes: "Min. Lesezeit",
+    note: "Allgemeine Information, keine medizinische Beratung. Sprechen Sie mit einer medizinischen Fachperson über Ihre eigene Gesundheit.",
   },
   home: {
     h1: [

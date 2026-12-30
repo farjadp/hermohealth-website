@@ -9,7 +9,7 @@ import { useI18n } from "./i18n";
 import { LanguageMenu, LanguageRow } from "./language-switch";
 
 const navigation = ["technology", "care-program", "evidence", "clinicians", "about", "team"] as const;
-const mobileOnly = ["patients", "tinnitus", "research", "roadmap", "faq", "contact"] as const;
+const mobileOnly = ["patients", "tinnitus", "articles", "research", "roadmap", "faq", "contact"] as const;
 
 export function Header() {
   const [open, setOpen] = useState(false);

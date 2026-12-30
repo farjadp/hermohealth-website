@@ -7,6 +7,8 @@ import { ResearchPrint } from "@/components/research-print";
 import "./home.css";
 
 import { AdvisorPanel } from "@/components/advisor-panel";
+import { ArticleCards } from "@/components/article-cards";
+import { RandomThree } from "@/components/random-three";
 import { CarePath } from "@/components/care-path";
 import { EchoDots, NoiseDetail } from "@/components/sound-details";
 import { ReviewDesk } from "@/components/review-desk";
@@ -110,6 +112,14 @@ export default async function Home({ params }: Props) {
             </Link>
           </div>
         </div>
+      </section>
+      <section className="shell chapter home-articles">
+        <div className="chapter-label">05 / {t.labels.articles}</div>
+        <div className="articles-top">
+          <h2>{t.articles.home[0]} <em>{t.articles.home[1]}</em></h2>
+          <Link className="text-link" href={href(lang, "/articles")}>{t.articles.all} ↗</Link>
+        </div>
+        <RandomThree label={t.articles.shuffle}><ArticleCards lang={lang} heading="h3" /></RandomThree>
       </section>
       <section className="invitation">
         <div className="shell">

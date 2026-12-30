@@ -1,0 +1,984 @@
+{
+ "what-is-tinnitus": {
+  "sections": [
+   {
+    "title": "Miltä tinnitus kuulostaa?",
+    "blocks": [
+     "Useimmat puhuvat korvien soimisesta, mutta toiset kuulevat huminaa, suhinaa, kohinaa tai sihinää. Joku kuulee jotain musiikin tapaista. Ääni voi olla toisessa korvassa, molemmissa tai tuntua tulevan keskeltä päätä. Se voi kuulua koko päivän tai tulla ja mennä.",
+     "Harvoin myös lääkäri kuulee äänen stetoskoopilla. Silloin puhutaan objektiivisesta tinnituksesta, ja sille löytyy usein hoidettava syy."
+    ]
+   },
+   {
+    "title": "Kuinka monella sitä on?",
+    "blocks": [
+     "JAMA Neurology -lehden katsaus vuodelta 2022 kokosi yhteen kymmeniä kyselytutkimuksia. Sen arvion mukaan 14,4 prosentilla aikuisista on tinnitus ja 2,3 prosentilla vaikea tinnitus. Se tarkoittaa yli 740:tä miljoonaa aikuista maailmassa.",
+     "Ikä vaikuttaa. Arvio oli vajaat 10 prosenttia 18–44-vuotiailla ja lähes 24 prosenttia yli 65-vuotiailla. Miesten ja naisten välillä ei ollut selvää eroa."
+    ]
+   },
+   {
+    "title": "Mistä ääni syntyy?",
+    "blocks": [
+     "Täyttä vastausta ei vielä ole. Yhden keskeisen teorian mukaan sisäkorvan vaurio muuttaa aivoihin kulkevia viestejä, ja aivojen kuuloalue alkaa tuottaa omaa ääntään. Myös tarkkaavuutta ja tunteita säätelevät alueet voivat olla mukana. Se voisi selittää, miksi sama ääni pilaa yhden päivän ja jää toiselta lähes huomaamatta."
+    ]
+   },
+   {
+    "title": "Meneekö se ohi?",
+    "blocks": [
+     "Voi mennä. Kovaäänisen konsertin tai korvatulehduksen jälkeen alkanut tinnitus vaimenee usein itsestään. Krooniseksi sitä kutsutaan, kun se on kestänyt kolme kuukautta. Krooninen tinnitus häviää harvemmin, mutta joillakin se katoaa vuosien jälkeen, ja moni oppii kiinnittämään siihen vähemmän huomiota."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko tinnitus sairaus?",
+    "body": "Ei. Se on oire, ja useimmilla siitä kärsivillä on myös jonkinasteinen kuulon heikkenemä."
+   },
+   {
+    "title": "Voiko tinnitus viedä kuulon?",
+    "body": "Ei. Maailman terveysjärjestön WHO:n mukaan tinnitus ei aiheuta kuulon heikkenemistä. Se voi vaikeuttaa keskittymistä puheeseen, ja se voi tuntua huonolta kuulolta."
+   }
+  ],
+  "title": "Mitä tinnitus on ja kuinka yleinen se on?",
+  "description": "Tinnitus on ääni, jolla ei ole ulkoista lähdettä. Miltä se voi kuulostaa, kuinka monella sitä on ja kuinka kauan se yleensä kestää.",
+  "alt": "Korva, jonka sisällä leviää äänirenkaita",
+  "answer": "Tinnitus tarkoittaa, että kuulet esimerkiksi soimista, surinaa tai sihinää, vaikka äänelle ei ole lähdettä kehosi ulkopuolella. Noin 14 prosentilla aikuisista on jonkinasteinen tinnitus ja noin 2 prosentilla vaikea. Se on yleensä vaaraton, ja sen kanssa elämistä voi helpottaa."
+ },
+ "causes-of-tinnitus": {
+  "sections": [
+   {
+    "title": "Mitkä syyt ovat yleisimpiä?",
+    "blocks": [
+     "Useimmilla, joilla on tinnitus, kuulo on heikentynyt iän tai melun vuoksi. Kova ääni vahingoittaa sisäkorvan pieniä karvasoluja. Vaurio voi mennä ohi tai jäädä.",
+     [
+      "Iän mukana heikkenevä kuulo",
+      "Kova melu työssä, konserteissa tai kuulokkeista",
+      "Korvavahatulppa tai korvatulehdus",
+      "Jotkin lääkkeet, yleensä suurina annoksina",
+      "Isku päähän tai niskavamma"
+     ]
+    ]
+   },
+   {
+    "title": "Mitkä syyt ovat harvinaisempia?",
+    "blocks": [
+     "Ménièren tauti voi aiheuttaa tinnitusta yhdessä huimauksen ja kuulon heikkenemisen kanssa. Samoin leuan jännitys, esimerkiksi hampaiden narskuttelu. Tinnitusta tavataan myös kilpirauhasen sairauksissa, anemiassa, migreenissä ja diabeteksessa.",
+     "Harvinainen syy on tasapainohermon hyvänlaatuinen kasvain, vestibulaarischwannooma. Se on yksi syy siihen, että lääkäri voi määrätä kuvauksen, jos ääni kuuluu vain toisessa korvassa."
+    ]
+   },
+   {
+    "title": "Aiheuttaako stressi tinnitusta?",
+    "blocks": [
+     "Moni huomaa tinnituksen ensi kerran raskaana aikana ja kertoo sen voimistuvan stressissä. Tutkijat ovat löytäneet yhteyden, mutta eivät ole osoittaneet, että stressi olisi syy."
+    ]
+   },
+   {
+    "title": "Voiko syyn hoitaa?",
+    "blocks": [
+     "Joskus voi. Jos vika on korvavahassa, sen poistaminen voi lopettaa äänen. Sama koskee paranevaa tulehdusta. Jos taustalla on pysyvä kuulon heikkenemä, tavoitteena on, että tinnitus häiritsisi vähemmän."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voiko kahvi aiheuttaa tinnitusta?",
+    "body": "Näyttö on epäselvää. WHO mainitsee kofeiinin, alkoholin ja tupakan mahdollisina tekijöinä ja toteaa, etteivät tutkijat ole niistä yksimielisiä."
+   },
+   {
+    "title": "Miksi tinnitus on vain toisessa korvassa?",
+    "body": "Selitys voi olla korvavaha tai kuulon heikkenemä sillä puolella. Käy silti tutkimuksissa, jos se jatkuu, sillä toispuolinen tinnitus vaatii joskus kuvauksen."
+   }
+  ],
+  "title": "Mistä tinnitus johtuu?",
+  "description": "Kuulon heikkeneminen ja kova melu ovat tinnituksen yleisimmät syyt. Tässä myös muut syyt ja ne, joita lääkäri voi hoitaa.",
+  "alt": "Värikkäitä lankoja, jotka tulevat eri suunnista samaan pisteeseen",
+  "answer": "Useimmiten taustalla on kuulon heikkeneminen tai altistuminen kovalle melulle. Myös korvavaha, korvatulehdus, jotkin lääkkeet sekä pään tai niskan vammat voivat laukaista tinnituksen. Joskus syytä ei löydy, eikä se tarkoita, että jotain olisi jäänyt huomaamatta."
+ },
+ "when-to-see-a-doctor": {
+  "sections": [
+   {
+    "title": "Mitkä oireet vaativat päivystystä?",
+    "blocks": [
+     "Soita 112 tai mene lähimpään päivystykseen, jos tinnitukseen liittyy jokin näistä:",
+     [
+      "tuore päävamma",
+      "kuulo heikkenee äkisti toisessa tai molemmissa korvissa",
+      "kasvojen lihakset tuntuvat heikoilta",
+      "tuntuu, että huone pyörii"
+     ],
+     "Äkillinen kuulon menetys on helppo selittää tukkoisella korvalla. Älä jää odottamaan, meneekö se ohi. Britannian hoitosuosituksen mukaan erikoislääkärin arvio tarvitaan vuorokauden sisällä, jos kuulo on heikentynyt enintään kolmessa päivässä viimeisen kuukauden aikana.",
+     "Jos tinnitus on saanut sinut ajattelemaan elämäsi päättämistä, soita heti 112. Se on hätätilanne siinä missä muutkin tällä listalla, ja apua on saatavilla."
+    ]
+   },
+   {
+    "title": "Milloin tavallinen aika riittää?",
+    "blocks": [
+     "Hakeudu lääkäriin, jos kuulet äänen suurimman osan ajasta, jos se pahenee tai jos se valvottaa, ahdistaa tai masentaa. Mene myös, jos se kuuluu vain toisessa korvassa tai seuraa sydämesi rytmiä.",
+     "Alkoiko se äänekkään illan jälkeen? Usein se rauhoittuu itsestään. Jos ei, käy kuulontutkimuksessa."
+    ]
+   },
+   {
+    "title": "Mitä lääkäri tekee?",
+    "blocks": [
+     "Hän kysyy, milloin ääni alkoi, mitä lääkkeitä käytät ja miten se vaikuttaa päivääsi. Hän katsoo korvista, onko niissä vahaa tai tulehdusta. Voit saada lähetteen kuulontutkimukseen tai korva-, nenä- ja kurkkutautien lääkärille.",
+     "Useimmat eivät tarvitse kuvausta. Sitä harkitaan lähinnä, kun tinnitus on toispuolinen, sykkii pulssin tahdissa tai siihen liittyy muita oireita."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko tinnitus yleensä merkki jostain vakavasta?",
+    "body": "Ei. Se liittyy harvoin vakavaan sairauteen. Yllä olevien oireiden avulla löydetään ne harvat tapaukset, joissa liittyy."
+   },
+   {
+    "title": "Kannattaako mennä, vaikka parannuskeinoa ei olisi?",
+    "body": "Kannattaa. Joitakin syitä voi hoitaa, ja muihin on saatavilla hyvää tukea."
+   }
+  ],
+  "title": "Milloin tinnituksen vuoksi pitää mennä lääkäriin?",
+  "description": "Jotkin oireet tinnituksen yhteydessä vaativat päivystystä, toisiin riittää tavallinen aika. Lyhyt ohje niiden erottamiseen.",
+  "alt": "Stetoskooppi löysällä lenkillä",
+  "answer": "Mene päivystykseen, jos tinnitus alkaa päävamman jälkeen tai siihen liittyy äkillinen kuulon menetys, kasvojen lihasheikkous tai kiertohuimaus. Varaa tavallinen aika, jos se on kestänyt kolme kuukautta, pahenee, sykkii pulssin tahdissa tai häiritsee unta tai mielialaa."
+ },
+ "tinnitus-and-sleep": {
+  "sections": [
+   {
+    "title": "Miksi se tuntuu voimakkaammalta sängyssä?",
+    "blocks": [
+     "Päivällä ympäristö kilpailee tinnituksen kanssa: liikenne, puhe, tuuletin. Yöllä kilpailua ei ole, eikä huomiollasi ole muuta kohdetta. Huoli nukkumisesta pitää sinut valppaana, ja mitä valppaampi olet, sitä helpommin äänen kuulee."
+    ]
+   },
+   {
+    "title": "Kuinka yleisiä uniongelmat ovat?",
+    "blocks": [
+     "Yleisiä, vaikka luvut vaihtelevat. Yhdessä katsauksessa useimmat tutkimukset löysivät unettomuutta yli 40 prosentilta tinnitusta kokevista. Ainoa tutkimus, jossa käytettiin varsinaista diagnostista haastattelua, päätyi 27 prosenttiin."
+    ]
+   },
+   {
+    "title": "Mitä voit kokeilla kotona?",
+    "blocks": [
+     [
+      "Soita pehmeää ääntä, kuten sadetta tai tuuletinta, juuri sen verran, että se sekoittuu tinnitukseen.",
+      "Mene nukkumaan ja herää samaan aikaan, myös viikonloppuna.",
+      "Jätä kahvi ja alkoholi pois illalla.",
+      "Tee raskas liikunta aiemmin päivällä.",
+      "Kokeile hidasta hengitystä tai jännitä ja rentouta yksi lihasryhmä kerrallaan."
+     ],
+     "Anna sille muutama viikko. Yksi huono yö ei kerro paljon."
+    ]
+   },
+   {
+    "title": "Entä jos se ei riitä?",
+    "blocks": [
+     "CBT-I on lyhyt hoitojakso, jossa puututaan unettomuutta ylläpitäviin tapoihin ja ajatuksiin. Vuoden 2022 satunnaistetussa tutkimuksessa se vähensi tinnituksen aiheuttamaa kuormitusta ja paransi unta enemmän kuin tavanomainen audiologinen hoito tai uniryhmä. Tinnitusta koskevia tutkimuksia on toistaiseksi vähän. Unettomuudesta yleensä on tutkittua tietoa paljon enemmän.",
+     "Kuukausia jatkunut uniongelma ansaitsee oman vastaanottoajan. Kerro siellä sekä tinnituksesta että unesta."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kannattaako nukkua korvatulpat korvissa?",
+    "body": "Tinnituksen vuoksi yleensä ei. Tulpat hiljentävät huoneen, jolloin tinnitus voi erottua selvemmin."
+   },
+   {
+    "title": "Voiko ääntä pitää päällä koko yön?",
+    "body": "Voi, jos se on hiljainen. Pidä se selvästi tavallista puhetta hiljaisempana."
+   }
+  ],
+  "title": "Miksi tinnitus on pahempi yöllä, ja mikä auttaa nukkumaan?",
+  "description": "Hiljaisessa makuuhuoneessa tinnitus erottuu. Mitä tutkimus kertoo tinnituksesta ja unettomuudesta ja mitä voit kokeilla jo tänä iltana.",
+  "alt": "Kuu hiljaisen makuuhuoneen ikkunan yllä",
+  "answer": "Hiljaisessa huoneessa mikään ei peitä ääntä, joten tinnitus erottuu. Hiljainen taustaääni, säännöllinen unirytmi ja rentoutuminen auttavat osaa ihmisistä. Jos huonosta unesta on tullut tapa, kysy unettomuuden kognitiivisesta käyttäytymisterapiasta (CBT-I)."
+ },
+ "tinnitus-and-hearing-loss": {
+  "sections": [
+   {
+    "title": "Kumpi tulee ensin?",
+    "blocks": [
+     "Yleensä kuulon heikkeneminen. Kun sisäkorva vaurioituu, aivot saavat heikomman viestin osasta äänenkorkeuksia. Yhden teorian mukaan aivojen kuulokeskus lisää silloin omaa toimintaansa, ja sen tulos kuuluu tinnituksena.",
+     "Toisin päin se ei toimi. Tinnitus ei vahingoita kuuloa."
+    ]
+   },
+   {
+    "title": "Voiko toinen esiintyä ilman toista?",
+    "blocks": [
+     "Voi. Monella kuulo heikkenee ilman, että tinnitusta koskaan tulee, ja joillakin tinnitusta kokevilla kuulontutkimuksen tulos on normaali. Tavallinen tutkimus ei mittaa kaikkea, joten normaali tulos ei tarkoita, että kuvittelit äänen."
+    ]
+   },
+   {
+    "title": "Miltä kuulon heikkeneminen tuntuu aluksi?",
+    "blocks": [
+     "Se hiipii. Korkeat äänet katoavat ensin, joten lintujen laulu vaimenee ja puhe kuulostaa mumisevalta varsinkin meluisassa kahvilassa. Saatat syyttää muita epäselvästä puheesta.",
+     [
+      "Pyydät usein toistamaan",
+      "Televisio on kovemmalla kuin muut haluaisivat",
+      "Puhelut väsyttävät"
+     ]
+    ]
+   },
+   {
+    "title": "Mitä sille kannattaa tehdä?",
+    "blocks": [
+     "Varaa aika kuulontutkimukseen. Jos heikkenemä on merkittävä, kuulokoje palauttaa puuttuvia ääniä, ja jotkut huomaavat tinnituksensa sen kanssa vähemmän. Suojaa jäljellä oleva kuulosi, sillä melu lisää vaurioita."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Paheneeko tinnitus, kun kuulo heikkenee?",
+    "body": "Ei aina. Joillakin tinnitus pysyy samana vuosia, vaikka kuulo muuttuu."
+   },
+   {
+    "title": "Kuulen hyvin. Tarvitsenko silti tutkimuksen?",
+    "body": "Kyllä, jos tinnitus jatkuu. Alkava kuulon heikkeneminen jää ilman tutkimusta helposti huomaamatta."
+   }
+  ],
+  "title": "Miten tinnitus ja kuulon heikkeneminen liittyvät toisiinsa?",
+  "description": "Useimmilla, joilla on tinnitus, myös kuulo on heikentynyt, usein huomaamatta. Miksi ne kulkevat yhdessä ja miksi kuulo kannattaa tutkia.",
+  "alt": "Vasemmalta oikealle laskevat kukkulat kuin kuulokäyrä",
+  "answer": "Kuulon heikkeneminen on tinnituksen tärkein riskitekijä, ja useimmilla tinnitusta kokevilla sitä on jonkin verran. Se voi olla niin lievää, ettei sitä huomaa arjessa. Kuulontutkimus paljastaa sen, ja hoito voi helpottaa myös tinnituksen kanssa elämistä."
+ },
+ "hearing-test": {
+  "sections": [
+   {
+    "title": "Mitkä ovat tärkeimmät tutkimukset?",
+    "blocks": [
+     "Äänesaudiometria on se, jossa painetaan nappia. Äänet hiljenevät, kunnes et enää kuule niitä, ensin toisessa korvassa ja sitten toisessa.",
+     "Puheaudiometriassa toistat sanoja. Se kertoo, miten hyvin seuraat puhetta, mitä pelkkä äänimerkki ei paljasta. Tympanometriassa korvakäytävään asetetaan pieni pehmeä kärki, ja ilmanpaineen kevyt vaihtelu näyttää, miten tärykalvo liikkuu."
+    ]
+   },
+   {
+    "title": "Voiko itse tinnituksen mitata?",
+    "blocks": [
+     "Mikään laite ei mittaa sitä, mitä kuulet. Joissakin paikoissa tinnitusta voi verrata äänimerkkiin. Britannian hoitosuositus kehottaa jättämään sen pois arvioinnista ja kysymään sen sijaan, miten tinnitus vaikuttaa elämään.",
+     "Voit saada täytettäväksi kyselyn. Vastauksiin voidaan verrata myöhemmin."
+    ]
+   },
+   {
+    "title": "Miten tulosta luetaan?",
+    "blocks": [
+     "Tulos on käyrä, jota kutsutaan audiogrammiksi. Matalat äänet ovat vasemmalla ja korkeat oikealla. Mitä alempana merkki on, sitä voimakkaampi äänen piti olla, ennen kuin kuulit sen. Oikealle laskeva käyrä on tyypillinen iän tai melun jälki.",
+     "Pyydä tuloksesta kopio. Siitä on hyötyä seuraavalla kerralla."
+    ]
+   },
+   {
+    "title": "Miten valmistaudut?",
+    "blocks": [
+     [
+      "Vältä kovaa melua edellisenä päivänä, jos voit.",
+      "Ota mukaan aiemmat tulokset ja lista lääkkeistäsi.",
+      "Kerro, jos äänet pahentavat tinnitustasi tai jotkin äänet sattuvat."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Entä jos tulos on normaali?",
+    "body": "Silloin kuulet tavalliset äänenkorkeudet hyvin. Sinulla voi silti olla tinnitus, ja voit silti saada siihen apua."
+   },
+   {
+    "title": "Pahentaako kuulontutkimus tinnitusta?",
+    "body": "Äänet ovat enimmäkseen hiljaisia. Jotkut huomaavat tinnituksensa hetken aikaa selvemmin, koska ovat kuunnelleet niin tarkasti."
+   }
+  ],
+  "title": "Mitä kuulontutkimuksessa tapahtuu, kun syynä on tinnitus?",
+  "description": "Kuulokkeista ja äänimerkeistä audiogrammiin: mitä kuulontutkimuksessa tapahtuu, kauanko se kestää ja mitä tulos tarkoittaa.",
+  "alt": "Kuulokkeet ja rivi ääniä voimakkaasta hiljaiseen",
+  "answer": "Istut hiljaisessa huoneessa kuulokkeet korvilla ja painat nappia aina, kun kuulet äänen. Käynti kestää vartista tuntiin, eikä sen pitäisi sattua. Tulos kertoo, miten hyvin kuulet eri korkeuksia, ja se auttaa selittämään tinnitusta."
+ },
+ "tinnitus-questionnaires": {
+  "sections": [
+   {
+    "title": "Mitä kysymykset koskevat?",
+    "blocks": [
+     "Tinnitus Functional Index (TFI) koskee viimeksi kulunutta viikkoa. Jokaiseen kohtaan vastataan asteikolla 0–10. Kysymykset käsittelevät äänen tungettelevuutta, hallinnan tunnetta, keskittymistä, unta, kuulemista, rentoutumista, elämänlaatua ja tunteita.",
+     "Tinnitus Handicap Inventory (THI) on vanhempi ja yksinkertaisempi. Vastaukset ovat kyllä, joskus tai ei."
+    ]
+   },
+   {
+    "title": "Miksi ei mitata vain voimakkuutta?",
+    "blocks": [
+     "Koska voimakkuus kertoo vähän haitasta. Kaksi ihmistä voi kuvata saman hiljaisen sihinän, ja toinen nukkuu hyvin, kun taas toinen on lakannut käymästä ulkona. Klinikan on tiedettävä, mitä tinnitus estää sinua tekemästä."
+    ]
+   },
+   {
+    "title": "Mikä on todellinen muutos?",
+    "blocks": [
+     "Pisteet vaihtelevat vähän viikosta toiseen ilman erityistä syytä. TFI:n kehittäjät ehdottivat, että noin 13 pisteen lasku on merkityksellinen. Myöhempi brittitutkimus vapaaehtoisilla oli tiukempi ja suositteli sille ryhmälle 23 pistettä.",
+     "Älä siis päättele paljon neljän tai viiden pisteen muutoksesta."
+    ]
+   },
+   {
+    "title": "Mitä pisteet eivät kerro?",
+    "blocks": [
+     "Ne eivät kerro syytä. Ne eivät kerro lääkärille, tarvitsetko kuvauksen. Lisäksi tulos riippuu viikostasi, joten raskas kuukausi töissä voi nostaa sitä. Luku toimii parhaiten keskustelun alkuna ja vertailuna omaan aiempaan tulokseesi."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voinko täyttää kyselyn kotona?",
+    "body": "Voit, mutta käy tulos läpi ammattilaisen kanssa, joka näkee muunkin tilanteen."
+   },
+   {
+    "title": "Sopivatko kyselyt lapsille?",
+    "body": "Aikuisten versioita ei ole validoitu lapsille. Klinikoilla käytetään yksinkertaisempia asteikkoja, piirtämistä tai leikkiä."
+   }
+  ],
+  "title": "Miten mitataan ääntä, jonka vain sinä kuulet?",
+  "description": "Klinikat käyttävät kyselyjä, kuten TFI ja THI, selvittääkseen tinnituksen vaikutusta elämään. Mitä pisteet kertovat ja mitä eivät.",
+  "alt": "Paperiarkki, jossa liukusäätimiä eri kohdissa",
+  "answer": "Mikään laite ei tallenna tinnitusta, joten klinikat mittaavat sen vaikutusta elämääsi. Kahdessa tunnetuimmassa kyselyssä, Tinnitus Functional Indexissä ja Tinnitus Handicap Inventoryssa, on kummassakin 25 kysymystä ja asteikko 0–100. Korkeampi luku tarkoittaa enemmän haittaa."
+ },
+ "sound-therapy": {
+  "sections": [
+   {
+    "title": "Mitä ääniterapia on?",
+    "blocks": [
+     "Kaikkea suunnitelmallista äänen käyttöä, joka tekee tinnituksesta vähemmän huomattavan. Ääni voi tulla tuulettimesta, puhelimesta, yöpöydän äänilaitteesta tai korvassa pidettävästä laitteesta, joka muistuttaa kuulokojetta. Se voi peittää tinnituksen, viedä huomion muualle tai auttaa tottumaan."
+    ]
+   },
+   {
+    "title": "Mitä tutkimus sanoo?",
+    "blocks": [
+     "Vuoden 2018 Cochrane-katsauksessa oli kahdeksan tutkimusta ja 590 aikuista. Yhdessäkään ei verrattu ääniterapiaa odotuslistaan tai lumeeseen. Ainoassa tutkimuksessa, jossa verrattiin kuulokojeita ja äänigeneraattoreita, molemmat ryhmät hyötyivät suunnilleen saman verran.",
+     "Heikko näyttö ei todista, ettei hoito toimi. Se tarkoittaa, ettemme tiedä, kuinka suuri osa hyödystä tulee äänestä."
+    ]
+   },
+   {
+    "title": "Miten voit kokeilla sitä?",
+    "blocks": [
+     [
+      "Valitse ääni, joka on tylsä tai miellyttävä. Vältä ääntä, jota alat kuunnella.",
+      "Säädä se niin, että kuulet tinnituksen vielä heikosti sen takaa.",
+      "Aloita vaikeimmista hetkistä, kuten lukemisesta tai nukahtamisesta.",
+      "Pidä voimakkuus pienenä, varsinkin kuulokkeilla."
+     ],
+     "Et tarvitse ostoksia selvittääksesi, sopiiko tämä sinulle. Ilmainen sovellus tai avoin ikkuna riittää."
+    ]
+   },
+   {
+    "title": "Milloin se ei riitä?",
+    "blocks": [
+     "Jos tinnitus ahdistaa tai estää sinua elämästä niin kuin haluat, pelkkä ääni tuskin korjaa asiaa. Kognitiivisesta käyttäytymisterapiasta on sellaiseen kuormitukseen vahvempaa näyttöä, ja nämä kaksi voi yhdistää."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko valkoinen kohina parempi kuin muut äänet?",
+    "body": "Emme ole löytäneet hyvää näyttöä siitä, että jokin ääni toimisi parhaiten. Käytä sitä, josta pidät."
+   },
+   {
+    "title": "Voiko ääniterapia parantaa tinnituksen?",
+    "body": "Ei. Tavoite on, että huomaat sen harvemmin."
+   }
+  ],
+  "title": "Auttaako ääniterapia tinnitukseen?",
+  "description": "Ääniterapiassa taustaääni tekee tinnituksesta vähemmän huomattavan. Mitä näyttö kertoo, mitä ei tiedetä ja miten kokeilet turvallisesti.",
+  "alt": "Sade tyynen meren yllä pienen kaiuttimen vieressä",
+  "answer": "Moni kokee pehmeän taustaäänen helpottavan, varsinkin hiljaisissa huoneissa ja nukkumaan mennessä. Tutkimusnäyttöä on vähemmän kuin mainoksista voisi päätellä. Cochrane-katsaus ei löytänyt hyvää näyttöä siitä, että ääniterapialaitteet olisivat parempia kuin hoitamatta jättäminen, pääosin siksi, ettei sopivia tutkimuksia ollut tehty."
+ },
+ "cognitive-behavioural-therapy": {
+  "sections": [
+   {
+    "title": "Miksi ääneen käytetään keskusteluhoitoa?",
+    "blocks": [
+     "Koska iso osa kärsimyksestä tulee siitä, mitä äänen jälkeen seuraa: ”Tämä ei lopu koskaan. En saa unta. En pysty tekemään työtäni.” Tällaiset ajatukset nostavat hälytystilan, ja hälytystila pitää huomion tinnituksessa. KKT puuttuu tähän kehään.",
+     "Tämä ei tarkoita, että kuvittelisit tinnituksen. Ääni on sinulle todellinen, ja niin on kuormituskin."
+    ]
+   },
+   {
+    "title": "Mitä tapaamisissa tehdään?",
+    "blocks": [
+     "Opit huomaamaan ajatuksia, jotka pahentavat vaikeaa hetkeä, ja kokeilemaan, pitävätkö ne paikkansa. Palaat myös askel kerrallaan asioihin, joita olet vältellyt, kuten hiljaisiin huoneisiin tai iltoihin ystävien kanssa. Mukana on usein rentoutumista. Tutkimuksissa hoito kesti 3–22 viikkoa paikan päällä tai verkossa."
+    ]
+   },
+   {
+    "title": "Kuinka vahvaa näyttö on?",
+    "blocks": [
+     "Katsauksessa oli 2 733 ihmistä. Hoitamatta jättämiseen verrattuna KKT laski pisteitä sadan pisteen tinnitusasteikolla noin 11, ja 7 pistettä pidetään merkittävänä muutoksena. Kirjoittajat arvioivat suurimman osan näytöstä heikoksi.",
+     "Vakavat haitat olivat harvinaisia. Katsaus ei löytänyt tutkimuksia, joissa ihmisiä olisi seurattu 6 tai 12 kuukautta, joten pitkän ajan vaikutus on epäselvempi."
+    ]
+   },
+   {
+    "title": "Miten hoitoon pääsee?",
+    "blocks": [
+     "Kysy lääkäriltä tai audiologilta, mitä alueellasi on tarjolla. Tinnitukseen perehtynyt terapeutti on paras vaihtoehto. Jos sellaista ei ole, ahdistukseen tai unettomuuteen perehtynyt voi myös auttaa."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Toimiiko KKT verkossa?",
+    "body": "Voi toimia. Yhdysvaltalaisessa satunnaistetussa tutkimuksessa audiologin ohjaama verkko-KKT vähensi tinnituksen kuormitusta enemmän kuin viikoittainen seuranta."
+   },
+   {
+    "title": "Pitääkö minun olla masentunut saadakseni KKT:tä?",
+    "body": "Ei. Se on tarkoitettu kaikille, joiden elämää tinnitus haittaa."
+   }
+  ],
+  "title": "Mitä kognitiivinen käyttäytymisterapia voi tehdä tinnitukselle?",
+  "description": "Terapia ei poista ääntä. Se voi vähentää tinnituksen aiheuttamaa ahdinkoa, ja sitä on tutkittu enemmän kuin useimpia muita keinoja.",
+  "alt": "Sotkuinen lanka, joka muuttuu sileäksi viivaksi",
+  "answer": "Kognitiivinen käyttäytymisterapia (KKT) ei hiljennä tinnitusta. Se muuttaa tapaa, jolla reagoit siihen, joten ääni vie elämästäsi vähemmän tilaa. 28 tutkimuksen Cochrane-katsauksen mukaan KKT voi vähentää tinnituksen haittaa hoidon päättyessä."
+ },
+ "hearing-aids-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Miten kuulokoje vaikuttaisi tinnitukseen?",
+    "blocks": [
+     "Se voimistaa ympäristön ääniä, jolloin tinnituksella on enemmän kilpailua. Myös keskustelu vie vähemmän voimia, joten olet illalla virkeämpi. Joissakin kojeissa on lisäksi oma äänigeneraattori."
+    ]
+   },
+   {
+    "title": "Mitä näyttö kertoo?",
+    "blocks": [
+     "Näyttö on vaatimatonta. Yhdessä vuoden 2018 Cochrane-katsauksen tutkimuksessa kuulokojeista oli suunnilleen yhtä paljon hyötyä kuin äänigeneraattoreista. Kolmessa pienessä tutkimuksessa tavallisten ja äänigeneraattorilla varustettujen kojeiden välillä ei ollut selvää eroa.",
+     "Tinnitustoiminnosta ei siis kannata maksaa lisää ennen kuin olet kokeillut tavallista kuulokojetta."
+    ]
+   },
+   {
+    "title": "Kenen kannattaa harkita sitä?",
+    "blocks": [
+     "Britannian hoitosuositus on tässä käytännöllinen. Kuulokojetta voi harkita, kun ihmisellä on tinnitus ja kuulon heikkenemä, vaikka keskustelut sujuisivat hyvin. Normaalisti kuuleville sitä ei suositella."
+    ]
+   },
+   {
+    "title": "Mitä ensimmäisillä viikoilla voi odottaa?",
+    "blocks": [
+     "Arjen äänet voivat tuntua odotettua voimakkaammilta. Oma ääni voi kuulostaa oudolta. Se menee yleensä ohi, kun totut kojeeseen, ja säätöjä voi muuttaa.",
+     [
+      "Pidä kojetta aluksi osan päivästä ja lisää aikaa vähitellen.",
+      "Merkitse muistiin, missä se auttaa ja missä ei.",
+      "Käy seurantakäynnillä. Hienosäätö kuuluu asiaan."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Loppuuko tinnitus, kun otan kojeen pois?",
+    "body": "Se tuntuu todennäköisesti samalta kuin ennen. Joillakin helpotus jatkuu hetken."
+   },
+   {
+    "title": "Pahentavatko kuulokojeet tinnitusta?",
+    "body": "Hyvin sovitetun kojeen ei pitäisi. Jos omasi tuntuu pahentavan, kerro siitä, sillä säädöt voivat olla liian voimakkaat."
+   }
+  ],
+  "title": "Auttaako kuulokoje tinnitukseen?",
+  "description": "Jos sinulla on sekä kuulon heikkenemä että tinnitus, kuulokoje voi auttaa molempiin. Mitä odottaa ja milloin se ei ole oikea valinta.",
+  "alt": "Pieni kuulokoje, jonka ympärillä on pehmeitä ääniaaltoja",
+  "answer": "Voi auttaa, jos myös kuulosi on heikentynyt. Kuulokoje tuo arjen äänet takaisin, ja niiden joukossa tinnitus erottuu vähemmän. Jos kuulosi on normaali, hoitosuositus neuvoo olemaan käyttämättä kojetta pelkän tinnituksen vuoksi."
+ },
+ "tinnitus-and-stress": {
+  "sections": [
+   {
+    "title": "Mitä tutkimuksissa on havaittu?",
+    "blocks": [
+     "Vuoden 2021 katsauksessa käytiin läpi 50 tutkimusta aikuisten stressistä ja tinnituksesta. Ihmiset kertoivat usein, että tinnitus on stressaantuneena voimakkaampi ja kiusallisempi. Yhteys oli joissakin tutkimuksissa vahvempi kuin toisissa sen mukaan, miten stressiä mitattiin, ja kirjoittajat toivoivat parempaa tutkimusta.",
+     "Kroonista tinnitusta kokevilla on myös usein ahdistusta ja alakuloa. On vaikea erottaa, kumpi johtaa kumpaan."
+    ]
+   },
+   {
+    "title": "Miksi ne ruokkivat toisiaan?",
+    "blocks": [
+     "Stressi tekee valppaaksi. Jos pidät tinnitusta uhkana, aivot tarkistavat sitä jatkuvasti, ja silloin se erottuu. Sitten nukut huonosti, jaksat seuraavana päivänä heikommin, ja ääni tuntuu taas pahemmalta.",
+     "Jotkut alkavat käyttää tinnitustaan mittarina. Kun se voimistuu, he tietävät hidastaa."
+    ]
+   },
+   {
+    "title": "Mikä auttaa?",
+    "blocks": [
+     [
+      "Varaa joka päivä hetki rentoutumiseen, myös hyvinä päivinä. Se on taito, joka vaatii harjoittelua.",
+      "Liiku kuntoosi sopivalla tavalla.",
+      "Tapaa ihmisiä ja tee asioita, joista pidät.",
+      "Kirjoita ylös ajatus, joka liittyy vaikeaan hetkeen, ja mieti, mitä sanoisit ystävälle samassa tilanteessa."
+     ],
+     "Alkoholi tai sänkyyn jääminen tuntuu ensin helpottavan, mutta pitää yleensä stressiä yllä."
+    ]
+   },
+   {
+    "title": "Milloin on aika pyytää apua?",
+    "blocks": [
+     "Jos olet useimpina päivinä ahdistunut tai alakuloinen, kerro siitä lääkärille. Se on hoidettava asia riippumatta siitä, mitä tinnitus tekee. Jos ajattelet itsesi vahingoittamista, soita heti 112."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Häviääkö tinnitus, kun stressi hellittää?",
+    "body": "Ehkä. Useammin se jää, mutta häiritsee vähemmän."
+   },
+   {
+    "title": "Riittääkö rentoutuminen yksin?",
+    "body": "Lievään haittaan se voi riittää. Jos tinnitus hallitsee päivääsi, kognitiivinen käyttäytymisterapia on parempi vaihtoehto."
+   }
+  ],
+  "title": "Pahentaako stressi tinnitusta?",
+  "description": "Moni kuulee tinnituksensa selvemmin, kun elämä on raskasta. Mitä tutkimus kertoo stressistä ja miten kehän voi katkaista.",
+  "alt": "Ukkospilvi meren yllä, reunalla vesi on tyyni",
+  "answer": "Moni sanoo niin, ja tutkimukset tukevat sitä osittain: tinnitus tuntuu usein voimakkaammalta ja häiritsevämmältä stressin aikana. Tutkijat eivät ole osoittaneet, että stressi aiheuttaa tinnitusta. Stressiin voi vaikuttaa, vaikka itse ääni ei muuttuisi."
+ },
+ "safe-listening": {
+  "sections": [
+   {
+    "title": "Miten voimakkuus vaikuttaa turvalliseen aikaan?",
+    "blocks": [
+     "Desibelit eivät toimi kuin kilometrit. Jokainen askel ylöspäin lyhentää aikaa nopeasti. Nämä ovat Maailman terveysjärjestön viikkorajat:",
+     [
+      "80 dB: 40 tuntia",
+      "85 dB: 12 tuntia 30 minuuttia",
+      "90 dB: 4 tuntia",
+      "95 dB: 1 tunti 15 minuuttia",
+      "100 dB: 20 minuuttia",
+      "105 dB: 8 minuuttia"
+     ],
+     "Vertailun vuoksi: tavallinen keskustelu on noin 60 dB."
+    ]
+   },
+   {
+    "title": "Mistä tiedät, kuinka kovalla kuulokkeesi ovat?",
+    "blocks": [
+     "Moni puhelin ja älykello arvioi sen puolestasi. Katso kuulo- tai ääniasetuksista, joissa voi usein asettaa myös varoituksen. Jos toimintoa ei ole, noudata 60 prosentin sääntöä.",
+     "Vastamelukuulokkeet auttavat junassa ja lentokoneessa, koska musiikkia ei tarvitse nostaa moottorin äänen yli."
+    ]
+   },
+   {
+    "title": "Entä konsertit ja klubit?",
+    "blocks": [
+     "Seiso kaukana kaiuttimista. Käytä sopivia korvatulppia: rullaa tulppa ohueksi, vedä korvaa ylös ja taakse, työnnä tulppa sisään ja pidä paikallaan, kunnes se on laajentunut. Käy kerran tunnissa kymmenen minuuttia hiljaisemmassa paikassa."
+    ]
+   },
+   {
+    "title": "Entä jos korvat soivat jälkeenpäin?",
+    "blocks": [
+     "Soiminen tai tukkoinen kuulo äänekkään illan jälkeen on varoitus. Se menee usein ohi, mutta toistuva altistus voi jättää pysyvän vaurion. Anna korvien levätä melusta. Jos soiminen jatkuu, käy kuulontutkimuksessa."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ovatko sankakuulokkeet pahempia kuin nappikuulokkeet?",
+    "body": "Ratkaisevaa on äänen voimakkuus korvassa ja kuunteluaika. Hyvä istuvuus auttaa molemmissa, koska voimakkuutta tarvitaan vähemmän."
+   },
+   {
+    "title": "Voinko kuunnella musiikkia, jos minulla on jo tinnitus?",
+    "body": "Voit, turvallisella voimakkuudella. Hiljainen musiikki helpottaa monia."
+   }
+  ],
+  "title": "Kuinka kova on liian kova musiikille ja kuulokkeille?",
+  "description": "Turvallinen kuuntelu riippuu voimakkuudesta ja ajasta. WHO:n viikkorajat ja helppoja tapoja pysyä niiden alla.",
+  "alt": "Konserttikaiutin ja kaksi korvatulppaa",
+  "answer": "80 desibelin ääntä voi kuunnella noin 40 tuntia viikossa. 90 desibelissä raja on vain 4 tuntia ja 100 desibelissä 20 minuuttia. Pidä puhelimen voimakkuus enintään 60 prosentissa ja käytä konserteissa korvatulppia."
+ },
+ "noise-at-work": {
+  "sections": [
+   {
+    "title": "Mitä nämä kolme lukua tarkoittavat?",
+    "blocks": [
+     "Työmeludirektiivissä 2003/10/EY on kaksi toiminta-arvoa ja yksi raja-arvo. Ne koskevat keskimääräistä altistusta työpäivän tai työviikon aikana.",
+     [
+      "80 dB on alempi toiminta-arvo.",
+      "85 dB on ylempi toiminta-arvo.",
+      "87 dB on raja-arvo, jossa kuulonsuojaimet otetaan huomioon."
+     ],
+     "Maat voivat olla tätä tiukempia, joten tarkista myös kansalliset säännöt."
+    ]
+   },
+   {
+    "title": "Mitä työnantajan on tehtävä?",
+    "blocks": [
+     "Arvioitava melu, mitattava se tarvittaessa ja pidettävä arvio ajan tasalla. Sen jälkeen melua vähennetään sen lähteellä: hiljaisempi kone, melueste, toinen työtapa. Kuulonsuojaimet tulevat viimeisenä jäljelle jäävää melua varten. Niiden on sovittava sinulle.",
+     "Työntekijöiden on myös saatava tietoa ja koulutusta riskeistä, ja kuuloa on voitava seurata, kun riski sitä vaatii."
+    ]
+   },
+   {
+    "title": "Mistä tiedät, että melu on liian kovaa?",
+    "blocks": [
+     "Karkea merkki: joudut korottamaan ääntäsi puhuessasi kahden metrin päässä olevalle. Puhelimen äänitasosovellus antaa arvion, ei todistetta. Jotkin kemikaalit ja tärinä voivat lisätä riskiä, joten kerro niistäkin."
+    ]
+   },
+   {
+    "title": "Entä jos sinulla on jo työstä tullut tinnitus?",
+    "blocks": [
+     "Mene lääkäriin ja kerro, mitä työtä teet. Pyydä kuulontutkimus ja säilytä kopio tuloksesta. Monissa maissa työn aiheuttama kuulovaurio voidaan tunnustaa ammattitaudiksi, ja aikanaan tehdyt merkinnät helpottavat sitä."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voinko kieltäytyä kuulonsuojaimista, jos ne ovat epämukavat?",
+    "body": "Pyydä mieluummin toisenlaiset. Tulpat, kuvut ja yksilölliset suojaimet tuntuvat erilaisilta, ja työnantajan on hankittava sopivat."
+   },
+   {
+    "title": "Onko alle 80 dB:n melu turvallista?",
+    "body": "Kuulovaurio on epätodennäköinen sen alla. Melu voi silti väsyttää ja haitata keskittymistä."
+   }
+  ],
+  "title": "Melu työssä: mitkä ovat työnantajan velvollisuudet?",
+  "description": "EU:n säännöissä työmelun rajat ovat 80, 85 ja 87 desibeliä. Mitä ne tarkoittavat ja mitä tehdä, jos korvat soivat vuoron jälkeen.",
+  "alt": "Kuulonsuojaimet kahden hammasrattaan päällä",
+  "answer": "EU:ssa työnantajan on toimittava, kun päivittäinen melu yltää 80 desibeliin, ja 85 desibelistä alkaen velvollisuuksia on enemmän. Korvaan pääsevä melu ei saa koskaan ylittää 87:ää desibeliä, kun kuulonsuojaimet otetaan huomioon. Jos korvasi soivat vuoron jälkeen, ilmoita siitä ja tutkituta kuulosi."
+ },
+ "medicines-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Mistä lääkkeistä tämä tiedetään?",
+    "blocks": [
+     [
+      "Aspiriini niillä hyvin suurilla annoksilla, joita ennen käytettiin nivelsairauksiin. Tavalliset annokset aiheuttavat sitä harvoin.",
+      "Muut tulehduskipulääkkeet, yleensä suurina annoksina.",
+      "Aminoglykosidiantibiootit, kuten gentamisiini, joita annetaan sairaalassa vakaviin infektioihin.",
+      "Platinapohjaiset syöpälääkkeet, kuten sisplatiini.",
+      "Kiniini ja jotkin muut malarialääkkeet hoitoannoksina.",
+      "Vahvat nesteenpoistolääkkeet eli loop-diureetit suurina annoksina."
+     ],
+     "Sairaaloissa nämä riskit tunnetaan. Joidenkin syöpähoitojen aikana kuuloa tutkitaan säännöllisesti."
+    ]
+   },
+   {
+    "title": "Miksi lääkkeeni pakkausselosteessa mainitaan tinnitus?",
+    "blocks": [
+     "Selosteessa on kaikki, mitä käyttäjät ovat ilmoittaneet, myös harvinaiset vaikutukset. Monen tavallisen lääkkeen kohdalla tinnituksesta ilmoittaa alle yksi tuhannesta käyttäjästä, ja osa heistä olisi saanut sen joka tapauksessa. Sairaus tai huoli voi myös saada huomaamaan äänen, joka oli olemassa jo ennestään."
+    ]
+   },
+   {
+    "title": "Mitä teet, jos se alkoi uuden lääkkeen jälkeen?",
+    "blocks": [
+     "Kirjoita ylös aloituspäivä, annos ja päivä, jolloin kuulit äänen ensi kerran. Soita sitten lääkärille tai apteekkiin. Annosta voidaan pienentää tai lääke vaihtaa, tai saat kuulla, miksi jokin muu syy on todennäköisempi.",
+     "Älä odota, jos myös kuulosi heikkenee tai sinua huimaa."
+    ]
+   },
+   {
+    "title": "Onko vaurio pysyvä?",
+    "blocks": [
+     "Useimmiten ei. Lääkkeen aiheuttama tinnitus menee yleensä ohi, kun lääke lopetetaan. Poikkeuksia ovat jotkin sairaala-antibiootit ja syöpälääkkeet, jotka voivat vaurioittaa sisäkorvaa pysyvästi. Niitä käytetään, kun sairaus on suurempi vaara."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voinko ottaa särkylääkettä päänsärkyyn, jos minulla on tinnitus?",
+    "body": "Useimmille tavallinen annos sopii. Muutamat ovat herkkiä pienillekin määrille, joten kysy apteekista, jos olet huomannut yhteyden."
+   },
+   {
+    "title": "Onko tinnitukseen lääkettä?",
+    "body": "Yhtään lääkettä ei ole hyväksytty siihen. Jotkin auttavat sen rinnalla esiintyvään unettomuuteen tai ahdistukseen."
+   }
+  ],
+  "title": "Mitkä lääkkeet voivat aiheuttaa tinnitusta?",
+  "description": "Jotkin lääkkeet voivat aiheuttaa tinnitusta, yleensä suurina annoksina. Mitkä, miksi lääkettä ei saa lopettaa omin päin ja mitä kysyä.",
+  "alt": "Lääkepullo ja muutama pyöreä tabletti",
+  "answer": "Suuret annokset aspiriinia ja muita tulehduskipulääkkeitä, jotkin sairaala-antibiootit, jotkin syöpälääkkeet ja kiniini voivat aiheuttaa tinnitusta. Se vaimenee usein, kun lääkitystä muutetaan. Älä koskaan lopeta sinulle määrättyä lääkettä omin päin. Puhu sen määränneen lääkärin kanssa."
+ },
+ "supplements-and-cures": {
+  "sections": [
+   {
+    "title": "Entä neidonhiuspuu?",
+    "blocks": [
+     "Vuoden 2022 Cochrane-katsauksessa oli 1 915 ihmistä. Kahden tutkimuksen tulokset voitiin yhdistää sadan pisteen asteikolla. Niissä ginkgoa käyttäneet saivat noin pisteen paremman tuloksen kuin lumetta saaneet, ja niin pientä eroa ei huomaa. Kirjoittajat pitivät tulosta epävarmana, koska tutkimukset olivat pieniä tai huonosti toteutettuja.",
+     "Ginkgo ei ole vaaraton kaikille. Katsaus huomauttaa, ettei vakavia haittoja ole tutkittu muiden lääkkeiden käyttäjillä. Jos käytät verenohennuslääkettä, kysy ensin lääkäriltä."
+    ]
+   },
+   {
+    "title": "Entä vitamiinit, sinkki tai magnesium?",
+    "blocks": [
+     "Yhdysvaltain kansallisen kuuloinstituutin NIDCD:n mukaan vitamiinien, yrttien ja ravintolisien ei ole osoitettu tehoavan tinnitukseen. Jos verikokeessa näkyy puutos, hoida se. Älä odota äänen häviävän samalla."
+    ]
+   },
+   {
+    "title": "Mistä tunnistat huonon väitteen?",
+    "blocks": [
+     [
+      "Se lupaa parantumista tai tuloksia päivissä.",
+      "Se nojaa yksittäisiin tarinoihin eikä nimeä yhtään tutkimusta.",
+      "Se väittää lääkärien salaavan jotain.",
+      "Siinä pyydetään maksua etukäteen pitkästä hoidosta.",
+      "Sen sanotaan toimivan kaikenlaiseen tinnitukseen."
+     ],
+     "Tyytyväisen asiakkaan tarina voi olla tosi ja silti olla todistamatta mitään. Tinnitus vaihtelee itsestään, ja hoito ostetaan yleensä silloin, kun se on pahimmillaan."
+    ]
+   },
+   {
+    "title": "Mihin kannattaa käyttää rahaa?",
+    "blocks": [
+     "Aloita kuulontutkimuksesta. Jos kuulosi on heikentynyt, ota selvää kuulokojeista. Jos tinnitus ahdistaa, kognitiivisesta käyttäytymisterapiasta on parempaa näyttöä kuin mistään purkissa myytävästä. Pehmeän taustaäänen kokeileminen ei maksa mitään."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko betahistiinista hyötyä?",
+    "body": "Britannian hoitosuosituksen mukaan sitä ei pidä tarjota tinnitukseen. Sitä määrätään joskus Ménièren tautiin, mikä on eri asia."
+   },
+   {
+    "title": "Tutkitaanko uusia hoitoja?",
+    "body": "Kyllä. Tutkijat kokeilevat esimerkiksi menetelmiä, joissa ääni yhdistetään lievään sähköstimulaatioon. Pyydä julkaistut tulokset nähtäväksi ennen kuin maksat."
+   }
+  ],
+  "title": "Toimivatko ravintolisät tai ”tinnitusparannukset”?",
+  "description": "Tinnitukseen myydään neidonhiuspuuta, vitamiineja ja ihmelaitteita. Mitä tutkimuksissa selvisi ja mistä tunnistat epäilyttävän väitteen.",
+  "alt": "Neidonhiuspuun lehti suurennuslasin alla",
+  "answer": "Yhdenkään ravintolisän ei ole osoitettu tehoavan tinnitukseen, eikä parannuskeinoa tällä hetkellä ole. Eniten on tutkittu neidonhiuspuuta (ginkgo). 12 tutkimuksen Cochrane-katsauksen mukaan siitä voi olla vain vähän tai ei lainkaan hyötyä. Suhtaudu varoen kaikkeen, mitä myydään sanalla ”parannus”."
+ },
+ "pulsatile-tinnitus": {
+  "sections": [
+   {
+    "title": "Miten se eroaa tavallisesta tinnituksesta?",
+    "blocks": [
+     "Tavallinen tinnitus on tasaista soimista tai sihinää. Sykkivässä on rytmi. Voit tarkistaa asian asettamalla sormen ranteelle ja vertaamalla tahtia.",
+     "Joskus myös lääkäri kuulee äänen, kun hän asettaa stetoskoopin korvan lähelle tai kaulalle."
+    ]
+   },
+   {
+    "title": "Mistä se voi johtua?",
+    "blocks": [
+     "Joko verenvirtaus on muuttunut tai huomaat sen aiempaa herkemmin.",
+     [
+      "Nopeampi virtaus koko kehossa, esimerkiksi anemiassa, kilpirauhasen liikatoiminnassa, raskaudessa tai kovassa rasituksessa",
+      "Epätasaiset tai ahtautuneet suonet, kuten valtimotaudissa",
+      "Poikkeavat suonet korvan lähellä, osa niistä yleensä hyvänlaatuisten kasvainten yhteydessä",
+      "Kohonnut paine aivojen ympärillä, johon liittyy myös päänsärkyä ja näkömuutoksia",
+      "Tukkoinen tai vaurioitunut välikorva, jonka vuoksi oman kehon äänet kuuluvat selvemmin"
+     ]
+    ]
+   },
+   {
+    "title": "Mitä tutkimuksia on odotettavissa?",
+    "blocks": [
+     "Lääkäri katsoo tärykalvot, kuuntelee kaulaa ja tutkii kuulon. Verikoe voi paljastaa anemian tai kilpirauhasen vian. Britannian hoitosuositus kehottaa kuvaamaan sykkivän tinnituksen, yleensä magneetti- tai tietokonekuvauksella ja joskus suonia kuvaamalla.",
+     "Kaikkeen tähän voi mennä aikaa. Puhdas kuva on hyvä uutinen, vaikka ääni jäisi selittämättä."
+    ]
+   },
+   {
+    "title": "Mitä sille voi tehdä?",
+    "blocks": [
+     "Jos syy löytyy, sen hoitaminen voi lopettaa äänen. Jos ei löydy, samat asiat auttavat kuin muussakin tinnituksessa: taustaääni, rentoutuminen ja kognitiivinen käyttäytymisterapia.",
+     "Mene päivystykseen, jos ääni alkaa äkillisesti yhdessä kovan päänsäryn, lihasheikkouden, puhevaikeuden tai näön menetyksen kanssa."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko se vaarallista?",
+    "body": "Useimmiten ei. Muutamat syyt ovat vakavia, ja siksi se kannattaa tutkia."
+   },
+   {
+    "title": "Kuulen sen vain kyljelläni maatessa. Lasketaanko se?",
+    "body": "Syynä voi olla vain tyyny korvaa vasten. Mainitse siitä, jos se jatkuu tai kuulet sen myös istuessasi."
+   }
+  ],
+  "title": "Miksi kuulen sydämeni sykkeen korvassani?",
+  "description": "Sykkivä tinnitus seuraa sydämen rytmiä. Sille löytyy usein syy, joten se kannattaa tutkia.",
+  "alt": "Sykekäyrä, joka kulkee haarautuvaa verisuonta pitkin",
+  "answer": "Pulssin tahdissa kuuluvaa suhinaa tai jyskytystä kutsutaan sykkiväksi eli pulsatiiliksi tinnitukseksi. Kuulet luultavasti verenvirtauksen korvan lähellä. Sille löytyy usein syy, jota voidaan joskus hoitaa, joten mene lääkäriin, vaikka ääni ei häiritsisi."
+ },
+ "hyperacusis": {
+  "sections": [
+   {
+    "title": "Miltä se tuntuu?",
+    "blocks": [
+     "Laukaisija on yleensä ääni, jota muut tuskin huomaavat: kolikot, koira, pölynimuri, jonkun pureskelu. Se voi koskea toista tai molempia korvia ja alkaa yhdessä yössä tai kehittyä vuosien kuluessa.",
+     "Kahdella lähiongelmalla on omat nimensä. Misofonia on vihaa tai inhoa tiettyjä ääniä kohtaan. Fonofobia on äänen pelkoa."
+    ]
+   },
+   {
+    "title": "Mistä se johtuu?",
+    "blocks": [
+     "Usein kukaan ei osaa sanoa. Joskus se seuraa äkillistä pamausta tai päävammaa. Sitä tavataan myös migreenin, Ménièren taudin, Bellin pareesin, borrelioosin ja autismin yhteydessä. Moni lapsi on jossain vaiheessa herkkä äänille ja kasvaa siitä ohi."
+    ]
+   },
+   {
+    "title": "Miksi melua ei kannata vain vältellä?",
+    "blocks": [
+     "Se on luonnollinen reaktio ja auttaa hetkeksi. Ajan mittaan kuulo kuitenkin tottuu hiljaisuuteen, ja tavallinen ääni tuntuu sen jälkeen entistä voimakkaammalta.",
+     [
+      "Käytä tulppia siellä, missä on oikeasti kova melu, kuten työmaalla tai konsertissa.",
+      "Ota ne pois kaupassa, toimistossa ja perheen ruokapöydässä.",
+      "Pidä kotona vähän pehmeää ääntä ympärilläsi.",
+      "Hengitä hitaasti, kun ääni yllättää."
+     ]
+    ]
+   },
+   {
+    "title": "Miten sitä hoidetaan?",
+    "blocks": [
+     "Jos taustalla on sairaus, se hoidetaan ensin. Muuten kuuloalan ammattilainen voi ohjata ääniterapiaa, joka alkaa hiljaa ja etenee kuukausien aikana. Kognitiivinen käyttäytymisterapia auttaa seuraavan kovan äänen pelkoon. Jos terapian ääni sattuu, lopeta ja kerro siitä hoitopaikkaan."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Onko hyperakusia samaa kuin erittäin hyvä kuulo?",
+    "body": "Ei. Et kuule hiljaisempia ääniä kuin muut. Kuulemasi äänet tuntuvat voimakkaammilta. Hyperakusia ja kuulon heikkenemä voivat esiintyä yhdessä."
+   },
+   {
+    "title": "Voiko se helpottaa?",
+    "body": "Voi. Ääniterapia ja kognitiivinen käyttäytymisterapia voivat auttaa, ja lapsilla herkkyys usein vähenee iän myötä. Varaudu siihen, että se vie aikaa."
+   }
+  ],
+  "title": "Mitä on hyperakusia eli ääniyliherkkyys?",
+  "description": "Hyperakusiassa tavalliset äänet tuntuvat aivan liian voimakkailta tai jopa sattuvat. Miten se liittyy tinnitukseen ja miksi äänen välttely kostautuu.",
+  "alt": "Teekuppi ja lusikka, joista lähtee suuria ääniaaltoja",
+  "answer": "Hyperakusiassa tavalliset äänet, kuten kuppien kilinä tai ohi ajava auto, tuntuvat aivan liian voimakkailta ja joskus sattuvat. Se esiintyy usein tinnituksen kanssa. Hoito etenee vähitellen hiljaisen äänen avulla. Korvatulppien käyttö koko päivän yleensä pahentaa sitä."
+ },
+ "tinnitus-in-children": {
+  "sections": [
+   {
+    "title": "Kuinka yleistä se on?",
+    "blocks": [
+     "Se riippuu kysymystavasta. Lapsia yleisesti koskevissa tutkimuksissa luvut ovat olleet noin viidestä prosentista 46 prosenttiin. Suuressa puolalaisessa tutkimuksessa oli yli 43 000 iältään 11–13-vuotiasta lasta. Noin 3 prosentilla tinnitus oli jatkuvaa tai säännöllistä, ja lapsilla, joiden kuulo oli heikentynyt, osuus oli 9 prosenttia.",
+     "Samassa tutkimuksessa vain 1,4 prosenttia vanhemmista kertoi lapsen maininneen asiasta."
+    ]
+   },
+   {
+    "title": "Mitä merkkejä kannattaa seurata?",
+    "blocks": [
+     [
+      "Nukahtamisvaikeudet tai hiljaisten huoneiden pelko",
+      "Kädet korvilla tai valitukset melusta",
+      "Ajatusten karkaaminen tunnilla tai vaikeus seurata opettajaa",
+      "Puhe ”piippauksesta”, ”mehiläisistä” tai ”äänestä päässä”"
+     ],
+     "Näillä voi olla muitakin syitä. Ne ovat aihe kysyä."
+    ]
+   },
+   {
+    "title": "Miten asiasta puhutaan?",
+    "blocks": [
+     "Kysy avoimesti ja rauhallisesti, vaikka näin: ”Kuuletko joskus ääntä, kun on hiljaista?” Jos vastaus on kyllä, kerro, että moni kuulee eikä se ole vaarallista. Lapsi ottaa mallia sinusta, joten yritä pitää huoli poissa äänestäsi.",
+     "Pieni lapsi voi piirtää äänen tai antaa sille hassun nimen."
+    ]
+   },
+   {
+    "title": "Mitä apua on tarjolla?",
+    "blocks": [
+     "Aloittakaa kuulontutkimuksesta, sillä liimakorvaa ja kuulon heikkenemää voidaan hoitaa. Sen jälkeen voidaan ehdottaa pehmeää ääntä nukkumaan mennessä, rentoutumista ja tukea kouluun. Britanniassa suositellaan myös keskusteluun ja tarinoihin perustuvia terapioita.",
+     "Lapsia koskeva näyttö on ohutta. Hoitoja on tuskin tutkittu lapsilla, joten neuvot perustuvat kokemukseen ja aikuisilla tehtyihin tutkimuksiin."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kasvaako lapsi siitä ohi?",
+    "body": "Osa kasvaa. Osalla se jää, mutta he lakkaavat huomaamasta sitä."
+   },
+   {
+    "title": "Pitääkö koulun tietää?",
+    "body": "Kyllä, jos se vaikuttaa oppimiseen. Istumapaikka kaukana melusta tai lupa hiljaiseen taustaääneen kokeissa voi riittää."
+   }
+  ],
+  "title": "Voiko lapsella olla tinnitus?",
+  "description": "Lapsella voi olla tinnitus, mutta hän puhuu siitä harvoin. Mitä merkkejä seurata, miten ottaa asia puheeksi ja mistä saa apua.",
+  "alt": "Lapsen käsi pitelee simpukkaa, jota voi kuunnella",
+  "answer": "Kyllä. Vuoden 2022 katsauksen arvio oli noin 13 prosenttia lapsista, vaikka luvut vaihtelevat paljon. Lapset ottavat asian harvoin puheeksi. He voivat luulla, että kaikki kuulevat sen. Useimpia se ei vaivaa, mutta osa tarvitsee apua nukkumiseen tai koulunkäyntiin."
+ },
+ "prepare-for-appointment": {
+  "sections": [
+   {
+    "title": "Mitä kannattaa kirjoittaa ylös?",
+    "blocks": [
+     [
+      "Milloin se alkoi ja mitä silloin tapahtui",
+      "Toinen korva, molemmat korvat vai pää",
+      "Tasainen, ajoittainen vai pulssin tahdissa sykkivä",
+      "Mikä pahentaa tai helpottaa sitä",
+      "Muut oireet: kuulo, huimaus, kipu, päänsärky",
+      "Mitä se on estänyt sinua tekemästä"
+     ],
+     "Viimeinen kohta on tärkein. ”En enää lue iltaisin” kertoo ammattilaiselle enemmän kuin ”se on kova”."
+    ]
+   },
+   {
+    "title": "Kannattaako pitää päiväkirjaa?",
+    "blocks": [
+     "Viikon ajan kyllä. Merkitse aika, paikka ja se, kuinka paljon ääni häiritsi asteikolla 0–10. Lopeta sen jälkeen. Kuukausien kirjaaminen pitää huomion tinnituksessa, ja juuri sitä et halua."
+    ]
+   },
+   {
+    "title": "Mitä voit kysyä?",
+    "blocks": [
+     [
+      "Mistä arvelet tämän johtuvan?",
+      "Tarvitsenko kuulontutkimuksen tai kuvauksen, ja miksi?",
+      "Mitä voin kokeilla nyt, ja milloin tiedän, auttaako se?",
+      "Keneen otan yhteyttä, jos tilanne pahenee?",
+      "Milloin tapaamme uudelleen?"
+     ]
+    ]
+   },
+   {
+    "title": "Entä jos lähdet ilman mitään uutta?",
+    "blocks": [
+     "Niin käy joskus, ja lause ”sen kanssa on vain elettävä” sattuu. Kysy seuraavasta askeleesta ennen kuin lähdet: kuulontutkimus, lähete, terapeutti, potilasyhdistys. Sopikaa päivämäärä. Jos sinusta tuntuu, ettei sinua kuultu, voit hyvin pyytää toisen arvion."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voinko ottaa jonkun mukaan?",
+    "body": "Voit, ja se on hyvä ajatus. Kaksi muistaa enemmän kuin yksi, ja kanssasi asuva on voinut huomata muitakin muutoksia."
+   },
+   {
+    "title": "Pitäisikö minun lähettää muistiinpanoni HermoHealthille?",
+    "body": "Älä lähetä. Emme tarjoa hoitoa, ja terveystietosi kuuluvat sinulle ja hoitavalle ammattilaiselle."
+   }
+  ],
+  "title": "Miten valmistaudut tinnitusvastaanotolle?",
+  "description": "Kymmenen minuutin muistiinpanot voivat tehdä lyhyestä vastaanotosta paljon hyödyllisemmän. Mitä kirjoittaa, ottaa mukaan ja kysyä.",
+  "alt": "Avoin muistikirja, lyijykynä ja kuppi",
+  "answer": "Kirjoita ylös, milloin ääni alkoi, millainen se on, milloin se häiritsee eniten ja mitä haluaisit taas pystyä tekemään. Ota mukaan lääkelista ja aiemmat kuulontutkimukset. Valitse kolme tärkeintä kysymystäsi ja esitä ne ensin."
+ },
+ "tinnitus-apps": {
+  "sections": [
+   {
+    "title": "Millaisia sovelluksia on?",
+    "blocks": [
+     "Useimmat soittavat ääniä. Toisilla voi seurata tinnitusta, testata kuuloa tai mitata huoneen melua. Pienempi ryhmä tarjoaa kognitiivisen käyttäytymisterapian harjoituksia."
+    ]
+   },
+   {
+    "title": "Mitä katsauksissa selvisi?",
+    "blocks": [
+     "Vuonna 2020 julkaistussa katsauksessa oli 87 tinnitukseen liittyvää sovellusta, eikä se löytänyt kliinistä validointia tinnituksen KKT-sovelluksille. Myöhempi katsaus arvioi 21 saksankielistä sovellusta. Niiden laatu oli keskimäärin 3,4 viidestä, ja vain yhtä oli tutkittu, sitäkin pienissä tutkimuksissa ilman vertailuryhmää.",
+     "Hyödyllisiksi tiedettyjä osia, kuten haitallisten ajatusten käsittelyä, oli harvoin."
+    ]
+   },
+   {
+    "title": "Mikä toimii paremmin?",
+    "blocks": [
+     "Verkkokurssit, joissa on ihminen tukena. Yhdysvaltalaisessa 158 aikuisen satunnaistetussa tutkimuksessa audiologin ohjaama verkko-KKT vähensi tinnituksen kuormitusta enemmän kuin viikoittainen seuranta. Brittitutkimuksessa ohjelman käyneillä hyöty oli tallella vuoden päästä, tosin siinä ei ollut vertailuryhmää.",
+     "Työ on kuitenkin tehtävä itse. Amerikkalaisessa tutkimuksessa alle puolet täytti viimeisen kyselyn."
+    ]
+   },
+   {
+    "title": "Mitä kannattaa tarkistaa ensin?",
+    "blocks": [
+     [
+      "Kuka sen on tehnyt, ja onko mukana terveydenhuollon ammattilainen?",
+      "Mainitaanko tutkimus, ja koskeeko se tätä sovellusta?",
+      "Lupaako se parantumista? Jätä silloin väliin.",
+      "Mitä terveystiedoillesi tapahtuu, ja voitko poistaa ne?",
+      "Mitä se maksaa kokeilujakson jälkeen?"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Voiko sovellus korvata kuulontutkimuksen?",
+    "body": "Ei. Se voi antaa vihjeen ongelmasta. Kunnon tutkimukseen tarvitaan hiljainen huone ja tarkistetut laitteet."
+   },
+   {
+    "title": "Onko HermoHealth tinnitussovellus?",
+    "body": "Ei. Kehitämme ohjelmistoa kuulonhuollon ammattilaisille. Se ei ole vielä saatavilla, eikä sen ole osoitettu auttavan potilaita."
+   }
+  ],
+  "title": "Kannattaako tinnitussovelluksia käyttää?",
+  "description": "Tinnitussovelluksia on satoja, ja harvaa on tutkittu. Mitä tutkimus kertoo, ja lyhyt tarkistuslista ennen lataamista.",
+  "alt": "Puhelin, jonka näytöltä lähtee ääniaalto",
+  "answer": "Osa on hyödyllisiä, esimerkiksi hiljaisen äänen soittamiseen yöllä. Harvaa on tutkittu. Paras näyttö on verkossa toimivista kognitiivisen käyttäytymisterapian ohjelmista, joissa on ammattilaisen tuki. Tarkista, kuka sovelluksen on tehnyt ja mitä se tekee tiedoillasi."
+ }
+}

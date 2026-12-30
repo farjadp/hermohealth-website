@@ -10,6 +10,7 @@ import { pageMetadata, preview, siteUrl } from "@/lib/site";
 import "@fontsource-variable/inter/index.css";
 import "../globals.css";
 import "../pages.css";
+import "../articles.css";
 
 type Props = { children: React.ReactNode; params: Promise<{ lang: string }> };
 

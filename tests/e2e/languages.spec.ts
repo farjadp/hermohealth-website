@@ -1,13 +1,14 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
+import { articleKeys } from "../../src/content/articles/meta";
 import { langs, pageKeys } from "../../src/content/types";
 import { barePath, href } from "../../src/lib/i18n";
 
-const paths = ["/", "/team", ...pageKeys.map((key) => `/${key}`)];
+const paths = ["/", "/team", ...pageKeys.map((key) => `/${key}`), "/articles", ...articleKeys.map((key) => `/articles/${key}`)];
 
 for (const lang of langs) {
   test(`${lang}: every page resolves, fits and passes axe`, async ({ page }) => {
-    test.setTimeout(150_000);
+    test.setTimeout(400_000);
     await page.emulateMedia({ reducedMotion: "reduce" });
     const errors: string[] = [];
     page.on("console", (m) => { if (m.type() === "error") errors.push(`${page.url()} ${m.text()}`); });
@@ -35,6 +36,7 @@ for (const lang of langs) {
 }
 
 test("internal links work in every language and stay in it", async ({ page, request }) => {
+  test.setTimeout(300_000);
   const seen = new Set<string>();
   for (const lang of langs)
     for (const path of paths) {
@@ -70,4 +72,33 @@ test("unknown addresses return 404 in the visitor's language", async ({ page }) 
     await expect(page.locator("html")).toHaveAttribute("lang", lang);
     await expect(page.locator("main h1")).toHaveCount(1);
   }
+});
+
+test("the home page shows three random articles", async ({ page }) => {
+  const shown = page.locator(".random-three li:visible h3");
+  const draws = new Set<string>();
+  for (let i = 0; i < 5; i++) {
+    await page.goto("/");
+    await expect(shown).toHaveCount(3);
+    draws.add((await shown.allTextContents()).join());
+  }
+  expect(draws.size).toBeGreaterThan(1);
+  const before = await shown.allTextContents();
+  await page.getByRole("button", { name: "Show three others" }).click();
+  await expect(shown).toHaveCount(3);
+  for (const title of await shown.allTextContents()) expect(before).not.toContain(title);
+  await page.goto("/team");
+  await page.locator(".site-header .brand").click();
+  await expect(shown).toHaveCount(3);
+});
+
+test("articles carry structured data, and llms.txt lists them", async ({ page, request }) => {
+  await page.goto("/fi/articles/safe-listening");
+  const data = (await page.locator('main script[type="application/ld+json"]').allTextContents()).map((text) => JSON.parse(text));
+  const article = data[0]["@graph"].find((node: { "@type": string }) => node["@type"] === "Article");
+  expect(article.inLanguage).toBe("fi");
+  expect(article.author["@id"]).toMatch(/#organization$/);
+  expect(article.citation.length).toBeGreaterThan(0);
+  const index = await (await request.get("/llms.txt")).text();
+  for (const key of articleKeys) expect(index).toContain(`/articles/${key})`);
 });

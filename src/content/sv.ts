@@ -725,7 +725,7 @@ const sv: Dict = {
     emailText: "Du kan också mejla oss."
   },
   labels: {
-    technology: "Teknik",
+    articles: "Artiklar", technology: "Teknik",
     "care-program": "Vårdförlopp",
     evidence: "Evidens",
     clinicians: "För vårdgivare",
@@ -774,6 +774,15 @@ const sv: Dict = {
         bio: "Leder den operativa verksamheten. Har mer än 10 års erfarenhet av digital hälsa, telemedicin och medicinteknik."
       }
     ]
+  },
+  articles: {
+    metaTitle: "Artiklar om tinnitus: orsaker, sömn, ljud och vård", title: "Tinnitus på vanlig svenska.",
+    description: "Tjugo korta artiklar om tinnitus och hörsel: orsaker, sömn, hörselprov, behandling, buller och barn. Alla artiklar anger sina källor.",
+    intro: "Korta svar på vanliga frågor om tinnitus och hörsel. Varje artikel anger vilka publikationer den bygger på.",
+    home: ["Läs mer om", "tinnitus."], all: "Alla artiklar", shuffle: "Visa tre andra",
+    answer: "Kort svar", faq: "Fler frågor", sources: "Källor", next: "Läs vidare",
+    publisher: "Utgivare", updated: "Uppdaterad", minutes: "min läsning",
+    note: "Allmän information, inte medicinsk rådgivning. Prata med vården om din egen hälsa.",
   },
   home: {
     h1: [

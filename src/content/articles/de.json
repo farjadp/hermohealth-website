@@ -1,0 +1,984 @@
+{
+ "what-is-tinnitus": {
+  "sections": [
+   {
+    "title": "Wie klingt Tinnitus?",
+    "blocks": [
+     "Die meisten sprechen von Ohrensausen oder Klingeln, andere hören Summen, Brummen, Rauschen oder Zischen. Manche hören etwas, das an Musik erinnert. Das Geräusch kann in einem Ohr sitzen, in beiden oder scheinbar mitten im Kopf. Es kann den ganzen Tag da sein oder kommen und gehen.",
+     "Selten kann auch eine Ärztin oder ein Arzt das Geräusch mit dem Stethoskop hören. Das heißt objektiver Tinnitus und hat oft eine behandelbare Ursache."
+    ]
+   },
+   {
+    "title": "Wie viele Menschen haben ihn?",
+    "blocks": [
+     "Eine Übersichtsarbeit in JAMA Neurology hat 2022 Dutzende Erhebungen zusammengefasst. Sie schätzt, dass 14,4 Prozent der Erwachsenen Tinnitus haben und 2,3 Prozent schweren Tinnitus. Das sind weltweit mehr als 740 Millionen Erwachsene.",
+     "Das Alter spielt eine Rolle. Bei den 18- bis 44-Jährigen lag die Schätzung knapp unter 10 Prozent, bei den über 65-Jährigen bei fast 24 Prozent. Zwischen Männern und Frauen gab es keinen klaren Unterschied."
+    ]
+   },
+   {
+    "title": "Woher kommt das Geräusch?",
+    "blocks": [
+     "Eine vollständige Antwort gibt es noch nicht. Nach einer führenden Theorie verändert ein Schaden im Innenohr die Signale an das Gehirn, und der Hörbereich im Gehirn erzeugt dann ein eigenes Geräusch. Auch Bereiche für Aufmerksamkeit und Gefühle können beteiligt sein. Das könnte erklären, warum dasselbe Geräusch den einen Tag verdirbt und am nächsten kaum auffällt."
+    ]
+   },
+   {
+    "title": "Geht er wieder weg?",
+    "blocks": [
+     "Das kann sein. Tinnitus nach einem lauten Konzert oder einer Ohrenentzündung lässt oft von selbst nach. Nach drei Monaten gilt er als chronisch. Chronischer Tinnitus verschwindet seltener, doch bei manchen geht er nach Jahren weg, und viele beachten ihn mit der Zeit weniger."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ist Tinnitus eine Krankheit?",
+    "body": "Nein. Er ist ein Symptom, und die meisten Betroffenen haben auch einen gewissen Hörverlust."
+   },
+   {
+    "title": "Kann Tinnitus mich taub machen?",
+    "body": "Nein. Laut Weltgesundheitsorganisation WHO verursacht Tinnitus keinen Hörverlust. Er kann es aber erschweren, sich auf Sprache zu konzentrieren, und das kann sich wie schlechtes Hören anfühlen."
+   }
+  ],
+  "title": "Was ist Tinnitus, und wie häufig kommt er vor?",
+  "description": "Tinnitus ist ein Geräusch ohne äußere Quelle. Wie er klingen kann, wie viele Menschen ihn haben und wie lange er meist bleibt.",
+  "alt": "Ein Ohr, aus dessen Innerem sich Klangringe ausbreiten",
+  "answer": "Tinnitus bedeutet, dass Sie ein Geräusch wie Klingeln, Summen oder Zischen hören, das keine Quelle außerhalb Ihres Körpers hat. Etwa 14 Prozent der Erwachsenen haben Tinnitus in irgendeiner Form, rund 2 Prozent in schwerer Form. Meist ist er harmlos, und der Alltag damit lässt sich erleichtern."
+ },
+ "causes-of-tinnitus": {
+  "sections": [
+   {
+    "title": "Welche Ursachen sind am häufigsten?",
+    "blocks": [
+     "Die meisten Menschen mit Tinnitus hören durch Alter oder Lärm schlechter. Laute Geräusche schädigen die feinen Haarzellen im Innenohr. Der Schaden kann vorübergehen oder bleiben.",
+     [
+      "Hörverlust, der mit dem Alter kommt",
+      "Starker Lärm bei der Arbeit, auf Konzerten oder über Kopfhörer",
+      "Ein Pfropf aus Ohrenschmalz oder eine Ohrenentzündung",
+      "Manche Medikamente, meist in hoher Dosis",
+      "Ein Schlag auf den Kopf oder eine Nackenverletzung"
+     ]
+    ]
+   },
+   {
+    "title": "Welche sind seltener?",
+    "blocks": [
+     "Die Ménière-Krankheit kann Tinnitus zusammen mit Schwindel und Hörverlust verursachen. Auch ein verspannter Kiefer kommt infrage, etwa durch Zähneknirschen. Tinnitus tritt außerdem bei Schilddrüsenerkrankungen, Blutarmut, Migräne und Diabetes auf.",
+     "Eine seltene Ursache ist ein gutartiger Tumor am Gleichgewichtsnerv, das Vestibularisschwannom. Er ist ein Grund, warum bei einseitigem Tinnitus manchmal eine Bildgebung angeordnet wird."
+    ]
+   },
+   {
+    "title": "Löst Stress Tinnitus aus?",
+    "blocks": [
+     "Viele bemerken ihren Tinnitus erstmals in einer schweren Zeit und sagen, dass Stress ihn lauter macht. Die Forschung sieht einen Zusammenhang, hat aber nicht gezeigt, dass Stress die Ursache ist."
+    ]
+   },
+   {
+    "title": "Lässt sich die Ursache behandeln?",
+    "blocks": [
+     "Manchmal. Liegt es am Ohrenschmalz, kann das Geräusch nach dem Entfernen aufhören. Das gilt auch für eine Entzündung, die ausheilt. Bei bleibendem Hörverlust ist das Ziel, dass der Tinnitus weniger stört."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kann Kaffee Tinnitus verursachen?",
+    "body": "Die Datenlage ist unklar. Die WHO nennt Koffein, Alkohol und Tabak als mögliche Faktoren und schreibt, dass die Studien sich nicht einig sind."
+   },
+   {
+    "title": "Warum habe ich Tinnitus nur in einem Ohr?",
+    "body": "Es kann an Ohrenschmalz oder an einem Hörverlust auf dieser Seite liegen. Lassen Sie es untersuchen, wenn es anhält, denn einseitiger Tinnitus braucht manchmal eine Bildgebung."
+   }
+  ],
+  "title": "Woher kommt Tinnitus?",
+  "description": "Hinter den meisten Fällen von Tinnitus stehen Hörverlust und Lärm. Hier sind die übrigen Ursachen und die, die sich behandeln lassen.",
+  "alt": "Farbige Fäden, die von vielen Seiten in einem Punkt zusammenlaufen",
+  "answer": "Meist steckt ein Hörverlust oder die Zeit in starkem Lärm dahinter. Auch Ohrenschmalz, Ohrenentzündungen, manche Medikamente sowie Verletzungen an Kopf oder Nacken können Tinnitus auslösen. Manchmal findet sich keine Ursache, und das heißt nicht, dass etwas übersehen wurde."
+ },
+ "when-to-see-a-doctor": {
+  "sections": [
+   {
+    "title": "Welche Anzeichen sind ein Notfall?",
+    "blocks": [
+     "Rufen Sie 112 an oder gehen Sie in die nächste Notaufnahme, wenn zum Tinnitus eines davon hinzukommt:",
+     [
+      "eine frische Kopfverletzung",
+      "plötzlicher Hörverlust auf einem oder beiden Ohren",
+      "schwache Muskeln im Gesicht",
+      "das Gefühl, dass sich der Raum dreht"
+     ],
+     "Plötzlicher Hörverlust wird leicht für ein verstopftes Ohr gehalten. Warten Sie nicht ab, ob es vergeht. Nach der britischen Leitlinie soll eine Fachärztin oder ein Facharzt Sie innerhalb von 24 Stunden sehen, wenn das Gehör im letzten Monat binnen höchstens drei Tagen nachgelassen hat.",
+     "Wenn der Tinnitus Sie daran denken lässt, Ihr Leben zu beenden, rufen Sie jetzt 112 an. Das ist genauso ein Notfall wie alles andere auf dieser Liste, und es gibt Hilfe."
+    ]
+   },
+   {
+    "title": "Wann reicht ein normaler Termin?",
+    "blocks": [
+     "Lassen Sie sich untersuchen, wenn Sie das Geräusch die meiste Zeit hören, wenn es schlimmer wird oder wenn es Sie wach hält, ängstlich oder niedergeschlagen macht. Gehen Sie auch, wenn es nur in einem Ohr sitzt oder Ihrem Herzschlag folgt.",
+     "Hat es nach einem lauten Abend begonnen? Dann beruhigt es sich oft von selbst. Wenn nicht, lassen Sie einen Hörtest machen."
+    ]
+   },
+   {
+    "title": "Was passiert in der Praxis?",
+    "blocks": [
+     "Sie werden gefragt, wann es begann, welche Medikamente Sie nehmen und wie es Ihren Tag beeinflusst. Danach wird in den Ohren nach Schmalz oder einer Entzündung gesehen. Vielleicht folgt ein Hörtest oder eine Überweisung in eine HNO-Praxis.",
+     "Die meisten brauchen keine Bildgebung. Sie kommt vor allem infrage, wenn der Tinnitus einseitig ist, im Takt des Pulses schlägt oder andere Symptome dazukommen."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ist Tinnitus meist ein Zeichen für etwas Ernstes?",
+    "body": "Nein. Er hängt selten mit einer schweren Krankheit zusammen. Die Anzeichen oben helfen, die wenigen Fälle zu finden, bei denen es so ist."
+   },
+   {
+    "title": "Lohnt sich ein Termin, wenn es keine Heilung gibt?",
+    "body": "Ja. Manche Ursachen lassen sich behandeln, und für die übrigen gibt es gute Unterstützung."
+   }
+  ],
+  "title": "Wann sollten Sie mit Tinnitus zum Arzt gehen?",
+  "description": "Manche Anzeichen bei Tinnitus sind ein Notfall, für andere reicht ein normaler Termin. Ein kurzer Leitfaden zum Unterschied.",
+  "alt": "Ein Stethoskop in einer lockeren Schlaufe",
+  "answer": "Gehen Sie in die Notaufnahme, wenn der Tinnitus nach einer Kopfverletzung beginnt oder mit plötzlichem Hörverlust, Schwäche im Gesicht oder Drehschwindel auftritt. Ein normaler Termin reicht, wenn er seit drei Monaten besteht, schlimmer wird, im Takt des Pulses schlägt oder Schlaf und Stimmung stört."
+ },
+ "tinnitus-and-sleep": {
+  "sections": [
+   {
+    "title": "Warum wirkt er im Bett lauter?",
+    "blocks": [
+     "Tagsüber hat der Tinnitus Konkurrenz: Verkehr, Stimmen, ein Ventilator. Nachts fehlt sie, und die Aufmerksamkeit hat kein anderes Ziel. Die Sorge um den Schlaf hält Sie wach, und je wacher Sie sind, desto leichter hören Sie das Geräusch."
+    ]
+   },
+   {
+    "title": "Wie häufig sind Schlafprobleme?",
+    "blocks": [
+     "Häufig, auch wenn die Zahlen schwanken. In einer Übersicht fanden die meisten Studien Schlafstörungen bei über 40 Prozent der Menschen mit Tinnitus. Die einzige Studie mit einem richtigen diagnostischen Gespräch kam auf 27 Prozent."
+    ]
+   },
+   {
+    "title": "Was können Sie zu Hause probieren?",
+    "blocks": [
+     [
+      "Spielen Sie ein sanftes Geräusch ab, etwa Regen oder einen Ventilator, gerade so laut, dass es sich mit dem Tinnitus mischt.",
+      "Gehen Sie zur gleichen Zeit ins Bett und stehen Sie zur gleichen Zeit auf, auch am Wochenende.",
+      "Verzichten Sie abends auf Kaffee und Alkohol.",
+      "Legen Sie anstrengenden Sport auf eine frühere Tageszeit.",
+      "Versuchen Sie langsames Atmen, oder spannen und lösen Sie eine Muskelgruppe nach der anderen."
+     ],
+     "Geben Sie dem Ganzen ein paar Wochen. Eine schlechte Nacht sagt wenig aus."
+    ]
+   },
+   {
+    "title": "Und wenn das nicht reicht?",
+    "blocks": [
+     "KVT-I ist ein kurzes Programm, das an Gewohnheiten und Gedanken arbeitet, die schlechten Schlaf aufrechterhalten. In einer randomisierten Studie von 2022 senkte sie die Belastung durch Tinnitus und verbesserte den Schlaf stärker als übliche audiologische Betreuung oder eine Schlafgruppe. Bisher gibt es nur wenige Studien mit Tinnitus-Betroffenen. Zu Schlafstörungen allgemein gibt es viel mehr Forschung.",
+     "Schlafprobleme, die seit Monaten andauern, verdienen einen eigenen Arzttermin. Sprechen Sie dort Tinnitus und Schlaf an."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Soll ich mit Ohrstöpseln schlafen?",
+    "body": "Wegen des Tinnitus meist nicht. Stöpsel machen den Raum stiller, und der Tinnitus kann dann mehr auffallen."
+   },
+   {
+    "title": "Darf ein Geräusch die ganze Nacht laufen?",
+    "body": "Ja, wenn es leise ist. Bleiben Sie deutlich unter normaler Gesprächslautstärke."
+   }
+  ],
+  "title": "Warum ist Tinnitus nachts schlimmer, und was hilft beim Schlafen?",
+  "description": "In einem stillen Schlafzimmer fällt Tinnitus stärker auf. Was die Forschung zu Schlafproblemen sagt und was Sie heute Abend probieren können.",
+  "alt": "Ein Mond über einem stillen Schlafzimmerfenster",
+  "answer": "In einem stillen Raum überdeckt nichts das Geräusch, deshalb fällt der Tinnitus stärker auf. Leise Hintergrundklänge, feste Schlafzeiten und Entspannung helfen manchen. Ist schlechter Schlaf zum Muster geworden, fragen Sie nach kognitiver Verhaltenstherapie bei Schlafstörungen (KVT-I)."
+ },
+ "tinnitus-and-hearing-loss": {
+  "sections": [
+   {
+    "title": "Was kommt zuerst?",
+    "blocks": [
+     "Meist der Hörverlust. Ist das Innenohr geschädigt, bekommt das Gehirn für manche Tonhöhen ein schwächeres Signal. Nach einer Theorie steigert das Hörzentrum dann seine eigene Aktivität, und das Ergebnis hören Sie als Tinnitus.",
+     "Umgekehrt gilt das nicht. Tinnitus schädigt das Gehör nicht."
+    ]
+   },
+   {
+    "title": "Gibt es das eine ohne das andere?",
+    "blocks": [
+     "Ja. Viele Menschen mit Hörverlust bekommen nie Tinnitus, und bei manchen mit Tinnitus ist der Hörtest normal. Ein üblicher Test misst nicht alles. Ein normales Ergebnis heißt also nicht, dass Sie sich das Geräusch eingebildet haben."
+    ]
+   },
+   {
+    "title": "Woran merkt man einen beginnenden Hörverlust?",
+    "blocks": [
+     "Er schleicht sich ein. Hohe Töne gehen zuerst verloren, das Vogelgezwitscher wird leiser und Sprache klingt undeutlich, besonders in einem lauten Café. Vielleicht denken Sie, dass die anderen nuscheln.",
+     [
+      "Sie bitten oft um Wiederholung",
+      "Der Fernseher läuft lauter, als es andere möchten",
+      "Telefonieren macht Sie müde"
+     ]
+    ]
+   },
+   {
+    "title": "Was sollten Sie tun?",
+    "blocks": [
+     "Vereinbaren Sie einen Hörtest. Ist der Verlust von Bedeutung, bringen Hörgeräte einen Teil der fehlenden Töne zurück, und manche bemerken ihren Tinnitus damit weniger. Schützen Sie Ihr verbliebenes Gehör, denn Lärm fügt neuen Schaden hinzu."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Wird der Tinnitus schlimmer, wenn das Gehör nachlässt?",
+    "body": "Nicht immer. Bei manchen bleibt der Tinnitus jahrelang gleich, während sich das Gehör verändert."
+   },
+   {
+    "title": "Ich höre gut. Brauche ich trotzdem einen Test?",
+    "body": "Ja, wenn der Tinnitus anhält. Ein beginnender Hörverlust wird ohne Test leicht übersehen."
+   }
+  ],
+  "title": "Wie hängen Tinnitus und Hörverlust zusammen?",
+  "description": "Die meisten Menschen mit Tinnitus haben auch einen Hörverlust, oft ohne es zu wissen. Warum beides zusammengehört und ein Hörtest lohnt.",
+  "alt": "Hügel, die wie eine Hörkurve von links nach rechts abfallen",
+  "answer": "Hörverlust ist der wichtigste Risikofaktor für Tinnitus, und die meisten Betroffenen haben ihn in gewissem Maß. Er kann so leicht sein, dass er im Alltag nicht auffällt. Ein Hörtest zeigt ihn, und eine Behandlung kann auch das Leben mit dem Tinnitus erleichtern."
+ },
+ "hearing-test": {
+  "sections": [
+   {
+    "title": "Welche Tests sind die wichtigsten?",
+    "blocks": [
+     "Die Tonaudiometrie ist der Test mit dem Knopf. Die Töne werden leiser, bis Sie sie nicht mehr hören, erst auf dem einen Ohr und dann auf dem anderen.",
+     "Beim Sprachtest wiederholen Sie Wörter. Er zeigt, wie gut Sie Sprache folgen, und das kann ein Ton nicht zeigen. Bei der Tympanometrie kommt eine kleine weiche Spitze ins Ohr, und eine sanfte Änderung des Luftdrucks zeigt, wie sich das Trommelfell bewegt."
+    ]
+   },
+   {
+    "title": "Lässt sich der Tinnitus selbst messen?",
+    "blocks": [
+     "Kein Gerät kann messen, was Sie hören. Manche Praxen lassen Sie den Tinnitus mit einem Ton vergleichen. Die britische Leitlinie rät davon in der Beurteilung ab und empfiehlt stattdessen zu fragen, wie der Tinnitus Ihr Leben beeinflusst.",
+     "Vielleicht bekommen Sie dafür einen Fragebogen. Mit den Antworten lässt sich später vergleichen."
+    ]
+   },
+   {
+    "title": "Wie liest man das Ergebnis?",
+    "blocks": [
+     "Das Ergebnis ist eine Kurve, das Audiogramm. Tiefe Töne stehen links, hohe rechts. Je weiter unten eine Markierung liegt, desto lauter musste der Ton sein, bis Sie ihn hörten. Eine Kurve, die nach rechts abfällt, ist typisch für Alter oder Lärm.",
+     "Bitten Sie um eine Kopie. Beim nächsten Mal ist sie nützlich."
+    ]
+   },
+   {
+    "title": "Wie bereiten Sie sich vor?",
+    "blocks": [
+     [
+      "Meiden Sie am Tag davor möglichst starken Lärm.",
+      "Bringen Sie frühere Ergebnisse und eine Liste Ihrer Medikamente mit.",
+      "Sagen Sie Bescheid, wenn Geräusche den Tinnitus verstärken oder manche Töne wehtun."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Was ist, wenn das Ergebnis normal ist?",
+    "body": "Dann hören Sie die üblichen Tonhöhen gut. Sie können trotzdem Tinnitus haben und Hilfe dafür bekommen."
+   },
+   {
+    "title": "Macht ein Hörtest den Tinnitus schlimmer?",
+    "body": "Die Töne sind überwiegend leise. Manche bemerken ihren Tinnitus danach eine Weile stärker, weil sie so genau hingehört haben."
+   }
+  ],
+  "title": "Was passiert bei einem Hörtest wegen Tinnitus?",
+  "description": "Kopfhörer, Töne und ein Audiogramm: was beim Hörtest passiert, wie lange er dauert und was das Ergebnis bedeutet.",
+  "alt": "Kopfhörer und eine Reihe von Tönen, von laut bis leise",
+  "answer": "Sie sitzen mit Kopfhörern in einem stillen Raum und drücken einen Knopf, sobald Sie einen Ton hören. Der Termin dauert 15 Minuten bis eine Stunde und sollte nicht wehtun. Das Ergebnis zeigt, wie gut Sie jede Tonhöhe hören, und das hilft, einen Tinnitus zu erklären."
+ },
+ "tinnitus-questionnaires": {
+  "sections": [
+   {
+    "title": "Worum geht es in den Fragen?",
+    "blocks": [
+     "Der Tinnitus Functional Index (TFI) betrifft die letzte Woche. Sie beantworten jede Frage mit 0 bis 10. Es geht darum, wie aufdringlich das Geräusch ist, um Kontrolle, Konzentration, Schlaf, Hören, Entspannung, Lebensqualität und Gefühle.",
+     "Das Tinnitus Handicap Inventory (THI) ist älter und einfacher. Sie antworten mit ja, manchmal oder nein."
+    ]
+   },
+   {
+    "title": "Warum misst man nicht einfach die Lautstärke?",
+    "blocks": [
+     "Weil die Lautstärke wenig über die Belastung sagt. Zwei Menschen können dasselbe leise Zischen beschreiben. Der eine schläft gut, der andere geht nicht mehr aus. Die Praxis muss wissen, woran der Tinnitus Sie hindert."
+    ]
+   },
+   {
+    "title": "Was ist eine echte Veränderung?",
+    "blocks": [
+     "Punktzahlen schwanken von Woche zu Woche ohne besonderen Grund. Die Entwickler des TFI schlugen vor, dass ein Rückgang um etwa 13 Punkte bedeutsam ist. Eine spätere britische Studie mit Freiwilligen war strenger und empfahl für diese Gruppe 23 Punkte.",
+     "Ziehen Sie aus vier oder fünf Punkten also keine großen Schlüsse."
+    ]
+   },
+   {
+    "title": "Was sagt die Punktzahl nicht?",
+    "blocks": [
+     "Sie nennt keine Ursache. Sie zeigt nicht, ob Sie eine Bildgebung brauchen. Sie hängt auch von Ihrer Woche ab, ein schwerer Monat bei der Arbeit kann sie erhöhen. Am meisten nützt die Zahl als Beginn eines Gesprächs und im Vergleich mit Ihren eigenen früheren Werten."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kann ich einen Fragebogen zu Hause ausfüllen?",
+    "body": "Ja, aber besprechen Sie das Ergebnis mit einer Fachperson, die auch den Rest sieht."
+   },
+   {
+    "title": "Gibt es Fragebögen für Kinder?",
+    "body": "Die Fassungen für Erwachsene sind für Kinder nicht validiert. Fachleute nutzen einfachere Skalen, Zeichnungen oder Spiele."
+   }
+  ],
+  "title": "Wie misst man ein Geräusch, das nur Sie hören?",
+  "description": "Praxen nutzen Fragebögen wie TFI und THI, um zu erfahren, wie Tinnitus das Leben beeinflusst. Was die Punktzahl sagt und was nicht.",
+  "alt": "Ein Blatt Papier mit Schiebereglern in verschiedenen Stellungen",
+  "answer": "Kein Gerät kann Tinnitus aufzeichnen, deshalb messen Praxen, was er mit Ihrem Leben macht. Zwei bekannte Fragebögen, der Tinnitus Functional Index und das Tinnitus Handicap Inventory, haben je 25 Fragen und eine Skala von 0 bis 100. Mehr Punkte bedeuten ein größeres Problem."
+ },
+ "sound-therapy": {
+  "sections": [
+   {
+    "title": "Was ist Klangtherapie?",
+    "blocks": [
+     "Jeder geplante Einsatz von Klang, der den Tinnitus weniger auffällig macht. Der Klang kann von einem Ventilator kommen, vom Telefon, von einem Gerät auf dem Nachttisch oder von einem kleinen Gerät im Ohr, das einem Hörgerät ähnelt. Er kann den Tinnitus überdecken, ablenken oder bei der Gewöhnung helfen."
+    ]
+   },
+   {
+    "title": "Was sagt die Forschung?",
+    "blocks": [
+     "Die Cochrane-Übersicht von 2018 umfasste acht Studien mit 590 Erwachsenen. Keine verglich Klangtherapie mit einer Warteliste oder einem Placebo. In der einzigen Studie, die Hörgeräte und Klanggeneratoren verglich, ging es beiden Gruppen etwa gleich viel besser.",
+     "Schwache Belege beweisen nicht, dass etwas nicht wirkt. Sie bedeuten, dass wir nicht sagen können, wie viel der Hilfe vom Klang kommt."
+    ]
+   },
+   {
+    "title": "Wie können Sie es ausprobieren?",
+    "blocks": [
+     [
+      "Wählen Sie einen Klang, den Sie langweilig oder angenehm finden. Meiden Sie alles, dem Sie zuhören würden.",
+      "Stellen Sie ihn so ein, dass Sie den Tinnitus dahinter noch leise hören.",
+      "Beginnen Sie mit den schwierigsten Zeiten, etwa beim Lesen oder Einschlafen.",
+      "Halten Sie die Lautstärke niedrig, besonders mit Kopfhörern."
+     ],
+     "Sie müssen nichts kaufen, um herauszufinden, ob es zu Ihnen passt. Eine kostenlose App oder ein offenes Fenster genügt."
+    ]
+   },
+   {
+    "title": "Wann reicht das nicht?",
+    "blocks": [
+     "Wenn der Tinnitus Sie ängstigt oder Sie nicht so leben lässt, wie Sie möchten, wird Klang allein das kaum lösen. Für diese Belastung hat kognitive Verhaltenstherapie die stärkeren Belege, und beides lässt sich verbinden."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ist weißes Rauschen besser als andere Klänge?",
+    "body": "Wir haben keine guten Belege gefunden, dass ein Klang am besten wirkt. Nehmen Sie den, den Sie mögen."
+   },
+   {
+    "title": "Kann Klangtherapie Tinnitus heilen?",
+    "body": "Nein. Das Ziel ist, dass Sie ihn seltener bemerken."
+   }
+  ],
+  "title": "Hilft Klangtherapie bei Tinnitus?",
+  "description": "Klangtherapie macht Tinnitus mit Hintergrundklängen weniger auffällig. Was Studien zeigen, was offen ist und wie Sie es sicher probieren.",
+  "alt": "Regen über ruhigem Meer neben einem kleinen Lautsprecher",
+  "answer": "Viele finden einen sanften Hintergrundklang hilfreich, vor allem in stillen Räumen und vor dem Einschlafen. Die Belege sind dünner, als die Werbung vermuten lässt. Eine Cochrane-Übersicht fand keine guten Belege, dass Klanggeräte besser sind als keine Behandlung, vor allem weil passende Studien fehlten."
+ },
+ "cognitive-behavioural-therapy": {
+  "sections": [
+   {
+    "title": "Warum eine Gesprächstherapie gegen ein Geräusch?",
+    "blocks": [
+     "Weil ein großer Teil des Leidens aus dem kommt, was nach dem Geräusch passiert: „Das hört nie auf. Ich werde nicht schlafen. Ich schaffe meine Arbeit nicht.“ Solche Gedanken versetzen in Alarm, und der Alarm hält die Aufmerksamkeit beim Tinnitus. KVT arbeitet an diesem Kreislauf.",
+     "Das bedeutet nicht, dass Sie sich den Tinnitus einbilden. Das Geräusch ist für Sie real, und die Belastung ist es auch."
+    ]
+   },
+   {
+    "title": "Was passiert in den Sitzungen?",
+    "blocks": [
+     "Sie lernen, Gedanken zu bemerken, die einen schweren Moment schlimmer machen, und zu prüfen, ob sie stimmen. Außerdem kehren Sie Schritt für Schritt zu Dingen zurück, die Sie gemieden haben, etwa zu stillen Räumen oder Abenden mit Freunden. Entspannung gehört oft dazu. In den Studien dauerte die Behandlung 3 bis 22 Wochen, vor Ort oder online."
+    ]
+   },
+   {
+    "title": "Wie stark sind die Belege?",
+    "blocks": [
+     "Die Übersicht umfasste 2.733 Menschen. Gegenüber keiner Behandlung senkte KVT den Wert auf einer Tinnitus-Skala mit 100 Punkten um etwa 11, und 7 Punkte gelten als bedeutsame Veränderung. Die Autoren stuften die meisten Belege als schwach ein.",
+     "Schwere Nebenwirkungen waren selten. Die Übersicht fand keine Studien, die Teilnehmende nach 6 oder 12 Monaten untersuchten. Die langfristige Wirkung ist deshalb weniger sicher."
+    ]
+   },
+   {
+    "title": "Wie bekommen Sie eine KVT?",
+    "blocks": [
+     "Fragen Sie in Ihrer Arzt- oder Hörpraxis, was es in Ihrer Nähe gibt. Am besten ist eine Therapeutin oder ein Therapeut mit Erfahrung bei Tinnitus. Gibt es das nicht, kann auch jemand mit Erfahrung bei Angst oder Schlafstörungen helfen."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Wirkt KVT online?",
+    "body": "Das kann sie. In einer randomisierten Studie in den USA senkte Online-KVT mit audiologischer Begleitung die Belastung stärker als ein wöchentlicher Kontakt."
+   },
+   {
+    "title": "Muss ich depressiv sein, um KVT zu bekommen?",
+    "body": "Nein. Sie ist für alle gedacht, deren Leben der Tinnitus beeinträchtigt."
+   }
+  ],
+  "title": "Was kann kognitive Verhaltenstherapie bei Tinnitus leisten?",
+  "description": "Die Therapie nimmt das Geräusch nicht weg. Sie kann die Belastung senken und ist besser untersucht als die meisten anderen Methoden.",
+  "alt": "Ein verworrener Faden, der zu einer glatten Linie wird",
+  "answer": "Kognitive Verhaltenstherapie (KVT) macht den Tinnitus nicht leiser. Sie verändert, wie Sie darauf reagieren, sodass das Geräusch weniger Raum im Leben einnimmt. Eine Cochrane-Übersicht von 28 Studien ergab, dass KVT die Belastung durch Tinnitus bis zum Ende der Behandlung senken kann."
+ },
+ "hearing-aids-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Wie wirkt ein Hörgerät auf den Tinnitus?",
+    "blocks": [
+     "Es verstärkt die Klänge um Sie herum, und der Tinnitus bekommt mehr Konkurrenz. Gespräche kosten außerdem weniger Kraft, und Sie sind am Abend wacher. Manche Hörgeräte haben zusätzlich einen eigenen Klanggenerator."
+    ]
+   },
+   {
+    "title": "Was zeigen die Studien?",
+    "blocks": [
+     "Die Belege sind bescheiden. In einer Studie der Cochrane-Übersicht von 2018 halfen Hörgeräte etwa so viel wie Klanggeneratoren. Drei kleine Studien fanden keinen klaren Unterschied zwischen gewöhnlichen Hörgeräten und solchen mit eingebautem Klanggenerator.",
+     "Zahlen Sie also nicht extra für eine Tinnitus-Funktion, bevor Sie ein gewöhnliches Hörgerät probiert haben."
+    ]
+   },
+   {
+    "title": "Für wen kommt es infrage?",
+    "blocks": [
+     "Die britische Leitlinie ist hier praktisch. Hörgeräte kommen infrage, wenn jemand Tinnitus und einen Hörverlust hat, auch wenn Gespräche gut gelingen. Für Menschen mit normalem Gehör werden sie nicht empfohlen."
+    ]
+   },
+   {
+    "title": "Was erwartet Sie in den ersten Wochen?",
+    "blocks": [
+     "Alltagsgeräusche können lauter wirken als erwartet. Die eigene Stimme kann seltsam klingen. Das legt sich meist mit der Gewöhnung, und die Einstellungen lassen sich ändern.",
+     [
+      "Tragen Sie das Gerät zuerst einen Teil des Tages und dann länger.",
+      "Notieren Sie, wo es hilft und wo nicht.",
+      "Gehen Sie zum Nachtermin. Die Feinabstimmung gehört dazu."
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Hört der Tinnitus auf, wenn ich das Hörgerät herausnehme?",
+    "body": "Er fühlt sich dann vermutlich an wie vorher. Bei manchen hält die Erleichterung noch eine Weile an."
+   },
+   {
+    "title": "Können Hörgeräte Tinnitus verschlimmern?",
+    "body": "Ein gut angepasstes Gerät sollte das nicht tun. Wenn Ihres es zu tun scheint, sagen Sie es, denn die Einstellung kann zu laut sein."
+   }
+  ],
+  "title": "Helfen Hörgeräte bei Tinnitus?",
+  "description": "Bei Hörverlust und Tinnitus kann ein Hörgerät gegen beides helfen. Was Sie erwarten können und wann es die falsche Wahl ist.",
+  "alt": "Ein kleines Hörgerät, umgeben von sanften Schallwellen",
+  "answer": "Das können sie, wenn Sie auch einen Hörverlust haben. Hörgeräte bringen die Klänge des Alltags zurück, und darunter fällt der Tinnitus weniger auf. Bei normalem Gehör rät die Leitlinie davon ab, ein Hörgerät nur wegen des Tinnitus zu tragen."
+ },
+ "tinnitus-and-stress": {
+  "sections": [
+   {
+    "title": "Was haben Studien gefunden?",
+    "blocks": [
+     "Eine Übersicht von 2021 wertete 50 Studien über Stress und Tinnitus bei Erwachsenen aus. Oft berichteten Betroffene, dass der Tinnitus unter Stress lauter und lästiger war. Der Zusammenhang war je nach Messung des Stresses unterschiedlich stark, und die Autoren wünschten sich bessere Forschung.",
+     "Menschen mit chronischem Tinnitus haben auch oft Ängste und gedrückte Stimmung. Was wozu führt, ist schwer zu sagen."
+    ]
+   },
+   {
+    "title": "Warum verstärken sie sich gegenseitig?",
+    "blocks": [
+     "Stress macht wachsam. Wenn Sie den Tinnitus als Bedrohung sehen, prüft das Gehirn ihn ständig, und dann fällt er mehr auf. Sie schlafen schlecht, halten am nächsten Tag weniger aus, und das Geräusch fühlt sich wieder schlimmer an.",
+     "Manche nutzen ihren Tinnitus irgendwann als Anzeige. Wird er stärker, wissen sie, dass sie langsamer machen sollten."
+    ]
+   },
+   {
+    "title": "Was hilft?",
+    "blocks": [
+     [
+      "Nehmen Sie sich jeden Tag Zeit für Entspannung, auch an guten Tagen. Sie ist eine Fähigkeit, die Übung braucht.",
+      "Bewegen Sie sich so, wie es zu Ihrer Kraft passt.",
+      "Treffen Sie Menschen und tun Sie, was Ihnen Freude macht.",
+      "Schreiben Sie den Gedanken auf, der in einem schweren Moment kommt, und fragen Sie sich, was Sie einem Freund sagen würden."
+     ],
+     "Alkohol oder im Bett zu bleiben fühlt sich zuerst gut an, hält den Stress aber oft aufrecht."
+    ]
+   },
+   {
+    "title": "Wann ist es Zeit, Hilfe zu holen?",
+    "blocks": [
+     "Wenn Sie an den meisten Tagen ängstlich oder niedergeschlagen sind, sagen Sie es in Ihrer Arztpraxis. Das lässt sich behandeln, egal was der Tinnitus macht. Wenn Sie daran denken, sich etwas anzutun, rufen Sie jetzt 112 an."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Geht der Tinnitus weg, wenn der Stress nachlässt?",
+    "body": "Vielleicht. Häufiger bleibt er, stört aber weniger."
+   },
+   {
+    "title": "Reicht Entspannung allein?",
+    "body": "Bei leichter Belastung kann sie reichen. Bestimmt der Tinnitus Ihren Tag, ist kognitive Verhaltenstherapie die bessere Wahl."
+   }
+  ],
+  "title": "Macht Stress Tinnitus schlimmer?",
+  "description": "Viele hören ihren Tinnitus deutlicher, wenn das Leben schwer ist. Was die Forschung über Stress sagt und wie Sie den Kreislauf durchbrechen.",
+  "alt": "Eine Gewitterwolke über dem Meer, am Rand ist das Wasser ruhig",
+  "answer": "Viele sagen das, und Studien geben ihnen teilweise recht: Unter Stress wird Tinnitus oft als lauter und störender erlebt. Dass Stress Tinnitus verursacht, hat die Forschung nicht gezeigt. Am Stress lässt sich arbeiten, auch wenn das Geräusch gleich bleibt."
+ },
+ "safe-listening": {
+  "sections": [
+   {
+    "title": "Wie verändert die Lautstärke die sichere Zeit?",
+    "blocks": [
+     "Dezibel funktionieren nicht wie Kilometer. Jede Stufe nach oben verkürzt die Zeit rasch. Das sind die Wochengrenzen der Weltgesundheitsorganisation:",
+     [
+      "80 dB: 40 Stunden",
+      "85 dB: 12 Stunden 30 Minuten",
+      "90 dB: 4 Stunden",
+      "95 dB: 1 Stunde 15 Minuten",
+      "100 dB: 20 Minuten",
+      "105 dB: 8 Minuten"
+     ],
+     "Zum Vergleich: Ein normales Gespräch liegt bei etwa 60 dB."
+    ]
+   },
+   {
+    "title": "Woher wissen Sie, wie laut Ihre Kopfhörer sind?",
+    "blocks": [
+     "Viele Telefone und Uhren schätzen das für Sie. Sehen Sie in den Einstellungen für Hören oder Ton nach, dort lässt sich oft auch eine Warnung einrichten. Fehlt die Funktion, halten Sie sich an die 60 Prozent.",
+     "Kopfhörer mit Geräuschunterdrückung helfen in Zug und Flugzeug, weil Sie die Musik nicht über den Motor hinaus aufdrehen müssen."
+    ]
+   },
+   {
+    "title": "Was gilt für Konzerte und Clubs?",
+    "blocks": [
+     "Stehen Sie weit weg von den Lautsprechern. Tragen Sie Ohrstöpsel, die richtig sitzen: den Stöpsel dünn rollen, das Ohr nach oben und hinten ziehen, einsetzen und festhalten, bis er aufgegangen ist. Gehen Sie jede Stunde zehn Minuten an einen ruhigeren Ort."
+    ]
+   },
+   {
+    "title": "Was tun, wenn es danach klingelt?",
+    "blocks": [
+     "Klingeln oder dumpfes Hören nach einem lauten Abend ist eine Warnung. Es vergeht oft, doch wiederholte Belastung kann bleibende Schäden hinterlassen. Gönnen Sie den Ohren Ruhe vor Lärm. Hält das Klingeln an, machen Sie einen Hörtest."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Sind große Kopfhörer sicherer als Ohrhörer?",
+    "body": "Entscheidend sind die Lautstärke am Ohr und die Dauer. Ein guter Sitz hilft bei beiden, weil Sie weniger Lautstärke brauchen."
+   },
+   {
+    "title": "Kann ich Musik hören, wenn ich schon Tinnitus habe?",
+    "body": "Ja, in sicherer Lautstärke. Leise Musik tut vielen gut."
+   }
+  ],
+  "title": "Wie laut ist zu laut für Musik und Kopfhörer?",
+  "description": "Beim sicheren Hören zählen Lautstärke und Zeit. Die Wochengrenzen der WHO und einfache Wege, darunter zu bleiben.",
+  "alt": "Ein Konzertlautsprecher und ein Paar Ohrstöpsel",
+  "answer": "Bei 80 Dezibel können Sie etwa 40 Stunden pro Woche hören. Bei 90 Dezibel liegt die Grenze bei nur 4 Stunden, bei 100 Dezibel bei 20 Minuten. Stellen Sie das Telefon auf höchstens 60 Prozent, und tragen Sie auf Konzerten Ohrstöpsel."
+ },
+ "noise-at-work": {
+  "sections": [
+   {
+    "title": "Was bedeuten die drei Zahlen?",
+    "blocks": [
+     "Die Lärmrichtlinie 2003/10/EG nennt zwei Auslösewerte und einen Grenzwert. Sie gelten für die mittlere Belastung über einen Arbeitstag oder eine Arbeitswoche.",
+     [
+      "80 dB ist der untere Auslösewert.",
+      "85 dB ist der obere Auslösewert.",
+      "87 dB ist der Grenzwert, bei dem der Gehörschutz mitgerechnet wird."
+     ],
+     "Länder dürfen strenger sein. Prüfen Sie deshalb auch die nationalen Regeln."
+    ]
+   },
+   {
+    "title": "Was muss der Arbeitgeber tun?",
+    "blocks": [
+     "Den Lärm beurteilen, ihn wenn nötig messen und die Beurteilung aktuell halten. Danach soll der Lärm an der Quelle sinken: eine leisere Maschine, eine Trennwand, ein anderes Verfahren. Gehörschutz kommt zuletzt, für den Lärm, der übrig bleibt. Er muss Ihnen passen.",
+     "Beschäftigte müssen außerdem über die Risiken informiert und geschult werden, und bei entsprechendem Risiko muss das Gehör überwacht werden können."
+    ]
+   },
+   {
+    "title": "Woran merken Sie, dass es zu laut ist?",
+    "blocks": [
+     "Ein grobes Zeichen: Sie müssen die Stimme heben, um mit jemandem in zwei Metern Entfernung zu sprechen. Eine Schallpegel-App liefert eine Schätzung, keinen Beweis. Manche Chemikalien und Vibrationen können das Risiko erhöhen, nennen Sie also auch diese."
+    ]
+   },
+   {
+    "title": "Und wenn Sie schon Tinnitus von der Arbeit haben?",
+    "blocks": [
+     "Gehen Sie zum Arzt und sagen Sie, was Sie arbeiten. Bitten Sie um einen Hörtest und behalten Sie eine Kopie. In vielen Ländern können Hörschäden durch Arbeit als Berufskrankheit anerkannt werden, und Aufzeichnungen von damals erleichtern das."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Darf ich den Gehörschutz weglassen, wenn er unbequem ist?",
+    "body": "Bitten Sie lieber um eine andere Art. Stöpsel, Kapseln und angepasster Schutz fühlen sich verschieden an, und der Arbeitgeber muss passenden bereitstellen."
+   },
+   {
+    "title": "Ist Lärm unter 80 dB sicher?",
+    "body": "Ein Hörschaden ist darunter unwahrscheinlich. Lärm kann Sie trotzdem ermüden und die Konzentration stören."
+   }
+  ],
+  "title": "Lärm am Arbeitsplatz: Was muss der Arbeitgeber tun?",
+  "description": "EU-Regeln setzen für Lärm bei der Arbeit Grenzen bei 80, 85 und 87 Dezibel. Was sie bedeuten und was bei Ohrgeräuschen zu tun ist.",
+  "alt": "Kapselgehörschutz auf zwei Zahnrädern",
+  "answer": "In der EU muss der Arbeitgeber handeln, sobald der tägliche Lärm 80 Dezibel erreicht, und ab 85 Dezibel kommen weitere Pflichten hinzu. Am Ohr darf der Lärm mit Gehörschutz nie über 87 Dezibel liegen. Klingeln Ihre Ohren nach der Schicht, melden Sie es und lassen Sie Ihr Gehör prüfen."
+ },
+ "medicines-and-tinnitus": {
+  "sections": [
+   {
+    "title": "Von welchen Medikamenten weiß man das?",
+    "blocks": [
+     [
+      "Acetylsalicylsäure in den sehr hohen Dosen, die früher bei Gelenkerkrankungen üblich waren. Normale Dosen lösen selten Tinnitus aus.",
+      "Andere Entzündungshemmer, meist in hoher Dosis.",
+      "Aminoglykosid-Antibiotika wie Gentamicin, die im Krankenhaus bei schweren Infektionen gegeben werden.",
+      "Platinhaltige Krebsmedikamente wie Cisplatin.",
+      "Chinin und einige andere Malariamittel in Behandlungsdosis.",
+      "Starke Entwässerungsmittel, sogenannte Schleifendiuretika, in hoher Dosis."
+     ],
+     "Krankenhäuser kennen diese Risiken. Bei manchen Krebsbehandlungen wird das Gehör regelmäßig kontrolliert."
+    ]
+   },
+   {
+    "title": "Warum steht Tinnitus in meinem Beipackzettel?",
+    "blocks": [
+     "Der Beipackzettel nennt alles, was gemeldet wurde, auch seltene Wirkungen. Bei vielen gängigen Medikamenten berichtet weniger als eine von tausend Personen von Tinnitus, und einige davon hätten ihn ohnehin bekommen. Krankheit oder Sorge können auch ein Geräusch auffallen lassen, das schon da war."
+    ]
+   },
+   {
+    "title": "Was tun, wenn er nach einem neuen Medikament begann?",
+    "blocks": [
+     "Schreiben Sie den Beginn, die Dosis und den Tag auf, an dem Sie das Geräusch zuerst hörten. Rufen Sie dann in der Arztpraxis oder Apotheke an. Vielleicht wird die Dosis gesenkt oder das Mittel gewechselt, oder Sie erfahren, warum eine andere Ursache wahrscheinlicher ist.",
+     "Warten Sie nicht, wenn Sie auch schlechter hören oder Ihnen schwindlig ist."
+    ]
+   },
+   {
+    "title": "Ist der Schaden dauerhaft?",
+    "blocks": [
+     "Meistens nicht. Tinnitus durch Medikamente vergeht in der Regel nach dem Absetzen. Ausnahmen sind manche Krankenhaus-Antibiotika und Krebsmedikamente, die das Innenohr dauerhaft schädigen können. Man gibt sie, wenn die Krankheit die größere Gefahr ist."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Darf ich mit Tinnitus ein Schmerzmittel gegen Kopfweh nehmen?",
+    "body": "Für die meisten ist eine normale Dosis unproblematisch. Einige wenige reagieren schon auf kleine Mengen. Fragen Sie in der Apotheke, wenn Ihnen ein Zusammenhang aufgefallen ist."
+   },
+   {
+    "title": "Gibt es ein Medikament gegen Tinnitus?",
+    "body": "Keines ist dafür zugelassen. Manche helfen gegen Schlafstörungen oder Ängste, die ihn begleiten können."
+   }
+  ],
+  "title": "Welche Medikamente können Tinnitus auslösen?",
+  "description": "Einige Medikamente können Tinnitus auslösen, meist in hoher Dosis. Welche das sind, warum Sie nichts selbst absetzen und was Sie fragen können.",
+  "alt": "Ein Medikamentenfläschchen und ein paar runde Tabletten",
+  "answer": "Hohe Dosen von Acetylsalicylsäure und anderen Entzündungshemmern, manche Krankenhaus-Antibiotika, einige Krebsmedikamente und Chinin können Tinnitus auslösen. Oft lässt er nach, wenn die Behandlung geändert wird. Setzen Sie ein verordnetes Medikament nie selbst ab. Sprechen Sie mit der Praxis, die es verordnet hat."
+ },
+ "supplements-and-cures": {
+  "sections": [
+   {
+    "title": "Was weiß man über Ginkgo?",
+    "blocks": [
+     "Die Cochrane-Übersicht von 2022 umfasste 1.915 Menschen. Zwei Studien ließen sich auf einer Skala mit 100 Punkten zusammenfassen. Darin schnitt die Ginkgo-Gruppe etwa einen Punkt besser ab als die Placebo-Gruppe, und einen so kleinen Unterschied bemerkt niemand. Die Autoren nannten das Ergebnis unsicher, weil die Studien klein oder mangelhaft waren.",
+     "Ginkgo ist nicht für alle harmlos. Die Übersicht weist darauf hin, dass schwere Nebenwirkungen bei Menschen mit anderen Medikamenten nicht untersucht wurden. Nehmen Sie Blutverdünner, fragen Sie vorher Ihre Ärztin oder Ihren Arzt."
+    ]
+   },
+   {
+    "title": "Was ist mit Vitaminen, Zink oder Magnesium?",
+    "blocks": [
+     "Das US-Institut für Hörforschung NIDCD schreibt, dass Vitamine, Kräuter und Nahrungsergänzung nicht nachweislich gegen Tinnitus helfen. Zeigt ein Bluttest einen Mangel, lassen Sie ihn behandeln. Rechnen Sie nicht damit, dass das Geräusch dann verschwindet."
+    ]
+   },
+   {
+    "title": "Woran erkennen Sie ein schlechtes Versprechen?",
+    "blocks": [
+     [
+      "Es verspricht Heilung oder Ergebnisse in wenigen Tagen.",
+      "Es stützt sich auf Erzählungen und nennt keine Studie.",
+      "Es behauptet, Ärzte würden etwas verschweigen.",
+      "Sie sollen eine lange Kur im Voraus bezahlen.",
+      "Es soll gegen jede Art von Tinnitus wirken."
+     ],
+     "Die Geschichte eines zufriedenen Kunden kann wahr sein und trotzdem nichts beweisen. Tinnitus schwankt von selbst, und Hilfe kaufen die meisten, wenn er am schlimmsten ist."
+    ]
+   },
+   {
+    "title": "Wofür lohnt sich das Geld eher?",
+    "blocks": [
+     "Beginnen Sie mit einem Hörtest. Bei einem Hörverlust informieren Sie sich über Hörgeräte. Macht der Tinnitus Ihnen Angst, hat kognitive Verhaltenstherapie bessere Belege als alles aus der Dose. Leise Hintergrundklänge auszuprobieren kostet nichts."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Hilft Betahistin?",
+    "body": "Nach der britischen Leitlinie soll es bei Tinnitus nicht angeboten werden. Bei der Ménière-Krankheit wird es manchmal verordnet, das ist aber etwas anderes."
+   },
+   {
+    "title": "Werden neue Behandlungen geprüft?",
+    "body": "Ja. Untersucht werden zum Beispiel Verfahren, die Klang mit schwachen elektrischen Reizen verbinden. Lassen Sie sich veröffentlichte Ergebnisse zeigen, bevor Sie zahlen."
+   }
+  ],
+  "title": "Wirken Nahrungsergänzung oder „Heilmittel“ gegen Tinnitus?",
+  "description": "Ginkgo, Vitamine und Wundergeräte werden gegen Tinnitus verkauft. Was Studien ergaben und woran Sie ein zweifelhaftes Versprechen erkennen.",
+  "alt": "Ein Ginkgoblatt unter einer Lupe",
+  "answer": "Kein Nahrungsergänzungsmittel hat nachweislich gegen Tinnitus geholfen, und eine Heilung gibt es derzeit nicht. Am besten untersucht ist Ginkgo biloba. Eine Cochrane-Übersicht von 12 Studien ergab, dass es wenig oder gar nicht wirken könnte. Seien Sie vorsichtig bei allem, was mit dem Wort „Heilung“ verkauft wird."
+ },
+ "pulsatile-tinnitus": {
+  "sections": [
+   {
+    "title": "Was unterscheidet ihn vom üblichen Tinnitus?",
+    "blocks": [
+     "Üblicher Tinnitus ist ein gleichmäßiges Klingeln oder Zischen. Der pulsierende hat einen Rhythmus. Prüfen Sie es, indem Sie einen Finger auf das Handgelenk legen und den Takt vergleichen.",
+     "Manchmal hört ihn auch die Ärztin oder der Arzt, mit dem Stethoskop nahe am Ohr oder am Hals."
+    ]
+   },
+   {
+    "title": "Was kann dahinterstecken?",
+    "blocks": [
+     "Entweder hat sich der Blutfluss verändert, oder Sie nehmen ihn stärker wahr.",
+     [
+      "Schnellerer Fluss im ganzen Körper, etwa bei Blutarmut, Schilddrüsenüberfunktion, Schwangerschaft oder starker Anstrengung",
+      "Unebene oder verengte Blutgefäße, etwa bei Arterienerkrankungen",
+      "Ungewöhnliche Gefäße nahe am Ohr, teils bei Tumoren, die meist gutartig sind",
+      "Erhöhter Druck rund um das Gehirn, der auch Kopfschmerzen und Sehstörungen macht",
+      "Ein verstopftes oder geschädigtes Mittelohr, das die Geräusche des eigenen Körpers lauter wirken lässt"
+     ]
+    ]
+   },
+   {
+    "title": "Welche Untersuchungen erwarten Sie?",
+    "blocks": [
+     "Die Trommelfelle werden angesehen, der Hals wird abgehört und das Gehör geprüft. Ein Bluttest kann Blutarmut oder ein Schilddrüsenproblem zeigen. Die britische Leitlinie empfiehlt bei pulsierendem Tinnitus eine Bildgebung, meist MRT oder CT, manchmal der Blutgefäße.",
+     "Bis alles erledigt ist, kann es dauern. Ein unauffälliges Bild ist eine gute Nachricht, auch wenn das Geräusch ungeklärt bleibt."
+    ]
+   },
+   {
+    "title": "Was lässt sich tun?",
+    "blocks": [
+     "Findet sich eine Ursache, kann die Behandlung das Geräusch beenden. Wenn nicht, hilft dasselbe wie bei anderem Tinnitus: Hintergrundklänge, Entspannung und kognitive Verhaltenstherapie.",
+     "Gehen Sie in die Notaufnahme, wenn das Geräusch plötzlich zusammen mit starken Kopfschmerzen, Schwäche, Sprachstörungen oder Sehverlust beginnt."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ist das gefährlich?",
+    "body": "Meistens nicht. Einige wenige Ursachen sind ernst, deshalb sollte man es untersuchen."
+   },
+   {
+    "title": "Ich höre es nur, wenn ich auf der Seite liege. Zählt das?",
+    "body": "Es kann einfach am Kissen auf dem Ohr liegen. Erwähnen Sie es, wenn es anhält oder Sie es auch im Sitzen hören."
+   }
+  ],
+  "title": "Warum höre ich meinen Herzschlag im Ohr?",
+  "description": "Pulsierender Tinnitus schlägt im Takt des Herzens. Oft lässt sich eine Ursache finden, deshalb sollten Sie ihn untersuchen lassen.",
+  "alt": "Eine Pulslinie, die einem verzweigten Blutgefäß folgt",
+  "answer": "Ein Rauschen oder Pochen im Takt des Pulses heißt pulsierender Tinnitus. Wahrscheinlich hören Sie das Blut, das nahe am Ohr fließt. Oft gibt es eine Ursache, die man finden und manchmal behandeln kann. Gehen Sie also zum Arzt, auch wenn das Geräusch Sie nicht stört."
+ },
+ "hyperacusis": {
+  "sections": [
+   {
+    "title": "Wie fühlt sich das an?",
+    "blocks": [
+     "Auslöser ist oft ein Geräusch, das andere kaum bemerken: Münzen, ein Hund, ein Staubsauger, jemand beim Kauen. Es kann ein Ohr oder beide betreffen, über Nacht beginnen oder sich über Jahre entwickeln.",
+     "Zwei verwandte Probleme haben eigene Namen. Misophonie ist Wut oder Ekel bei bestimmten Geräuschen. Phonophobie ist Angst vor Geräuschen."
+    ]
+   },
+   {
+    "title": "Woher kommt sie?",
+    "blocks": [
+     "Oft weiß es niemand. Manchmal folgt sie auf einen plötzlichen Knall oder eine Kopfverletzung. Man findet sie auch bei Migräne, Ménière-Krankheit, Gesichtslähmung (Bell-Parese), Borreliose und Autismus. Viele Kinder sind eine Zeit lang geräuschempfindlich und wachsen heraus."
+    ]
+   },
+   {
+    "title": "Warum nicht einfach Lärm meiden?",
+    "blocks": [
+     "Das ist eine natürliche Reaktion, und im Moment hilft sie. Mit der Zeit gewöhnt sich das Gehör aber an die Stille, und normale Geräusche wirken dann noch lauter.",
+     [
+      "Tragen Sie Stöpsel, wo es wirklich laut ist, etwa auf einer Baustelle oder einem Konzert.",
+      "Nehmen Sie sie im Laden, im Büro und am Esstisch der Familie heraus.",
+      "Haben Sie zu Hause leise Klänge um sich.",
+      "Atmen Sie langsam, wenn ein Geräusch Sie überrascht."
+     ]
+    ]
+   },
+   {
+    "title": "Wie wird sie behandelt?",
+    "blocks": [
+     "Steckt eine Krankheit dahinter, wird zuerst diese behandelt. Sonst kann eine Fachperson für Hören Sie durch eine Klangtherapie begleiten, die leise beginnt und sich über Monate steigert. Kognitive Verhaltenstherapie hilft gegen die Angst vor dem nächsten lauten Geräusch. Tut der Klang in der Therapie weh, hören Sie auf und sagen Sie es der Praxis."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Ist Hyperakusis dasselbe wie ein sehr gutes Gehör?",
+    "body": "Nein. Sie hören keine leiseren Töne als andere. Die Geräusche, die Sie hören, wirken lauter. Hyperakusis und Hörverlust können zusammen auftreten."
+   },
+   {
+    "title": "Kann es besser werden?",
+    "body": "Ja, das kann es. Klangtherapie und kognitive Verhaltenstherapie können helfen, und Kinder werden mit dem Alter oft weniger empfindlich. Rechnen Sie damit, dass es dauert."
+   }
+  ],
+  "title": "Was ist Hyperakusis, die Geräuschüberempfindlichkeit?",
+  "description": "Bei Hyperakusis sind normale Geräusche viel zu laut oder sogar schmerzhaft. Was das mit Tinnitus zu tun hat und warum Meiden schadet.",
+  "alt": "Eine Teetasse und ein Löffel, von denen übergroße Schallwellen ausgehen",
+  "answer": "Bei Hyperakusis wirken alltägliche Geräusche, etwa klapperndes Geschirr oder ein vorbeifahrendes Auto, viel zu laut und manchmal schmerzhaft. Sie tritt oft zusammen mit Tinnitus auf. Die Behandlung geht schrittweise mit leisen Klängen vor. Den ganzen Tag Ohrstöpsel zu tragen macht es meist schlimmer."
+ },
+ "tinnitus-in-children": {
+  "sections": [
+   {
+    "title": "Wie häufig ist das?",
+    "blocks": [
+     "Es kommt darauf an, wie man fragt. Studien mit Kindern allgemein kamen auf Werte von etwa 5 bis 46 Prozent. Eine große polnische Studie untersuchte über 43.000 Kinder von 11 bis 13 Jahren. Rund 3 Prozent hatten ständigen oder regelmäßigen Tinnitus, unter Kindern mit Hörverlust waren es 9 Prozent.",
+     "In derselben Studie sagten nur 1,4 Prozent der Eltern, dass ihr Kind es erwähnt hatte."
+    ]
+   },
+   {
+    "title": "Auf welche Zeichen können Sie achten?",
+    "blocks": [
+     [
+      "Schwierigkeiten beim Einschlafen oder Angst vor stillen Räumen",
+      "Hände auf den Ohren oder Klagen über Lärm",
+      "Abschweifen im Unterricht oder Mühe, der Lehrkraft zu folgen",
+      "Worte wie „das Piepsen“, „die Bienen“ oder „das Geräusch in meinem Kopf“"
+     ],
+     "All das kann andere Gründe haben. Nehmen Sie es als Anlass zu fragen."
+    ]
+   },
+   {
+    "title": "Wie sprechen Sie darüber?",
+    "blocks": [
+     "Fragen Sie offen und ruhig, zum Beispiel: „Hörst du manchmal ein Geräusch, wenn es still ist?“ Lautet die Antwort ja, sagen Sie, dass das viele Menschen hören und es nicht gefährlich ist. Kinder orientieren sich an Ihnen. Versuchen Sie also, die Sorge aus der Stimme zu halten.",
+     "Kleine Kinder können das Geräusch malen oder ihm einen lustigen Namen geben."
+    ]
+   },
+   {
+    "title": "Welche Hilfe gibt es?",
+    "blocks": [
+     "Beginnen Sie mit einem Hörtest, denn ein Paukenerguss und ein Hörverlust lassen sich behandeln. Danach kommen leise Klänge vor dem Einschlafen, Entspannung und Unterstützung in der Schule infrage. Britische Empfehlungen nennen auch Gesprächstherapie und Therapie mit Geschichten.",
+     "Bei Kindern ist die Datenlage dünn. Behandlungen wurden bei Kindern kaum geprüft, die Ratschläge beruhen also auf Erfahrung und auf Forschung mit Erwachsenen."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Verwächst sich das?",
+    "body": "Bei manchen ja. Bei anderen bleibt es, aber sie achten nicht mehr darauf."
+   },
+   {
+    "title": "Sollte die Schule es wissen?",
+    "body": "Ja, wenn es das Lernen beeinflusst. Ein Platz weit weg vom Lärm oder leise Hintergrundklänge bei Prüfungen können genügen."
+   }
+  ],
+  "title": "Können Kinder Tinnitus haben?",
+  "description": "Kinder können Tinnitus haben, sprechen aber selten darüber. Auf welche Zeichen Sie achten, wie Sie fragen und welche Hilfe es gibt.",
+  "alt": "Eine Kinderhand, die eine Muschel zum Lauschen hochhält",
+  "answer": "Ja. Eine Übersicht von 2022 schätzte etwa 13 Prozent der Kinder, die Zahlen schwanken allerdings stark. Kinder sprechen es selten an. Vielleicht denken sie, dass alle es hören. Die meisten stört es nicht, einige brauchen aber Hilfe beim Schlafen oder in der Schule."
+ },
+ "prepare-for-appointment": {
+  "sections": [
+   {
+    "title": "Was sollten Sie aufschreiben?",
+    "blocks": [
+     [
+      "Wann es begann und was damals passierte",
+      "Ein Ohr, beide Ohren oder der Kopf",
+      "Gleichmäßig, ab und zu oder im Takt des Pulses",
+      "Was es verstärkt oder lindert",
+      "Andere Symptome: Gehör, Schwindel, Schmerzen, Kopfweh",
+      "Woran es Sie gehindert hat"
+     ],
+     "Der letzte Punkt zählt am meisten. „Ich lese abends nicht mehr“ sagt mehr aus als „es ist laut“."
+    ]
+   },
+   {
+    "title": "Ist ein Tagebuch sinnvoll?",
+    "blocks": [
+     "Eine Woche lang, ja. Notieren Sie Uhrzeit, Ort und wie sehr das Geräusch von 0 bis 10 gestört hat. Hören Sie dann auf. Monatelanges Schreiben hält die Aufmerksamkeit beim Tinnitus, und das wollen Sie nicht."
+    ]
+   },
+   {
+    "title": "Welche Fragen können Sie stellen?",
+    "blocks": [
+     [
+      "Woran liegt es Ihrer Meinung nach?",
+      "Brauche ich einen Hörtest oder eine Bildgebung, und warum?",
+      "Was kann ich jetzt probieren, und wann weiß ich, ob es hilft?",
+      "An wen wende ich mich, wenn es schlimmer wird?",
+      "Wann sehen wir uns wieder?"
+     ]
+    ]
+   },
+   {
+    "title": "Und wenn Sie ohne etwas Neues gehen?",
+    "blocks": [
+     "Das kommt vor, und der Satz „damit müssen Sie leben“ tut weh. Fragen Sie nach dem nächsten Schritt, bevor Sie gehen: Hörtest, Überweisung, Therapie, Patientenverband. Machen Sie einen Termin fest. Wenn Sie sich nicht gehört fühlen, ist eine zweite Meinung völlig in Ordnung."
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Darf ich jemanden mitbringen?",
+    "body": "Ja, und das ist eine gute Idee. Zwei merken sich mehr als einer, und wer mit Ihnen lebt, hat vielleicht etwas bemerkt, das Ihnen entgangen ist."
+   },
+   {
+    "title": "Soll ich meine Notizen an HermoHealth schicken?",
+    "body": "Bitte nicht. Wir behandeln nicht, und Ihre Gesundheitsdaten gehören zu Ihnen und Ihrer Praxis."
+   }
+  ],
+  "title": "Wie bereiten Sie sich auf einen Tinnitus-Termin vor?",
+  "description": "Zehn Minuten Notizen können einen kurzen Termin viel nützlicher machen. Was Sie aufschreiben, mitbringen und fragen sollten.",
+  "alt": "Ein offenes Notizbuch mit Stift und Tasse",
+  "answer": "Schreiben Sie auf, wann das Geräusch begann, wie es ist, wann es am meisten stört und was Sie wieder tun möchten. Bringen Sie eine Medikamentenliste und alte Hörtests mit. Wählen Sie Ihre drei wichtigsten Fragen und stellen Sie sie zuerst."
+ },
+ "tinnitus-apps": {
+  "sections": [
+   {
+    "title": "Welche Arten gibt es?",
+    "blocks": [
+     "Die meisten spielen Klänge ab. Mit anderen können Sie Ihren Tinnitus verfolgen, das Gehör testen oder die Lautstärke im Raum messen. Eine kleinere Gruppe bietet Übungen aus der kognitiven Verhaltenstherapie."
+    ]
+   },
+   {
+    "title": "Was ergaben die Übersichten?",
+    "blocks": [
+     "Eine Übersicht von 2020 betrachtete 87 Apps mit Bezug zu Tinnitus und fand keine klinische Validierung von KVT-Apps für Tinnitus. Eine spätere Übersicht bewertete 21 deutschsprachige Apps. Die Qualität lag im Schnitt bei 3,4 von 5, und nur eine war untersucht worden, in kleinen Studien ohne Vergleichsgruppe.",
+     "Bestandteile, von denen man weiß, dass sie helfen, fehlten oft, etwa die Arbeit an schädlichen Gedanken."
+    ]
+   },
+   {
+    "title": "Was funktioniert besser?",
+    "blocks": [
+     "Online-Kurse mit einem Menschen dahinter. In einer randomisierten Studie in den USA mit 158 Erwachsenen senkte Online-KVT mit audiologischer Begleitung die Belastung stärker als ein wöchentlicher Kontakt. In einer britischen Studie hielt der Nutzen bei den Teilnehmenden nach einem Jahr an, allerdings fehlte bei dieser Nachbeobachtung eine Vergleichsgruppe.",
+     "Die Arbeit müssen Sie trotzdem selbst machen. In der US-Studie füllte weniger als die Hälfte den letzten Fragebogen aus."
+    ]
+   },
+   {
+    "title": "Was sollten Sie zuerst prüfen?",
+    "blocks": [
+     [
+      "Wer hat sie gemacht, und ist eine Fachperson beteiligt?",
+      "Wird eine Studie genannt, und geht es darin um genau diese App?",
+      "Verspricht sie Heilung? Dann lassen Sie es.",
+      "Was geschieht mit Ihren Gesundheitsdaten, und können Sie sie löschen?",
+      "Was kostet sie nach der Probezeit?"
+     ]
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "title": "Kann eine App einen Hörtest ersetzen?",
+    "body": "Nein. Sie kann auf ein Problem hinweisen. Ein richtiger Test braucht einen stillen Raum und geprüfte Geräte."
+   },
+   {
+    "title": "Ist HermoHealth eine Tinnitus-App?",
+    "body": "Nein. Wir entwickeln Software für Fachleute in der Hörversorgung. Sie ist noch nicht erhältlich, und es ist nicht gezeigt, dass sie Patienten hilft."
+   }
+  ],
+  "title": "Lohnen sich Tinnitus-Apps?",
+  "description": "Es gibt Hunderte Apps gegen Tinnitus, und wenige wurden geprüft. Was die Forschung sagt, mit kurzer Checkliste vor dem Herunterladen.",
+  "alt": "Ein Telefon, aus dessen Bildschirm eine Schallwelle kommt",
+  "answer": "Einige sind nützlich, etwa um nachts leise Klänge abzuspielen. Geprüft wurden wenige. Die besten Belege gibt es für Online-Programme mit kognitiver Verhaltenstherapie und fachlicher Begleitung. Sehen Sie nach, wer die App gemacht hat und was mit Ihren Daten geschieht."
+ }
+}

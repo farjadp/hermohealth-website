@@ -264,7 +264,7 @@ const en = {
     notFoundEyebrow: "Page not found", notFoundTitle: "We couldn’t find that page.", notFoundText: "The page may have moved or the address may be incomplete.", goHome: "Go home",
     founders: "Reach the team", foundersText: "You can reach our CEO and our lead researcher directly on LinkedIn.", emailText: "You can also write to us by email.",
   },
-  labels: { technology: "Technology", "care-program": "Care program", evidence: "Evidence", clinicians: "For clinicians", patients: "For patients", tinnitus: "About tinnitus", about: "About", team: "Team", research: "Research", roadmap: "Roadmap", faq: "FAQ", contact: "Contact", privacy: "Privacy", legal: "Legal notice", accessibility: "Accessibility" },
+  labels: { articles: "Articles", technology: "Technology", "care-program": "Care program", evidence: "Evidence", clinicians: "For clinicians", patients: "For patients", tinnitus: "About tinnitus", about: "About", team: "Team", research: "Research", roadmap: "Roadmap", faq: "FAQ", contact: "Contact", privacy: "Privacy", legal: "Legal notice", accessibility: "Accessibility" },
   team: {
     eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders and the senior advisor developing HermoHealth, software for tinnitus care.",
     intro: "Three founders with backgrounds in digital health, medical devices, and mental health and wellbeing, guided by a senior researcher in audiology. Each has worked on this project for more than two years.",
@@ -285,6 +285,15 @@ const en = {
       { role: "Co-founder and Chief Marketing Officer", bio: "Leads marketing. Has 3 to 5 years of experience in mental health and wellbeing." },
       { role: "Co-founder and Chief Operating Officer", bio: "Leads operations. Has more than 10 years of experience in digital health, telemedicine and medical devices." },
     ],
+  },
+  articles: {
+    metaTitle: "Tinnitus articles: causes, sleep, sound and care", title: "Tinnitus, explained in plain words.",
+    description: "Twenty short articles about tinnitus and hearing: causes, sleep, hearing tests, therapies, noise and children. Every article lists its sources.",
+    intro: "Short answers to common questions about tinnitus and hearing. Every article lists the publications it is based on.",
+    home: ["Reading about", "tinnitus."], all: "All articles", shuffle: "Show three others",
+    answer: "Short answer", faq: "More questions", sources: "Sources", next: "Read next",
+    publisher: "Published by", updated: "Updated", minutes: "min read",
+    note: "General information, not medical advice. Talk to a healthcare professional about your own health.",
   },
   home: {
     h1: ["Clarity in", "tinnitus care."],

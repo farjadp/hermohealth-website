@@ -6,7 +6,6 @@ import { AdvisorPanel } from "@/components/advisor-panel";
 import { PageArt } from "@/components/page-art";
 import { PageSection } from "@/components/page-section";
 import { Workspace } from "@/components/visit-notes";
-import { SoundField } from "@/components/visuals";
 import { getDict } from "@/content";
 import { advisor, founders, sources } from "@/content/links";
 import { pageKeys, type PageKey } from "@/content/types";
@@ -21,7 +20,7 @@ const isPage = (slug: string): slug is PageKey =>
   (pageKeys as readonly string[]).includes(slug);
 
 // The visit that the sample record opens on.
-const sample: Partial<Record<PageKey, number>> = { technology: 0, clinicians: 1, "care-program": 2 };
+const sample: Partial<Record<PageKey, number>> = { technology: 0, clinicians: 1 };
 const photos: Partial<Record<PageKey, string>> = {
   about: "lake",
   clinicians: "conversation",
@@ -49,22 +48,17 @@ export default async function InfoPage({ params }: Props) {
   return (
     <main id="main-content" className="shell inner-page">
       <JsonLd data={pageData(lang, slug, page)} />
-      <div className={photo || slug === "patients" ? "page-head" : "page-head with-art"}>
+      <div className={photo ? "page-head" : "page-head with-art"}>
         <div>
           <p className="eyebrow">{page.eyebrow}</p>
           <h1>{page.title}</h1>
           <p className="intro">{page.intro}</p>
         </div>
-        {!photo && slug !== "patients" && <PageArt slug={slug} />}
+        {!photo && <PageArt slug={slug} />}
       </div>
       {photo && (
         <div className="page-photo">
           <Image src={`/images/${photo}.webp`} alt="" width={1536} height={1024} sizes="88vw" priority />
-        </div>
-      )}
-      {slug === "patients" && (
-        <div className="ear-panel">
-          <SoundField />
         </div>
       )}
       {slug === "contact" && (

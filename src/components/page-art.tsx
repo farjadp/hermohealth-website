@@ -58,6 +58,13 @@ const art: Partial<Record<PageKey, () => Art>> = {
       return [200 + r * cos(a), 200 + r * sin(a)];
     })),
   }),
+  // A loud signal that settles down.
+  patients: () => ({
+    lines: list(24, (i) => curve(80, (t) => {
+      const calm = (1 - t) ** 1.8;
+      return [20 + 360 * t, 200 + (i - 11.5) * (3 + 7 * calm) + 74 * calm * sin(t * 7 * PI + i * 0.13)];
+    })),
+  }),
   // Two sides, meeting in the middle.
   contact: () => ({
     lines: [...list(13, (i) => ring(135, 200, 12 + i * 9)), ...list(13, (i) => ring(265, 200, 12 + i * 9))],

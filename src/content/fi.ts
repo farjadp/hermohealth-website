@@ -48,13 +48,6 @@ const fi: Dict = {
               body: "Mitä suojatoimia äänenvoimakkuus, henkilötiedot ja käyttöoikeudet vaativat?"
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Kehitteillä",
-          body: [
-            "Nämä asiat aiomme testata. Emme ole julkaisseet tuloksia."
-          ]
         }
       ],
       cta: {
@@ -161,13 +154,6 @@ const fi: Dict = {
               body: "Tulokset käydään läpi avoimesti, myös se, mikä ei toiminut."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Ennen kliinistä tutkimusta",
-          body: [
-            "Tarvitsisimme ensin asianmukaiset luvat ja sovitun tutkimussuunnitelman."
-          ]
         }
       ],
       cta: {
@@ -270,19 +256,6 @@ const fi: Dict = {
             {
               title: "Sovi seuraavasta askeleesta",
               body: "Kysy, mitä seuraavaksi tapahtuu ja milloin sinun pitäisi tulla uudelleen."
-            }
-          ]
-        },
-        {
-          kind: "cards",
-          items: [
-            {
-              title: "Keskustele ammattilaisen kanssa",
-              body: "Kuulonhuollon ammattilainen voi auttaa sinua ymmärtämään vaihtoehtosi ja sen, tarvitsetko lisätutkimuksia."
-            },
-            {
-              title: "Voinko käyttää HermoHealthia nyt?",
-              body: "Et vielä. Alusta on kehitteillä, eikä se ole potilaiden käytettävissä."
             }
           ]
         },
@@ -442,13 +415,6 @@ const fi: Dict = {
               body: "Tuloksista keskustellaan kaikkien osallistuneiden kanssa."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Tilanne nyt",
-          body: [
-            "Etsimme kumppaneita. Tällä sivulla ei väitetä, että kumppanuuksia jo olisi."
-          ]
         }
       ],
       cta: {
@@ -491,13 +457,6 @@ const fi: Dict = {
               title: "Laajempi käyttö",
               body: "Vain jos näyttö tukee sitä ja sääntelyn vaatimukset täyttyvät."
             }
-          ]
-        },
-        {
-          kind: "notice",
-          title: "Suunnitelmat voivat muuttua",
-          body: [
-            "Tätä me aiomme tehdä. Emme voi luvata, että tuote tulee saataville."
           ]
         }
       ],
@@ -743,17 +702,16 @@ const fi: Dict = {
     mobileNav: "Mobiilivalikko",
     openMenu: "Avaa valikko",
     closeMenu: "Sulje valikko",
-    backToTop: "Takaisin ylös", footerInvite: "Kerro meille, minkä parissa työskentelet.",
+    backToTop: "Takaisin ylös",
     getInTouch: "Ota yhteyttä",
     requestDemo: "Pyydä esittely",
     language: "Kieli",
-    tagline: "Selkeyttä tinnituksen hoitoon.",
     platform: "Ohjelmisto kuulonhuollon ammattilaisille, nyt kehitteillä.",
     product: "Tuote",
     audiences: "Kenelle",
     company: "Yritys",
     information: "Tietoa sivustosta",
-    inDevelopment: "Tietoa kehitteillä olevasta tuotteesta",
+    
     madeBy: "Verkkosivuston on tehnyt",
     newTab: "avautuu uuteen välilehteen",
     sampleTitle: "Tutustu esimerkkikirjaukseen",
@@ -915,13 +873,6 @@ const fi: Dict = {
       ]
     },
     workspace: {
-      label: "Työtila",
-      title: [
-        "Mihin",
-        "jäimme viimeksi?"
-      ],
-      text: "Seurantakäynnillä ammattilaisen on tiedettävä, miksi suunnitelma valittiin. Suunnittelemme kirjausta, joka säilyttää perustelut suunnitelman yhteydessä.",
-      link: "Tutustu teknologiaan",
       region: "Vuorovaikutteinen työtilan konsepti",
       bar: "Työtilan esikatselu",
       fictional: "Kuvitteellinen tapaus 01",

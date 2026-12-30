@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { SoundField } from "@/components/visuals";
 
-import { VisitNotes } from "@/components/visit-notes";
 import { ResearchPrint } from "@/components/research-print";
 import "./home.css";
 
@@ -58,9 +57,8 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
       <CarePath />
-      <VisitNotes />
       <section className="practice shell chapter" id="clinicians">
-        <div className="chapter-label">03 / {clinicians.label}</div>
+        <div className="chapter-label">02 / {clinicians.label}</div>
         <div className="practice-top">
           <h2>{clinicians.title}</h2>
           <div>
@@ -90,7 +88,7 @@ export default async function Home({ params }: Props) {
       </div>
       <section className="questions shell chapter">
         <div className="chapter-label">
-          05 / {patients.label}
+          04 / {patients.label}
           <EchoDots />
         </div>
         <div className="reader">

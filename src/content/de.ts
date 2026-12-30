@@ -48,13 +48,6 @@ const de: Dict = {
               body: "Welche Schutzmaßnahmen brauchen Lautstärke, personenbezogene Daten und Zugriffsrechte?"
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "In Entwicklung",
-          body: [
-            "Das wollen wir prüfen. Ergebnisse haben wir noch nicht veröffentlicht."
-          ]
         }
       ],
       cta: {
@@ -161,13 +154,6 @@ const de: Dict = {
               body: "Ergebnisse werden offen besprochen, auch das, was nicht funktioniert hat."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Vor jeder klinischen Prüfung",
-          body: [
-            "Dafür bräuchten wir zuerst die passenden Genehmigungen und einen vereinbarten Prüfplan."
-          ]
         }
       ],
       cta: {
@@ -270,19 +256,6 @@ const de: Dict = {
             {
               title: "Vereinbaren Sie den nächsten Schritt",
               body: "Fragen Sie, wie es weitergeht und wann Sie wiederkommen sollen."
-            }
-          ]
-        },
-        {
-          kind: "cards",
-          items: [
-            {
-              title: "Sprechen Sie mit einer Fachperson",
-              body: "Eine Fachperson für Hörversorgung kann Ihnen helfen, Ihre Möglichkeiten zu verstehen und zu klären, ob weitere Untersuchungen nötig sind."
-            },
-            {
-              title: "Kann ich HermoHealth heute nutzen?",
-              body: "Noch nicht. Die Plattform ist in Entwicklung und steht Patientinnen und Patienten nicht zur Verfügung."
             }
           ]
         },
@@ -442,13 +415,6 @@ const de: Dict = {
               body: "Die Ergebnisse werden mit allen Beteiligten besprochen."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Stand heute",
-          body: [
-            "Wir suchen Partner. Diese Seite behauptet keine bestehende Partnerschaft."
-          ]
         }
       ],
       cta: {
@@ -491,13 +457,6 @@ const de: Dict = {
               title: "Breitere Nutzung",
               body: "Nur wenn die Evidenz dafür spricht und die regulatorischen Anforderungen erfüllt sind."
             }
-          ]
-        },
-        {
-          kind: "notice",
-          title: "Pläne können sich ändern",
-          body: [
-            "Das haben wir vor. Wir können nicht versprechen, dass das Produkt verfügbar sein wird."
           ]
         }
       ],
@@ -743,17 +702,16 @@ const de: Dict = {
     mobileNav: "Mobiles Menü",
     openMenu: "Menü öffnen",
     closeMenu: "Menü schließen",
-    backToTop: "Nach oben", footerInvite: "Erzählen Sie uns, woran Sie arbeiten.",
+    backToTop: "Nach oben",
     getInTouch: "Kontakt aufnehmen",
     requestDemo: "Demo anfragen",
     language: "Sprache",
-    tagline: "Klarheit in der Tinnitus-Versorgung.",
     platform: "Software für die Hörversorgung, zurzeit in Entwicklung.",
     product: "Produkt",
     audiences: "Zielgruppen",
     company: "Unternehmen",
     information: "Informationen",
-    inDevelopment: "Informationen über ein Produkt in Entwicklung",
+    
     madeBy: "Website erstellt von",
     newTab: "öffnet in einem neuen Tab",
     sampleTitle: "Eine Beispielakte ansehen",
@@ -915,13 +873,6 @@ const de: Dict = {
       ]
     },
     workspace: {
-      label: "Der Arbeitsbereich",
-      title: [
-        "Wo waren wir",
-        "stehen geblieben?"
-      ],
-      text: "Bei der Verlaufskontrolle muss eine Fachperson wissen, warum ein Plan gewählt wurde. Wir entwickeln eine Akte, in der die Begründung beim Plan bleibt.",
-      link: "Mehr zur Technologie",
       region: "Interaktives Konzept des Arbeitsbereichs",
       bar: "Vorschau des Arbeitsbereichs",
       fictional: "Fiktiver Fall 01",

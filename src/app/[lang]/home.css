@@ -64,10 +64,6 @@
 .spread summary {
   padding-block: 17px;
 }
-.notebook {
-  background: #d7e7e1;
-}
-.folio,
 .reader,
 .print-layout,
 .practice-top {
@@ -75,9 +71,6 @@
   grid-template-columns: 40% 50%;
   justify-content: space-between;
   align-items: center;
-}
-.folio h2 {
-  max-width: 10ch;
 }
 .print-controls {
   display: flex;
@@ -186,7 +179,6 @@
 }
 @media (max-width: 900px) {
   .spread,
-  .folio,
   .reader,
   .practice-top,
   .print-layout {

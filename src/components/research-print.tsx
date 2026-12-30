@@ -16,7 +16,7 @@ export function ResearchPrint() {
     <section className="research" id="research">
       <div className="shell chapter">
         <div className="chapter-label">
-          04 / {text.label}
+          03 / {text.label}
           <ToneDetail />
         </div>
         <div className="print-layout">

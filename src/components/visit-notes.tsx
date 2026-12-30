@@ -1,11 +1,8 @@
 "use client";
 import { useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
 import { useI18n } from "./i18n";
 import "./workspace.css";
-import { OrbitMark } from "./sound-details";
-import { CurrentLines } from "./chapter-motion";
 
 export function PreviewHeader({ title }: { title: string }) {
   const { t } = useI18n();
@@ -83,34 +80,6 @@ export function Workspace({ start = 0 }: { start?: number }) {
           </button>
         </div>
       </div>
-    </section>
-  );
-}
-
-export function VisitNotes() {
-  const { t, to } = useI18n();
-  const text = t.widgets.workspace;
-  return (
-    <section className="notebook" id="workspace">
-      <div className="shell chapter">
-        <div className="chapter-label">02 / {text.label}</div>
-        <div className="folio">
-          <div>
-            <OrbitMark />
-            <h2>
-              {text.title[0]} <em>{text.title[1]}</em>
-            </h2>
-            <p>
-              {text.text}
-            </p>
-            <Link className="text-link" href={to("/technology")}>
-              {text.link} ↗
-            </Link>
-          </div>
-          <Workspace />
-        </div>
-      </div>
-      <CurrentLines />
     </section>
   );
 }

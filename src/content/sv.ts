@@ -48,13 +48,6 @@ const sv: Dict = {
               body: "Vilka skydd behövs för ljudnivåer, personuppgifter och behörighet?"
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Under utveckling",
-          body: [
-            "Det här tänker vi testa. Vi har inte publicerat några resultat."
-          ]
         }
       ],
       cta: {
@@ -161,13 +154,6 @@ const sv: Dict = {
               body: "Resultaten granskas öppet, även det som inte fungerade."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Före en klinisk prövning",
-          body: [
-            "Vi skulle först behöva rätt tillstånd och ett överenskommet protokoll."
-          ]
         }
       ],
       cta: {
@@ -270,19 +256,6 @@ const sv: Dict = {
             {
               title: "Kom överens om nästa steg",
               body: "Fråga vad som händer härnäst och när du bör komma tillbaka."
-            }
-          ]
-        },
-        {
-          kind: "cards",
-          items: [
-            {
-              title: "Prata med en yrkesperson",
-              body: "Hörselvårdspersonal kan hjälpa dig att förstå dina alternativ och om du behöver utredas vidare."
-            },
-            {
-              title: "Kan jag använda HermoHealth i dag?",
-              body: "Inte än. Plattformen är under utveckling och är inte tillgänglig för patienter."
             }
           ]
         },
@@ -442,13 +415,6 @@ const sv: Dict = {
               body: "Resultaten diskuteras med alla som har deltagit."
             }
           ]
-        },
-        {
-          kind: "notice",
-          title: "Läget i dag",
-          body: [
-            "Vi söker partner. Sidan påstår inte att det redan finns partnerskap."
-          ]
         }
       ],
       cta: {
@@ -491,13 +457,6 @@ const sv: Dict = {
               title: "Bredare användning",
               body: "Bara om evidensen stöder det och regelkraven är uppfyllda."
             }
-          ]
-        },
-        {
-          kind: "notice",
-          title: "Planer kan ändras",
-          body: [
-            "Det här har vi för avsikt att göra. Vi kan inte lova att produkten blir tillgänglig."
           ]
         }
       ],
@@ -743,17 +702,16 @@ const sv: Dict = {
     mobileNav: "Mobilmeny",
     openMenu: "Öppna menyn",
     closeMenu: "Stäng menyn",
-    backToTop: "Till toppen", footerInvite: "Berätta vad du arbetar med.",
+    backToTop: "Till toppen",
     getInTouch: "Kontakta oss",
     requestDemo: "Boka en visning",
     language: "Språk",
-    tagline: "Klarhet i tinnitusvården.",
     platform: "Ett program för hörselvårdspersonal, under utveckling.",
     product: "Produkt",
     audiences: "Målgrupper",
     company: "Företag",
     information: "Information",
-    inDevelopment: "Information om en produkt under utveckling",
+    
     madeBy: "Webbplatsen är gjord av",
     newTab: "öppnas i en ny flik",
     sampleTitle: "Utforska en exempelanteckning",
@@ -915,13 +873,6 @@ const sv: Dict = {
       ]
     },
     workspace: {
-      label: "Arbetsytan",
-      title: [
-        "Var var vi",
-        "någonstans?"
-      ],
-      text: "Vid ett uppföljningsbesök behöver vårdgivaren veta varför en plan valdes. Vi utformar en anteckning som håller ihop skälen med planen.",
-      link: "Mer om tekniken",
       region: "Interaktivt koncept för arbetsytan",
       bar: "Förhandsvisning av arbetsytan",
       fictional: "Fiktivt fall 01",

@@ -1,7 +1,6 @@
 .path-photo,
 .desk-layout,
-.invitation,
-.notebook {
+.invitation {
   overflow: clip;
 }
 .path-photo > img {
@@ -70,15 +69,6 @@
 .visit-switch button[aria-pressed="true"],
 :is(.path-track, .protocol-nav) button[aria-pressed="true"] {
   border-color: transparent;
-}
-.notebook .chapter {
-  padding-bottom: clamp(30px, 4vw, 70px);
-}
-.current-lines {
-  display: block;
-  width: 100%;
-  height: clamp(82px, 11vw, 190px);
-  pointer-events: none;
 }
 .compare-line:has(:checked) {
   background: #edf8f4;
@@ -231,7 +221,6 @@
     animation: pull-up 0.65s 0.18s backwards;
   }
   .path-photo.in-view .listening-lines path,
-  .current-lines.in-view path,
   .study-art.in-view ellipse {
     stroke-dasharray: 1;
     animation: trace 1.14s ease-in-out backwards;
@@ -258,7 +247,6 @@
   .protocol {
     animation: pull-up 0.46s cubic-bezier(0.18, 0.74, 0.26, 1);
   }
-  .folio .prototype.in-view,
   .desk-layout.in-view .review-desk {
     animation: lift 0.9s cubic-bezier(0.24, 0.79, 0.18, 1);
   }
@@ -404,27 +392,6 @@
   }
 }
 
-.orbit-mark {
-  width: clamp(104px, 10vw, 146px);
-  color: #176c6b;
-  margin-bottom: 20px;
-}
-.orbit-mark g:nth-child(1) {
-  --offset: 0rad;
-}
-.orbit-mark g:nth-child(2) {
-  --offset: 2.1rad;
-}
-.orbit-mark g:nth-child(3) {
-  --offset: 4.2rad;
-}
-.orbit-mark circle {
-  --angle: var(--offset);
-  transform: translate(
-    calc(58px * cos(var(--angle))),
-    calc(20px * sin(var(--angle)))
-  );
-}
 .echo-dots {
   width: clamp(70px, 10vw, 144px);
   order: 1;
@@ -433,17 +400,12 @@
 .sound-detail,
 .noise-detail,
 .listening-lines,
-.current-lines,
 .voice-mark,
-.orbit-mark,
 .echo-dots {
   --phase: 0rad;
   pointer-events: none;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .orbit-mark circle {
-    --angle: calc(var(--offset) + var(--phase));
-  }
   .echo-dots circle {
     --crest: sin(var(--phase) - var(--delay));
     transform: translateY(calc(6px * var(--crest)))
@@ -485,13 +447,6 @@
   }
   .listening-lines {
     translate: 0 calc(12px * sin(var(--phase)));
-  }
-  .current-lines path {
-    transform-origin: center;
-    transform: scaleY(calc(0.86 + 0.18 * sin(var(--phase))));
-  }
-  .current-lines path:nth-child(even) {
-    transform: scaleY(calc(0.88 + 0.15 * cos(var(--phase))));
   }
   .voice-mark rect {
     translate: 0 calc(4px * sin(var(--phase)));

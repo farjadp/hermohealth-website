@@ -64,25 +64,6 @@ export function NoiseDetail() {
   );
 }
 
-export function OrbitMark() {
-  return (
-    <svg
-      className="orbit-mark"
-      viewBox="-72 -38 144 76"
-      aria-hidden="true"
-      fill="none"
-      stroke="currentColor"
-    >
-      {[-24, 0, 24].map((angle) => (
-        <g key={angle} transform={`rotate(${angle})`}>
-          <ellipse rx="58" ry="20" opacity=".48" />
-          <circle r="3.2" fill="currentColor" stroke="none" />
-        </g>
-      ))}
-    </svg>
-  );
-}
-
 export function EchoDots() {
   return (
     <svg

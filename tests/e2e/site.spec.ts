@@ -102,13 +102,18 @@ test("the proposed record and research questions can be explored by keyboard", a
   });
   page.on("pageerror", (error) => errors.push(error.message));
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
+  await page.goto("/technology");
   for (const [button, heading] of [
     ["Plan review", "What did we agree on?"],
     ["Follow-up", "What has changed?"],
+    ["", ""],
     ["Usability", "Can a clinician find the reason behind a plan?"],
     ["Clinical value", "Which changes matter to the person receiving care?"],
   ]) {
+    if (!button) {
+      await page.goto("/");
+      continue;
+    }
     const choice = page.getByRole("button", { name: button, exact: true });
     await choice.press("Enter");
     await expect(choice).toHaveAttribute("aria-pressed", "true");
@@ -127,7 +132,6 @@ test("workspace opens at the relevant visit and resets its context", async ({
   for (const [route, label] of [
     ["technology", "First visit"],
     ["clinicians", "Plan review"],
-    ["care-program", "Follow-up"],
   ]) {
     await page.goto("/" + route);
     await expect(
@@ -143,11 +147,6 @@ test("workspace opens at the relevant visit and resets its context", async ({
       await page.evaluate(() => document.documentElement.scrollWidth),
     ).toBe(320);
   }
-  await expect(
-    page.getByRole("button", { name: "First visit" }),
-  ).toHaveAttribute("aria-pressed", "true");
-  await page.goto("/patients");
-  await expect(page.locator(".field canvas")).toBeVisible();
 });
 
 test("care notes, agenda selection and study outline stay in sync", async ({
@@ -214,13 +213,14 @@ test("research artwork morphs in place and reduced motion keeps visit changes im
   );
 
   await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/technology");
   await page.getByRole("button", { name: "Plan review", exact: true }).click();
   await expect(
     page.getByRole("heading", { name: "What did we agree on?" }),
   ).toBeVisible();
   expect(
     await page
-      .locator("#workspace")
+      .locator(".prototype")
       .evaluate((el) => el.getAnimations({ subtree: true }).length),
   ).toBe(0);
 });
@@ -231,11 +231,11 @@ test("acoustic details follow scroll in both directions and respect reduced moti
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
   await page
-    .locator(".orbit-mark")
+    .locator(".echo-dots")
     .evaluate((el) =>
       el.scrollIntoView({ block: "center", behavior: "instant" }),
     );
-  const mark = page.locator(".orbit-mark circle").first();
+  const mark = page.locator(".echo-dots circle").first();
   const transform = () => mark.evaluate((el) => getComputedStyle(el).transform);
   const settled = () =>
     expect

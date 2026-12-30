@@ -5,7 +5,7 @@ import { useEffect } from "react";
 export function ChapterMotion() {
   useEffect(() => {
     const elements = document.querySelectorAll<HTMLElement>(
-      ".chapter-label,.path-photo,.folio .prototype,.desk-layout,.etching,.reader,.invitation,.current-lines,.study-art",
+      ".chapter-label,.path-photo,.desk-layout,.etching,.reader,.invitation,.study-art",
     );
     const observer = new IntersectionObserver(
       (entries) => {
@@ -20,7 +20,7 @@ export function ChapterMotion() {
     // One scroll clock for the acoustic marks. Let wheel steps coast to rest.
     const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
     const marks = document.querySelectorAll<SVGElement>(
-      ".sound-detail,.noise-detail,.listening-lines,.current-lines,.voice-mark,.orbit-mark,.echo-dots",
+      ".sound-detail,.noise-detail,.listening-lines,.voice-mark,.echo-dots",
     );
     const visible = new Set<SVGElement>();
     let frame = 0;
@@ -92,30 +92,6 @@ export function ChapterMotion() {
     };
   }, []);
   return null;
-}
-
-export function CurrentLines() {
-  return (
-    <svg
-      viewBox="0 0 1440 170"
-      preserveAspectRatio="none"
-      className="current-lines"
-      aria-hidden="true"
-      fill="none"
-    >
-      {Array.from({ length: 34 }, (_, i) => (
-        <path
-          key={i}
-          pathLength="1"
-          style={{ animationDelay: i * 13 + "ms" }}
-          d={`M-20 ${92 + i} C250 ${-85 + i * 6} 380 ${260 - i * 7} 665 90 S970 ${-6 + 6 * i} 1170 85 Q1320 ${175 - i * 6} 1470 ${44 + i * 2}`}
-          stroke={i < 16 ? "#408b89" : "#1b606e"}
-          strokeOpacity=".45"
-          strokeWidth=".9"
-        />
-      ))}
-    </svg>
-  );
 }
 
 export function VoiceMark() {

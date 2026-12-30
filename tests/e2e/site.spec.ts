@@ -261,3 +261,11 @@ test("acoustic details follow scroll in both directions and respect reduced moti
   await expect.poll(() => page.evaluate(() => scrollY)).toBeGreaterThan(0);
   expect(await transform()).toBe(still);
 });
+
+test("the contact address is an email link in every language", async ({ page }) => {
+  for (const lang of ["", "/fi", "/sv", "/de"])
+    for (const path of ["/contact", "/privacy", "/legal"]) {
+      await page.goto(lang + path);
+      await expect(page.locator('main a[href="mailto:admin@hermohealth.com"]')).toHaveText("admin@hermohealth.com");
+    }
+});

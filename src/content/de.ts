@@ -622,14 +622,14 @@ const de: Dict = {
           kind: "text",
           title: "Wenn Sie uns kontaktieren",
           body: [
-            "Wir verwenden Ihre Angaben, um Ihnen zu antworten. Wenn Sie uns auf LinkedIn schreiben, gilt auch die Datenschutzrichtlinie von LinkedIn. Bitte senden Sie keine Gesundheitsdaten."
+            "Wir verwenden Ihre Angaben, um Ihnen zu antworten. Wenn Sie uns auf LinkedIn schreiben, gilt auch die Datenschutzrichtlinie von LinkedIn. E-Mails an uns werden über Cloudflare zugestellt, ein Unternehmen in den USA. Bitte senden Sie keine Gesundheitsdaten."
           ]
         },
         {
           kind: "text",
           title: "Ihre Rechte",
           body: [
-            "Sie können Auskunft über Ihre personenbezogenen Daten sowie Berichtigung, Löschung oder Einschränkung verlangen. Sie können der Nutzung auch widersprechen. Sie erreichen uns über die Kontaktseite.",
+            "Sie können Auskunft über Ihre personenbezogenen Daten sowie Berichtigung, Löschung oder Einschränkung verlangen. Sie können der Nutzung auch widersprechen. Schreiben Sie dazu an admin@hermohealth.com.",
             "Sie können sich bei einer Datenschutzbehörde beschweren. In Finnland ist das das Büro des Datenschutzbeauftragten (tietosuoja.fi)."
           ]
         },
@@ -687,7 +687,7 @@ const de: Dict = {
           kind: "text",
           title: "Angaben zum Unternehmen",
           body: [
-            "HermoHealth wird derzeit als Unternehmen in Finnland aufgebaut. Die Registerangaben werden hier veröffentlicht, sobald sie vorliegen. Zuletzt aktualisiert am 29. Dezember 2026."
+            "HermoHealth wird derzeit als Unternehmen in Finnland aufgebaut. Die Registerangaben werden hier veröffentlicht, sobald sie vorliegen. Sie erreichen uns unter admin@hermohealth.com. Zuletzt aktualisiert am 29. Dezember 2026."
           ]
         }
       ]

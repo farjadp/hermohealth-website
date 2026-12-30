@@ -8,8 +8,8 @@ export const siteUrl = process.env.SITE_URL && /^https?:\/\//.test(process.env.S
 
 export const preview = process.env.SITE_PUBLIC !== "true";
 
-/** Shown on the contact page only when it is set. */
-export const contactEmail = process.env.CONTACT_EMAIL || null;
+/** Receives only. Also written out in the privacy and legal texts in src/content. */
+export const contactEmail = "admin@hermohealth.com";
 
 const locales: Record<Lang, string> = { en: "en_GB", fi: "fi_FI", sv: "sv_SE", de: "de_DE" };
 

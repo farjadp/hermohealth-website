@@ -622,14 +622,14 @@ const fi: Dict = {
           kind: "text",
           title: "Jos otat meihin yhteyttä",
           body: [
-            "Käytämme lähettämiäsi tietoja vastataksemme sinulle. Jos kirjoitat meille LinkedInissä, sovelletaan myös LinkedInin omaa tietosuojakäytäntöä. Älä lähetä terveystietoja."
+            "Käytämme lähettämiäsi tietoja vastataksemme sinulle. Jos kirjoitat meille LinkedInissä, sovelletaan myös LinkedInin omaa tietosuojakäytäntöä. Meille lähetetyt sähköpostit välittää yhdysvaltalainen yritys Cloudflare. Älä lähetä terveystietoja."
           ]
         },
         {
           kind: "text",
           title: "Oikeutesi",
           body: [
-            "Voit pyytää pääsyä henkilötietoihisi sekä niiden oikaisua, poistamista tai käsittelyn rajoittamista. Voit myös vastustaa niiden käyttöä. Ota meihin yhteyttä yhteystietosivun kautta.",
+            "Voit pyytää pääsyä henkilötietoihisi sekä niiden oikaisua, poistamista tai käsittelyn rajoittamista. Voit myös vastustaa niiden käyttöä. Kirjoita silloin osoitteeseen admin@hermohealth.com.",
             "Voit tehdä valituksen tietosuojaviranomaiselle. Suomessa se on tietosuojavaltuutetun toimisto (tietosuoja.fi)."
           ]
         },
@@ -687,7 +687,7 @@ const fi: Dict = {
           kind: "text",
           title: "Yrityksen tiedot",
           body: [
-            "HermoHealthia ollaan perustamassa yritykseksi Suomeen. Rekisteritiedot julkaistaan tässä, kun ne ovat saatavilla. Päivitetty viimeksi 29.12.2026."
+            "HermoHealthia ollaan perustamassa yritykseksi Suomeen. Rekisteritiedot julkaistaan tässä, kun ne ovat saatavilla. Tavoitat meidät osoitteesta admin@hermohealth.com. Päivitetty viimeksi 29.12.2026."
           ]
         }
       ]

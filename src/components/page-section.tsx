@@ -1,11 +1,19 @@
 import type { Section } from "@/content/types";
+import { contactEmail } from "@/lib/site";
 import { SourceList, type Source } from "./source-list";
 
 type Props = { section: Section; sources?: Source[]; newTab: string };
 
+/** Turns our own address into an email link. */
+function withEmail(text: string) {
+  const [before, ...after] = text.split(contactEmail);
+  if (!after.length) return text;
+  return <>{before}<a className="email-link" href={`mailto:${contactEmail}`}>{contactEmail}</a>{after.join(contactEmail)}</>;
+}
+
 export function PageSection({ section, sources, newTab }: Props) {
   const { kind, title, body = [], items = [], head = [], rows = [] } = section;
-  const paragraphs = body.map((text) => <p key={text}>{text}</p>);
+  const paragraphs = body.map((text) => <p key={text}>{withEmail(text)}</p>);
   // Items sit one level below the section title, when there is one.
   const Item = title ? "h3" : "h2";
 

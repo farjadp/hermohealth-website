@@ -80,9 +80,7 @@ export default async function InfoPage({ params }: Props) {
               </a>
             ))}
           </div>
-          {contactEmail && (
-            <p>{t.common.emailText} <a className="text-link" href={`mailto:${contactEmail}`}>{contactEmail}</a></p>
-          )}
+          <p>{t.common.emailText} <a className="email-link" href={`mailto:${contactEmail}`}>{contactEmail}</a></p>
         </section>
       )}
       {start !== undefined && (

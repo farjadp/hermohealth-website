@@ -151,3 +151,11 @@
   h1, h2, h3 { hyphens: auto; overflow-wrap: break-word; }
 }
 .preview-layout > * { min-width: 0; }
+
+.email-link {
+  color: var(--hh-action);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}

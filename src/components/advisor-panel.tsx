@@ -6,13 +6,13 @@ import type { Lang } from "@/content/types";
 import { href } from "@/lib/i18n";
 import { SourceList } from "./source-list";
 
-/** The senior advisor: the whole profile on the team page, a short one elsewhere. */
+/** The senior advisor: the whole profile on the team page, a short one without a photo elsewhere. */
 export function AdvisorPanel({ lang, full = false }: { lang: Lang; full?: boolean }) {
   const { team, common } = getDict(lang).t;
   const text = team.advisor;
   return (
     <section className={full ? "advisor advisor-full" : "advisor"} id={full ? "advisor" : undefined}>
-      <Image src={`/images/team/${advisor.photo}.webp`} alt={`${team.portrait} ${advisor.name}`} width={640} height={640} sizes="(max-width: 900px) 60vw, 340px" />
+      {full && <Image src={`/images/team/${advisor.photo}.webp`} alt={`${team.portrait} ${advisor.name}`} width={640} height={640} sizes="(max-width: 900px) 60vw, 340px" />}
       <div>
         <p className="advisor-label">{text.label}</p>
         <h2>{advisor.name}</h2>

@@ -130,13 +130,12 @@
 .founder-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 26px 0; }
 .founder-links a { display: flex; gap: 18px; align-items: center; padding: 18px; background: #fff; border-radius: 14px; font-size: 15px; line-height: 1.45; transition: transform 0.2s, box-shadow 0.2s; }
 .founder-links a:hover { transform: translateY(-3px); box-shadow: 0 16px 30px -18px #0b343770; }
-.founder-links img { flex: none; border-radius: 50%; }
 .founder-links strong, .founder-links b { display: block; }
 .founder-links strong { font-size: 18px; }
 .founder-links b { margin-top: 4px; color: var(--hh-action); }
 .error-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 28px; }
 
-.advisor { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: clamp(28px, 4.5vw, 72px); align-items: start; margin-top: clamp(56px, 6vw, 96px); padding: clamp(24px, 4vw, 60px); border-radius: 18px; background: #0a292e; color: #dbe9e6; scroll-margin-top: 24px; }
+.advisor { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4.5vw, 72px); align-items: start; margin-top: clamp(56px, 6vw, 96px); padding: clamp(24px, 4vw, 60px); border-radius: 18px; background: #0a292e; color: #dbe9e6; scroll-margin-top: 24px; }
 .advisor-full { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
 .advisor img { width: 100%; height: auto; border-radius: 14px; }
 .advisor h2 { margin: 0; color: #fff; font-size: clamp(28px, 3vw, 46px); font-weight: 560; }

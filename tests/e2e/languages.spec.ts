@@ -111,5 +111,12 @@ test("the product section puts the chosen screen in the laptop", async ({ page }
   await tabs.nth(0).click();
   await expect(tabs.nth(0)).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator('.show-screen[data-place="0"] img')).toHaveAttribute("src", /audiogram/);
-  await expect(page.locator("#product")).toContainText("Dr. Hamid Jalilvand");
+});
+
+test("a team photo never stands alone outside the team page", async ({ page }) => {
+  for (const [path, photos] of [["/", 4], ["/about", 4], ["/evidence", 0], ["/research", 0], ["/clinicians", 0], ["/contact", 0]] as const) {
+    await page.goto(path);
+    await expect(page.locator('main img[src*="team"]')).toHaveCount(photos);
+    await expect(page.locator("main")).toContainText("Dr. Hamid Jalilvand");
+  }
 });

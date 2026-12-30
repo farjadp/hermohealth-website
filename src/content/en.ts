@@ -266,10 +266,12 @@ const en = {
   },
   labels: { articles: "Articles", technology: "Technology", "care-program": "Care program", evidence: "Evidence", clinicians: "For clinicians", patients: "For patients", tinnitus: "About tinnitus", about: "About", team: "Team", research: "Research", roadmap: "Roadmap", faq: "FAQ", contact: "Contact", privacy: "Privacy", legal: "Legal notice", accessibility: "Accessibility" },
   team: {
+    meet: "Meet the team",
     eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders and the senior advisor developing HermoHealth, software for tinnitus care.",
     intro: "Three founders with backgrounds in digital health, medical devices, and mental health and wellbeing, guided by a senior researcher in audiology. Each has worked on this project for more than two years.",
     portrait: "Portrait of", linkedin: "on LinkedIn", cta: "About HermoHealth",
     advisor: {
+      line: "Audiologist with a doctorate. First author of a long-term tinnitus study with 974 patients.",
       label: "Scientific advice",
       role: "Senior Advisor and Lead Researcher",
       bio: [
@@ -304,8 +306,9 @@ const en = {
       { title: "A clinician has the last word", body: "The software suggests. A hearing-care professional reviews the plan and approves it." },
       { title: "No hearing aid needed", body: "It runs in the browser with headphones and is not tied to any hearing-aid brand." },
       { title: "One record, start to finish", body: "Hearing test, sound match, plan and follow-up are kept in the same patient record instead of in separate tools." },
+      { title: "Built on published research", body: "It draws on a tinnitus framework published in Scientific Reports in 2024. Our lead researcher is a co-author." },
+      { title: "Patent application filed", body: "Our international application from December 2025 covers the method that measures first and then adjusts the sound." },
     ],
-    science: ["Co-author of the tinnitus framework behind the platform, published in Scientific Reports in 2024.", "Co-applicant of our international patent application, filed in December 2025, for the method that measures and then adjusts the sound."],
   },
   articles: {
     metaTitle: "Tinnitus articles: causes, sleep, sound and care", title: "Tinnitus, explained in plain words.",

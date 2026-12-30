@@ -6,6 +6,7 @@ import { SoundField } from "@/components/visuals";
 import { ResearchPrint } from "@/components/research-print";
 import "./home.css";
 
+import { TeamStrip } from "@/components/team-strip";
 import { ProductSection } from "@/components/product-section";
 import { ArticleCards } from "@/components/article-cards";
 import { RandomThree } from "@/components/random-three";
@@ -86,9 +87,13 @@ export default async function Home({ params }: Props) {
       </section>
       <ResearchPrint />
       <ProductSection lang={lang} />
+      <section className="shell chapter home-team">
+        <div className="chapter-label">05 / {t.labels.team}</div>
+        <TeamStrip lang={lang} />
+      </section>
       <section className="questions shell chapter">
         <div className="chapter-label">
-          05 / {patients.label}
+          06 / {patients.label}
           <EchoDots />
         </div>
         <div className="reader">
@@ -112,7 +117,7 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
       <section className="shell chapter home-articles">
-        <div className="chapter-label">06 / {t.labels.articles}</div>
+        <div className="chapter-label">07 / {t.labels.articles}</div>
         <div className="articles-top">
           <h2>{t.articles.home[0]} <em>{t.articles.home[1]}</em></h2>
           <Link className="text-link" href={href(lang, "/articles")}>{t.articles.all} ↗</Link>

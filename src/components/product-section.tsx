@@ -1,9 +1,5 @@
-import Image from "next/image";
-import Link from "next/link";
 import { getDict } from "@/content";
-import { advisor } from "@/content/links";
 import type { Lang } from "@/content/types";
-import { href } from "@/lib/i18n";
 import { ProductShow } from "./product-show";
 
 const icons = [
@@ -11,11 +7,13 @@ const icons = [
   <path key="1" d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6zM8.500 12l2.500 2.500 4.500-5" />,
   <path key="2" d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z" />,
   <path key="3" d="M4 4h16v16H4zM4 9h16M10 9v11" />,
+  <path key="4" d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14" />,
+  <path key="5" d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h4" />,
 ];
 
-/** Home page: the prototype screens, what sets the product apart, and the researcher behind it. */
+/** Home page: the prototype screens and what sets the product apart. */
 export function ProductSection({ lang }: { lang: Lang }) {
-  const { product: text, team } = getDict(lang).t;
+  const { product: text } = getDict(lang).t;
   return (
     <section className="shell chapter product" id="product">
       <div className="chapter-label">04 / {text.label}</div>
@@ -34,15 +32,6 @@ export function ProductSection({ lang }: { lang: Lang }) {
           </li>
         ))}
       </ul>
-      <aside className="science">
-        <Image src={`/images/team/${advisor.photo}.webp`} alt={`${team.portrait} ${advisor.name}`} width={640} height={640} sizes="180px" />
-        <div>
-          <h3>{advisor.name}</h3>
-          <p className="science-role">{team.advisor.role}</p>
-          <Link className="text-link" href={href(lang, "/team#advisor")}>{team.advisor.more} <span aria-hidden="true">→</span></Link>
-        </div>
-        <ul>{text.science.map((line) => <li key={line}>{line}</li>)}</ul>
-      </aside>
     </section>
   );
 }

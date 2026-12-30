@@ -1,4 +1,4 @@
-/* Home page: product screens, advantages and the researcher behind them. */
+/* Home page: product screens and advantages; the team strip on the home and about pages. */
 .product-top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px clamp(32px, 6vw, 110px); align-items: end; margin-bottom: clamp(32px, 4vw, 60px); }
 .product-top h2 { margin: 0; hyphens: manual; }
 .product-top em { display: block; }
@@ -29,23 +29,27 @@
 .show-tabs .show-text { padding: 4px 6px 0; color: #45606c; font-size: 16px; line-height: 1.5; }
 .show-note { margin: 14px 0 0; color: #4d6570; font-size: 14px; }
 .edge-title { margin: clamp(56px, 6vw, 96px) 0 28px; font-size: clamp(26px, 2.5vw, 38px); font-weight: 560; letter-spacing: -0.035em; }
-.edge { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px clamp(24px, 3vw, 48px); margin: 0; padding: 0; list-style: none; }
+.edge { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px clamp(24px, 4vw, 64px); margin: 0; padding: 0; list-style: none; }
 .edge li { padding-top: 22px; border-top: 1px solid #a9c2bd; }
 .edge svg { width: 34px; height: 34px; color: var(--hh-action); }
 .edge h4 { margin: 14px 0 8px; font-size: 20px; font-weight: 620; line-height: 1.3; letter-spacing: -0.02em; }
 .edge p { margin: 0; color: #3f5864; font-size: 17px; }
-.science { display: grid; grid-template-columns: 148px minmax(0, 1fr) minmax(0, 1.25fr); gap: clamp(20px, 3vw, 48px); align-items: center; margin-top: clamp(40px, 4.5vw, 68px); padding: clamp(20px, 2vw, 30px); border-radius: 18px; background: #0a292e; color: #dbe9e6; }
-.science > img { width: 100%; height: auto; border-radius: 12px; }
-.science h3 { margin: 0; color: #fff; font-size: clamp(24px, 2.2vw, 34px); font-weight: 560; letter-spacing: -0.035em; }
-.science-role { margin: 4px 0 0; color: var(--ice); font-size: 18px; font-weight: 550; }
-.science .text-link { margin-top: 14px; color: var(--ice); }
-.science ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.science li { padding-left: 18px; border-left: 2px solid #4f918a; font-size: 17px; line-height: 1.5; }
-.science :focus-visible { outline-color: var(--ice); }
+.team-strip-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 40px; margin-bottom: clamp(28px, 3vw, 44px); }
+.team-strip-top h2 { margin: 0; font-size: clamp(32px, 3.6vw, 56px); }
+.team-strip-top .text-link { margin: 0 0 8px; }
+.team-strip ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px clamp(16px, 2vw, 32px); margin: 0; padding: 0; list-style: none; }
+.team-photo { display: block; overflow: hidden; margin-bottom: 18px; aspect-ratio: 1; border-radius: 16px; background: #dfeeea; }
+/* The portraits were framed differently: zoom until every head has the same size. */
+.team-photo img { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
+.team-photo[data-person^="saeidreza"] img { transform: scale(1.4); transform-origin: 47% 4%; }
+.team-photo[data-person^="zahra"] img { transform: scale(1.75); transform-origin: 56% 2%; }
+.team-strip h3 { margin: 0; font-size: 20px; font-weight: 620; line-height: 1.3; letter-spacing: -0.02em; }
+.team-strip li p { hyphens: auto; overflow-wrap: break-word; margin: 6px 0 0; color: #3f5864; font-size: 16px; line-height: 1.5; }
+.team-strip li .team-strip-role { margin-top: 2px; color: var(--hh-action); font-weight: 550; }
+.inner-page .team-strip { margin-top: clamp(56px, 6vw, 96px); }
 @media (max-width: 1000px) {
+  .team-strip ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .show-tabs, .edge { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .science { grid-template-columns: 120px minmax(0, 1fr); }
-  .science ul { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
   .product-top { grid-template-columns: minmax(0, 1fr); }
@@ -56,7 +60,6 @@
   .show-tabs button { padding: 8px 8px 16px; }
   .show-tabs strong { font-size: 17px; }
   .edge { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-  .science { grid-template-columns: 92px minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {

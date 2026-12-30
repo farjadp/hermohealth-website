@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AdvisorPanel } from "@/components/advisor-panel";
 import { ArticleCards } from "@/components/article-cards";
+import { TeamStrip } from "@/components/team-strip";
 import { PageArt } from "@/components/page-art";
 import { PageSection } from "@/components/page-section";
 import { Workspace } from "@/components/visit-notes";
@@ -33,7 +34,7 @@ const reading: Partial<Record<PageKey, ArticleKey[]>> = {
   tinnitus: ["causes-of-tinnitus", "when-to-see-a-doctor", "sound-therapy"],
   patients: ["prepare-for-appointment", "hearing-test", "tinnitus-and-sleep"],
 };
-const withAdvisor: PageKey[] = ["about", "evidence", "research", "clinicians"];
+const withAdvisor: PageKey[] = ["evidence", "research", "clinicians"];
 
 export const generateStaticParams = () => pageKeys.map((slug) => ({ slug }));
 
@@ -74,7 +75,6 @@ export default async function InfoPage({ params }: Props) {
           <div className="founder-links">
             {[{ ...founders[0], role: t.team.people[0].role }, { ...advisor, role: t.team.advisor.role }].map((person) => (
               <a key={person.name} href={person.linkedin} target="_blank" rel="noopener noreferrer">
-                <Image src={`/images/team/${person.photo}.webp`} alt="" width={72} height={72} />
                 <span>
                   <strong>{person.name}</strong>
                   {person.role}
@@ -98,6 +98,7 @@ export default async function InfoPage({ params }: Props) {
       {page.sections.map((section, i) => (
         <PageSection key={i} section={section} sources={sources[slug]} newTab={t.common.newTab} />
       ))}
+      {slug === "about" && <TeamStrip lang={lang} link={false} />}
       {withAdvisor.includes(slug) && <AdvisorPanel lang={lang} />}
       {reading[slug] && (
         <section className="read-next">

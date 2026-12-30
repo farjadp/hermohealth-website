@@ -742,6 +742,7 @@ const fi: Dict = {
     accessibility: "Saavutettavuus"
   },
   team: {
+    meet: "Tutustu tiimiin",
     eyebrow: "Tiimimme",
     title: "Ihmiset HermoHealthin takana.",
     description: "Tutustu perustajiin ja vanhempaan neuvonantajaan, jotka kehittävät HermoHealthia, tinnituksen hoidon ohjelmistoa.",
@@ -750,6 +751,7 @@ const fi: Dict = {
     linkedin: "LinkedInissä",
     cta: "Tietoa HermoHealthista",
     advisor: {
+      line: "Audiologi ja tohtori. Ensimmäinen kirjoittaja pitkäaikaisessa tinnitustutkimuksessa, johon osallistui 974 potilasta.",
       label: "Tieteellinen neuvonanto",
       role: "Vanhempi neuvonantaja ja johtava tutkija",
       bio: [
@@ -793,8 +795,9 @@ const fi: Dict = {
       { title: "Ammattilainen päättää", body: "Ohjelmisto ehdottaa. Kuulon ammattilainen tarkistaa suunnitelman ja hyväksyy sen." },
       { title: "Kuulokojetta ei tarvita", body: "Toimii selaimessa kuulokkeilla eikä ole sidottu mihinkään kuulokojemerkkiin." },
       { title: "Samat tiedot alusta loppuun", body: "Kuulontutkimus, äänen sovitus, suunnitelma ja seuranta ovat samoissa potilastiedoissa eivätkä erillisissä ohjelmissa." },
+      { title: "Pohjana julkaistu tutkimus", body: "Taustalla on tinnitusmalli, joka julkaistiin Scientific Reports -lehdessä vuonna 2024. Johtava tutkijamme on yksi sen kirjoittajista." },
+      { title: "Patenttihakemus jätetty", body: "Joulukuussa 2025 jätetty kansainvälinen hakemus koskee menetelmää, joka ensin mittaa ja sitten säätää ääntä." },
     ],
-    science: ["Toinen tekijä alustan taustalla olevassa tinnitusmallissa, joka julkaistiin Scientific Reports -lehdessä vuonna 2024.", "Toinen hakija joulukuussa 2025 jätetyssä kansainvälisessä patenttihakemuksessamme. Se koskee menetelmää, joka mittaa ja säätää sitten ääntä."],
   },
   articles: {
     metaTitle: "Artikkeleita tinnituksesta: syyt, uni, äänet ja hoito", title: "Tinnitus selkokielellä.",

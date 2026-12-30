@@ -742,6 +742,7 @@ const de: Dict = {
     accessibility: "Barrierefreiheit"
   },
   team: {
+    meet: "Das Team kennenlernen",
     eyebrow: "Unser Team",
     title: "Die Menschen hinter HermoHealth.",
     description: "Lernen Sie das Gründungsteam und die Senior-Beratung kennen, die HermoHealth entwickeln, eine Software für die Tinnitus-Versorgung.",
@@ -750,6 +751,7 @@ const de: Dict = {
     linkedin: "auf LinkedIn",
     cta: "Über HermoHealth",
     advisor: {
+      line: "Promoviert in Audiologie. Erstautorschaft einer Langzeitstudie zu Tinnitus mit 974 Patientinnen und Patienten.",
       label: "Wissenschaftliche Beratung",
       role: "Senior-Beratung und Forschungsleitung",
       bio: [
@@ -793,8 +795,9 @@ const de: Dict = {
       { title: "Die Fachkraft entscheidet", body: "Die Software schlägt vor. Eine Fachkraft für Hörversorgung prüft den Plan und gibt ihn frei." },
       { title: "Kein Hörgerät nötig", body: "Läuft im Browser mit Kopfhörern und ist an keine Hörgerätemarke gebunden." },
       { title: "Eine Akte von Anfang bis Ende", body: "Hörtest, Klangabgleich, Plan und Nachsorge liegen in derselben Patientenakte statt in getrennten Programmen." },
+      { title: "Auf veröffentlichter Forschung aufgebaut", body: "Grundlage ist ein Tinnitus-Modell, das 2024 in Scientific Reports erschienen ist. Unsere Forschungsleitung hat daran mitgeschrieben." },
+      { title: "Patentanmeldung eingereicht", body: "Unsere internationale Anmeldung vom Dezember 2025 betrifft das Verfahren, das zuerst misst und dann den Klang anpasst." },
     ],
-    science: ["Mitautor des Tinnitus-Modells, auf dem die Plattform beruht, 2024 in Scientific Reports veröffentlicht.", "Mitanmelder unserer internationalen Patentanmeldung vom Dezember 2025. Sie betrifft das Verfahren, das misst und danach den Klang anpasst."],
   },
   articles: {
     metaTitle: "Artikel über Tinnitus: Ursachen, Schlaf, Klang, Hilfe", title: "Tinnitus, verständlich erklärt.",

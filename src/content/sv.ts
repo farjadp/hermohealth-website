@@ -742,6 +742,7 @@ const sv: Dict = {
     accessibility: "Tillgänglighet"
   },
   team: {
+    meet: "Möt teamet",
     eyebrow: "Vårt team",
     title: "Människorna bakom HermoHealth.",
     description: "Möt grundarna och den seniora rådgivaren som utvecklar HermoHealth, ett program för tinnitusvård.",
@@ -750,6 +751,7 @@ const sv: Dict = {
     linkedin: "på LinkedIn",
     cta: "Om HermoHealth",
     advisor: {
+      line: "Audiolog med doktorsexamen. Försteförfattare till en långtidsstudie om tinnitus med 974 patienter.",
       label: "Vetenskaplig rådgivning",
       role: "Senior rådgivare och ledande forskare",
       bio: [
@@ -793,8 +795,9 @@ const sv: Dict = {
       { title: "Vårdgivaren har sista ordet", body: "Programmet föreslår. En hörselspecialist granskar planen och godkänner den." },
       { title: "Ingen hörapparat behövs", body: "Det körs i webbläsaren med hörlurar och är inte bundet till något hörapparatsmärke." },
       { title: "Samma uppgifter från början till slut", body: "Hörselprov, ljudmatchning, plan och uppföljning finns bland samma patientuppgifter i stället för i olika program." },
+      { title: "Bygger på publicerad forskning", body: "Grunden är en tinnitusmodell som publicerades i Scientific Reports 2024. Vår ledande forskare är en av författarna." },
+      { title: "Patentansökan inlämnad", body: "Vår internationella ansökan från december 2025 gäller metoden som först mäter och sedan justerar ljudet." },
     ],
-    science: ["Medförfattare till den tinnitusmodell som plattformen bygger på, publicerad i Scientific Reports 2024.", "Medsökande i vår internationella patentansökan från december 2025. Den gäller metoden som mäter och sedan justerar ljudet."],
   },
   articles: {
     metaTitle: "Artiklar om tinnitus: orsaker, sömn, ljud och vård", title: "Tinnitus på vanlig svenska.",

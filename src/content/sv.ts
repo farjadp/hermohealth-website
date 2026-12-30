@@ -3,10 +3,11 @@ import type { Dict } from "./en";
 const sv: Dict = {
   pages: {
     technology: {
+      metaTitle: "Program för tinnitusbedömning: så fungerar det",
       eyebrow: "Teknik",
-      title: "Ett sammanhållet sätt att bedöma tinnitus.",
-      description: "Läs om HermoHealths tänkta arbetsflöde och vad vi först vill undersöka.",
-      intro: "HermoHealth utvecklar ett arbetsflöde som knyter ihop strukturerad information från bedömningen, en föreslagen ljudplan och anteckningar från uppföljningen. Den professionella bedömningen står i centrum.",
+      title: "Så är HermoHealth tänkt att fungera.",
+      description: "Hur HermoHealth ska samla bedömning, ljudplan och uppföljning vid tinnitus, och vad vi fortfarande måste testa.",
+      intro: "Vi utvecklar ett program som samlar anteckningar från bedömningen, ljudplanen och uppföljningen på ett ställe. Hörselvårdspersonal granskar varje steg.",
       sections: [
         {
           kind: "steps",
@@ -52,7 +53,7 @@ const sv: Dict = {
           kind: "notice",
           title: "Under utveckling",
           body: [
-            "Detta är prioriteringar för utvärderingen, inte bekräftade resultat."
+            "Det här tänker vi testa. Vi har inte publicerat några resultat."
           ]
         }
       ],
@@ -62,10 +63,11 @@ const sv: Dict = {
       }
     },
     "care-program": {
+      metaTitle: "Vårdförlopp vid tinnitus, från bedömning till uppföljning",
       eyebrow: "Vårdförlopp",
       title: "Från bedömning till uppföljning.",
-      description: "Läs om det föreslagna vårdförloppet för tinnitus under ledning av vårdgivare.",
-      intro: "Det föreslagna arbetsflödet ska hjälpa vårdgivare och patienter att prata om tinnitus på ett mer enhetligt sätt. Det är inget fristående behandlingsprogram och ersätter inte medicinsk vård.",
+      description: "Vårdförloppet vi föreslår vid tinnitus, från första bedömningen till uppföljningen, under ledning av en vårdgivare.",
+      intro: "Vi föreslår ett vårdförlopp där vårdgivare och patient kan ta upp samtalet där de slutade sist. Det är inget behandlingsprogram och ersätter inte medicinsk vård.",
       sections: [
         {
           kind: "steps",
@@ -103,7 +105,7 @@ const sv: Dict = {
             },
             {
               title: "HermoHealth",
-              body: "Är tänkt att hålla ordning på informationen. Det fattar inga beslut."
+              body: "Är tänkt att hålla ordning på informationen. Det fattar inga vårdbeslut."
             }
           ]
         }
@@ -114,10 +116,11 @@ const sv: Dict = {
       }
     },
     clinicians: {
+      metaTitle: "Arbetsyta för tinnitus i hörselvården",
       eyebrow: "För vårdgivare",
       title: "En arbetsyta för hörselvårdspersonal.",
-      description: "Prata med HermoHealth om en visning av prototypen eller ett möjligt pilotprojekt.",
-      intro: "HermoHealth vill koppla ihop dokumentation av bedömningen, en plan som vårdgivaren har granskat och uppföljning. Vi vill förstå var dagens arbetssätt skapar merarbete eller splittrad information.",
+      description: "En arbetsyta för tinnitus under utveckling, för hörselvårdspersonal. Boka en visning av prototypen eller prata med oss om ett pilotprojekt.",
+      intro: "Vi vill hålla ihop dina anteckningar från bedömningen, planen du godkänner och uppföljningen. Först behöver vi lära oss var dagens arbetssätt kostar dig tid.",
       sections: [
         {
           kind: "cards",
@@ -163,7 +166,7 @@ const sv: Dict = {
           kind: "notice",
           title: "Före en klinisk prövning",
           body: [
-            "En klinisk prövning kräver rätt tillstånd och ett överenskommet protokoll."
+            "Vi skulle först behöva rätt tillstånd och ett överenskommet protokoll."
           ]
         }
       ],
@@ -173,14 +176,15 @@ const sv: Dict = {
       }
     },
     evidence: {
+      metaTitle: "Tinnitusforskning och vad vi fortfarande testar",
       eyebrow: "Vetenskap och evidens",
-      title: "Evidensen styr utvecklingen.",
-      description: "Skillnaden mellan forskning om tinnitus och validering av HermoHealths produkt.",
-      intro: "Forskning om tinnitus är en viktig utgångspunkt. Evidens om befintliga vårdmetoder visar däremot inte att HermoHealth fungerar eller har effekt.",
+      title: "Vad som har testats och vad som inte har det.",
+      description: "Vad tinnitusforskningen visar och vilka frågor om HermoHealth som fortfarande är öppna.",
+      intro: "Forskare har studerat tinnitus och tinnitusvård i årtionden. Ingen av de studierna visar att HermoHealth fungerar. Det måste vi fortfarande testa.",
       sections: [
         {
           kind: "table",
-          title: "Vad vi vet och vad vi inte vet",
+          title: "Var HermoHealth står i dag",
           head: [
             "Fråga",
             "Läget i dag",
@@ -241,9 +245,10 @@ const sv: Dict = {
       }
     },
     patients: {
+      metaTitle: "Hjälp vid tinnitus: förbered ditt besök",
       eyebrow: "För patienter",
-      title: "Förstå vilka vårdalternativ som finns vid tinnitus.",
-      description: "Vad HermoHealth-plattformen är tänkt för och var gränserna går.",
+      title: "Hjälp vid tinnitus.",
+      description: "Så förbereder du dig för ett besök om tinnitus, och vad HermoHealth kan och inte kan göra i dag.",
       intro: "Tinnitus påverkar människor på olika sätt. HermoHealth utvecklas som stöd för vård som leds av en vårdgivare. Den här webbplatsen kan inte ställa diagnos eller ge personliga medicinska råd.",
       sections: [
         {
@@ -295,6 +300,7 @@ const sv: Dict = {
       }
     },
     tinnitus: {
+      metaTitle: "Tinnitus: orsaker, vård och när du ska söka hjälp",
       eyebrow: "Om tinnitus",
       title: "Ett ljud som bara du kan höra.",
       description: "Vad tinnitus är, vad det kan bero på, hur det hanteras och när du ska söka vård.",
@@ -352,8 +358,8 @@ const sv: Dict = {
     about: {
       eyebrow: "Om HermoHealth",
       title: "Vi gör tinnitusvården lättare att förstå och följa upp.",
-      description: "Läs om HermoHealths uppdrag och var utvecklingen står i dag.",
-      intro: "Vårt uppdrag är att utveckla digitala verktyg för vårdgivare som knyter ihop bedömning, ljudplan och uppföljning.",
+      description: "Vilka vi är, varför vi arbetar med tinnitusvård och varför vi börjar i Finland.",
+      intro: "Vi bygger ett program för vårdgivare som håller ihop bedömningen, ljudplanen och uppföljningen.",
       sections: [
         {
           kind: "cards",
@@ -361,15 +367,15 @@ const sv: Dict = {
           items: [
             {
               title: "Kliniskt ansvar",
-              body: "Programvaran ska stödja vårdgivarens omdöme, inte ersätta det."
+              body: "Vårdbesluten är vårdgivarens. Vårt program är ett stöd."
             },
             {
               title: "Tydlig evidens",
-              body: "Vi berättar vad som är känt, vad som inte är känt och vad vi tänker testa."
+              body: "Vi berättar vad som har testats och vad som inte har det."
             },
             {
               title: "Tillgängligt för alla",
-              body: "Enkelt språk, läsbar design och flera språk från början."
+              body: "Vi skriver enkelt, och på fyra språk."
             },
             {
               title: "Samarbete",
@@ -394,7 +400,7 @@ const sv: Dict = {
     research: {
       eyebrow: "Forskning och partnerskap",
       title: "Låt oss ta reda på vad som fungerar.",
-      description: "Möjliga forskningssamarbeten och valideringsfrågor för HermoHealth.",
+      description: "Vad vi vill studera om program för tinnitusvård, och hur forskare och mottagningar kan samarbeta med oss.",
       intro: "Vi pratar gärna med hörselvårdspersonal, forskare och testmiljöer för hälsoteknik.",
       sections: [
         {
@@ -441,7 +447,7 @@ const sv: Dict = {
           kind: "notice",
           title: "Läget i dag",
           body: [
-            "Vi söker partner. Sidan ska inte tolkas som att det redan finns partnerskap."
+            "Vi söker partner. Sidan påstår inte att det redan finns partnerskap."
           ]
         }
       ],
@@ -452,7 +458,7 @@ const sv: Dict = {
     },
     roadmap: {
       eyebrow: "Utvecklingsplan",
-      title: "Ett genomtänkt steg i taget.",
+      title: "Vad vi planerar att göra, i ordning.",
       description: "HermoHealths planerade utvecklingssteg, från koncept till bredare användning.",
       intro: "I den här ordningen planerar vi att arbeta. Varje steg beror på vad vi lär oss i det föregående, så vi lovar inga datum.",
       sections: [
@@ -491,7 +497,7 @@ const sv: Dict = {
           kind: "notice",
           title: "Planer kan ändras",
           body: [
-            "Utvecklingsplanen beskriver våra avsikter. Den är inget löfte om tillgänglighet."
+            "Det här har vi för avsikt att göra. Vi kan inte lova att produkten blir tillgänglig."
           ]
         }
       ],
@@ -502,9 +508,9 @@ const sv: Dict = {
     },
     faq: {
       eyebrow: "Frågor och svar",
-      title: "Bra frågor, raka svar.",
+      title: "Frågor och korta svar.",
       description: "Korta svar om HermoHealth, läget i dag, integritet och samarbete.",
-      intro: "Här får du korta svar om vad HermoHealth är i dag och vad det inte är.",
+      intro: "Vad HermoHealth är i dag och vad det inte är.",
       sections: [
         {
           kind: "faq",
@@ -551,8 +557,8 @@ const sv: Dict = {
     },
     contact: {
       eyebrow: "Kontakta HermoHealth",
-      title: "Låt oss börja prata.",
-      description: "Kontakt för yrkesverksamma och forskare som vill nå HermoHealth.",
+      title: "Hör av dig.",
+      description: "Kontakta HermoHealth om en visning, ett pilotprojekt, forskning eller affärsfrågor.",
       intro: "Prata med oss om en visning, ett pilotprojekt på en mottagning, forskning eller allmänna affärsfrågor.",
       sections: [
         {
@@ -727,8 +733,8 @@ const sv: Dict = {
     }
   },
   meta: {
-    title: "HermoHealth – klarhet i tinnitusvården",
-    description: "HermoHealth utvecklar en digital arbetsyta där vårdgivare leder bedömning, planering och uppföljning av tinnitus."
+    title: "HermoHealth: klarhet i tinnitusvården",
+    description: "HermoHealth utvecklar ett program som hjälper hörselvårdspersonal att hålla ihop bedömning, ljudplan och uppföljning vid tinnitus."
   },
   common: {
     skip: "Hoppa till innehållet",
@@ -737,11 +743,12 @@ const sv: Dict = {
     mobileNav: "Mobilmeny",
     openMenu: "Öppna menyn",
     closeMenu: "Stäng menyn",
+    backToTop: "Till toppen", footerInvite: "Berätta vad du arbetar med.",
     getInTouch: "Kontakta oss",
     requestDemo: "Boka en visning",
     language: "Språk",
     tagline: "Klarhet i tinnitusvården.",
-    platform: "En digital hälsoplattform under utveckling, ledd av vårdgivare.",
+    platform: "Ett program för hörselvårdspersonal, under utveckling.",
     product: "Produkt",
     audiences: "Målgrupper",
     company: "Företag",
@@ -779,7 +786,7 @@ const sv: Dict = {
   team: {
     eyebrow: "Vårt team",
     title: "Människorna bakom HermoHealth.",
-    description: "Möt grundarna och den seniora rådgivaren som utvecklar HermoHealth, en arbetsyta för tinnitusvård ledd av vårdgivare.",
+    description: "Möt grundarna och den seniora rådgivaren som utvecklar HermoHealth, ett program för tinnitusvård.",
     intro: "Tre grundare med bakgrund inom digital hälsa, medicinteknik samt psykisk hälsa och välbefinnande, med vägledning av en erfaren forskare i audiologi. Alla har arbetat med projektet i mer än två år.",
     portrait: "Porträtt av",
     linkedin: "på LinkedIn",
@@ -855,7 +862,7 @@ const sv: Dict = {
     }
   },
   widgets: {
-    disclaimer: "Illustrativ prototyp – inga kliniska data",
+    disclaimer: "Illustrativ prototyp. Inga kliniska data.",
     art: {
       forms: [
         "Resonans",

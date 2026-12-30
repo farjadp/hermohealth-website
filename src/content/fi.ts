@@ -3,10 +3,11 @@ import type { Dict } from "./en";
 const fi: Dict = {
   pages: {
     technology: {
+      metaTitle: "Tinnituksen arvioinnin ohjelmisto: näin se toimii",
       eyebrow: "Teknologia",
-      title: "Yhtenäinen tapa arvioida tinnitusta.",
-      description: "Tutustu HermoHealthin suunniteltuun työnkulkuun ja siihen, mitä aiomme ensin tutkia.",
-      intro: "HermoHealth kehittää työnkulkua, joka yhdistää jäsennellyt arviointitiedot, ehdotetun äänisuunnitelman ja seurantamerkinnät. Ammattilaisen arvio pysyy keskiössä.",
+      title: "Näin HermoHealthin on tarkoitus toimia.",
+      description: "Miten HermoHealthin on tarkoitus koota tinnituksen arviointi, äänisuunnitelma ja seuranta, ja mitä meidän on vielä testattava.",
+      intro: "Kehitämme ohjelmistoa, joka pitää arvioinnin tiedot, äänisuunnitelman ja seurantamerkinnät yhdessä paikassa. Kuulonhuollon ammattilainen tarkistaa jokaisen vaiheen.",
       sections: [
         {
           kind: "steps",
@@ -52,7 +53,7 @@ const fi: Dict = {
           kind: "notice",
           title: "Kehitteillä",
           body: [
-            "Nämä ovat arvioinnin painopisteitä, eivät todettuja tuloksia."
+            "Nämä asiat aiomme testata. Emme ole julkaisseet tuloksia."
           ]
         }
       ],
@@ -62,10 +63,11 @@ const fi: Dict = {
       }
     },
     "care-program": {
+      metaTitle: "Tinnituksen hoitopolku arvioinnista seurantaan",
       eyebrow: "Hoitopolku",
       title: "Arvioinnista seurantaan.",
-      description: "Tutustu ehdotettuun ammattilaisen johtamaan tinnituksen hoitopolkuun.",
-      intro: "Ehdotetun työnkulun tarkoitus on auttaa ammattilaisia ja potilaita keskustelemaan tinnituksesta johdonmukaisemmin. Se ei ole itsenäinen hoito-ohjelma eikä korvaa lääketieteellistä hoitoa.",
+      description: "Ehdottamamme tinnituksen hoitopolku ensimmäisestä arvioinnista seurantaan, ammattilaisen johdolla.",
+      intro: "Ehdotamme hoitopolkua, jossa ammattilainen ja potilas voivat jatkaa keskustelua siitä, mihin viimeksi jäätiin. Se ei ole hoito-ohjelma eikä korvaa lääketieteellistä hoitoa.",
       sections: [
         {
           kind: "steps",
@@ -103,7 +105,7 @@ const fi: Dict = {
             },
             {
               title: "HermoHealth",
-              body: "On tarkoitettu pitämään tiedot järjestyksessä. Se ei tee päätöksiä."
+              body: "Pitää tiedot järjestyksessä. Hoitopäätöksiä se ei tee."
             }
           ]
         }
@@ -114,10 +116,11 @@ const fi: Dict = {
       }
     },
     clinicians: {
+      metaTitle: "Tinnitustyötila kuulonhuollon ammattilaisille",
       eyebrow: "Ammattilaisille",
       title: "Työtila kuulonhuollon ammattilaisille.",
-      description: "Keskustele HermoHealthin kanssa prototyypin esittelystä tai mahdollisesta pilotista.",
-      intro: "HermoHealthin tavoitteena on yhdistää arvioinnin kirjaaminen, ammattilaisen tarkistama suunnitelma ja seuranta. Haluamme ymmärtää, missä nykyiset työtavat aiheuttavat lisätyötä tai hajottavat tietoa.",
+      description: "Kehitteillä oleva tinnitustyötila kuulonhuollon ammattilaisille. Pyydä prototyypin esittely tai keskustele pilotista.",
+      intro: "Haluamme pitää arvioinnin kirjaukset, hyväksymäsi suunnitelman ja seurannan yhdessä. Ensin meidän on opittava, missä nykyinen työtapa vie aikaasi.",
       sections: [
         {
           kind: "cards",
@@ -163,7 +166,7 @@ const fi: Dict = {
           kind: "notice",
           title: "Ennen kliinistä tutkimusta",
           body: [
-            "Kliininen tutkimus edellyttäisi asianmukaisia lupia ja sovittua tutkimussuunnitelmaa."
+            "Tarvitsisimme ensin asianmukaiset luvat ja sovitun tutkimussuunnitelman."
           ]
         }
       ],
@@ -173,14 +176,15 @@ const fi: Dict = {
       }
     },
     evidence: {
+      metaTitle: "Tinnitustutkimus ja mitä vielä testaamme",
       eyebrow: "Tiede ja näyttö",
-      title: "Näyttö ohjaa kehitystyötä.",
-      description: "Mitä eroa on tinnitustutkimuksella ja HermoHealthin oman tuotteen validoinnilla.",
-      intro: "Tinnitustutkimus on tärkeä lähtökohta. Nykyisistä hoitomuodoista saatu näyttö ei kuitenkaan osoita, että HermoHealth toimii tai on tehokas.",
+      title: "Mitä on testattu ja mitä ei.",
+      description: "Mitä tinnitustutkimus kertoo ja mitkä HermoHealthia koskevat kysymykset ovat vielä auki.",
+      intro: "Tinnitusta ja sen hoitoa on tutkittu vuosikymmeniä. Yksikään näistä tutkimuksista ei osoita, että HermoHealth toimii. Se meidän on vielä testattava.",
       sections: [
         {
           kind: "table",
-          title: "Mitä tiedämme ja mitä emme",
+          title: "Missä HermoHealth on nyt",
           head: [
             "Kysymys",
             "Tilanne nyt",
@@ -241,9 +245,10 @@ const fi: Dict = {
       }
     },
     patients: {
+      metaTitle: "Apua tinnitukseen: valmistaudu vastaanotolle",
       eyebrow: "Potilaille",
-      title: "Tietoa tinnituksen hoitovaihtoehdoista.",
-      description: "Mihin HermoHealth-alusta on tarkoitettu ja mitkä ovat sen rajat.",
+      title: "Apua tinnitukseen.",
+      description: "Miten valmistaudut tinnitusvastaanotolle ja mitä HermoHealth voi ja ei voi tehdä nyt.",
       intro: "Tinnitus vaikuttaa ihmisiin eri tavoin. HermoHealthia kehitetään ammattilaisen johtaman hoidon tueksi. Tällä verkkosivustolla ei voi diagnosoida tinnitusta eikä saada henkilökohtaisia hoito-ohjeita.",
       sections: [
         {
@@ -295,6 +300,7 @@ const fi: Dict = {
       }
     },
     tinnitus: {
+      metaTitle: "Tinnitus: syyt, hoito ja milloin hakea apua",
       eyebrow: "Tietoa tinnituksesta",
       title: "Ääni, jonka vain sinä kuulet.",
       description: "Mitä tinnitus on, mistä se voi johtua, miten sitä hallitaan ja milloin on hakeuduttava hoitoon.",
@@ -352,8 +358,8 @@ const fi: Dict = {
     about: {
       eyebrow: "Tietoa HermoHealthista",
       title: "Teemme tinnituksen hoidosta helpommin ymmärrettävää ja seurattavaa.",
-      description: "Lue HermoHealthin tehtävästä ja kehitystyön nykyvaiheesta.",
-      intro: "Tehtävämme on kehittää ammattilaisten johtamaan työhön digitaalisia välineitä, jotka yhdistävät arvioinnin, äänisuunnitelman ja seurannan.",
+      description: "Keitä olemme, miksi teemme työtä tinnituksen hoidon parissa ja miksi aloitamme Suomesta.",
+      intro: "Teemme ammattilaisille ohjelmistoa, joka pitää arvioinnin, äänisuunnitelman ja seurannan yhdessä.",
       sections: [
         {
           kind: "cards",
@@ -361,15 +367,15 @@ const fi: Dict = {
           items: [
             {
               title: "Kliininen vastuu",
-              body: "Ohjelmiston tulee tukea ammattilaisen harkintaa, ei korvata sitä."
+              body: "Hoitopäätökset kuuluvat ammattilaiselle. Ohjelmistomme on hänen tukenaan."
             },
             {
               title: "Selkeä näyttö",
-              body: "Kerromme, mitä tiedetään, mitä ei tiedetä ja mitä aiomme testata."
+              body: "Kerromme, mitä on testattu ja mitä ei."
             },
             {
               title: "Kaikkien saavutettavissa",
-              body: "Selkeä kieli, luettava ulkoasu ja useita kieliä alusta alkaen."
+              body: "Kirjoitamme selkeästi ja neljällä kielellä."
             },
             {
               title: "Yhteistyö",
@@ -393,8 +399,8 @@ const fi: Dict = {
     },
     research: {
       eyebrow: "Tutkimus ja kumppanuudet",
-      title: "Selvitetään yhdessä, mikä toimii.",
-      description: "Mahdollinen tutkimusyhteistyö ja HermoHealthin validointikysymykset.",
+      title: "Otetaan selvää, mikä toimii.",
+      description: "Mitä haluamme tutkia tinnituksen hoidon ohjelmistoista ja miten tutkijat ja klinikat voivat tehdä yhteistyötä kanssamme.",
       intro: "Keskustelemme mielellämme kuulonhuollon ammattilaisten, tutkijoiden ja terveysteknologian testiympäristöjen kanssa.",
       sections: [
         {
@@ -441,7 +447,7 @@ const fi: Dict = {
           kind: "notice",
           title: "Tilanne nyt",
           body: [
-            "Etsimme kumppaneita. Tämä sivu ei viittaa olemassa oleviin kumppanuuksiin."
+            "Etsimme kumppaneita. Tällä sivulla ei väitetä, että kumppanuuksia jo olisi."
           ]
         }
       ],
@@ -452,7 +458,7 @@ const fi: Dict = {
     },
     roadmap: {
       eyebrow: "Kehityssuunnitelma",
-      title: "Harkiten, askel kerrallaan.",
+      title: "Mitä aiomme tehdä ja missä järjestyksessä.",
       description: "HermoHealthin suunnitellut kehitysvaiheet konseptista laajempaan käyttöön.",
       intro: "Tässä järjestyksessä aiomme edetä. Jokainen vaihe riippuu siitä, mitä opimme edellisessä, joten emme lupaa päivämääriä.",
       sections: [
@@ -491,7 +497,7 @@ const fi: Dict = {
           kind: "notice",
           title: "Suunnitelmat voivat muuttua",
           body: [
-            "Tämä suunnitelma kuvaa aikomuksiamme. Se ei ole lupaus tuotteen saatavuudesta."
+            "Tätä me aiomme tehdä. Emme voi luvata, että tuote tulee saataville."
           ]
         }
       ],
@@ -502,9 +508,9 @@ const fi: Dict = {
     },
     faq: {
       eyebrow: "Kysymyksiä ja vastauksia",
-      title: "Hyviä kysymyksiä, selkeitä vastauksia.",
+      title: "Kysymyksiä ja lyhyitä vastauksia.",
       description: "Lyhyitä vastauksia HermoHealthista, sen vaiheesta, tietosuojasta ja yhteistyöstä.",
-      intro: "Tässä kerrotaan lyhyesti, mitä HermoHealth tällä hetkellä on ja mitä se ei ole.",
+      intro: "Mitä HermoHealth on nyt ja mitä se ei ole.",
       sections: [
         {
           kind: "faq",
@@ -551,8 +557,8 @@ const fi: Dict = {
     },
     contact: {
       eyebrow: "Yhteys HermoHealthiin",
-      title: "Aloitetaan keskustelu.",
-      description: "Ammattilaisten ja tutkijoiden yhteydenotot HermoHealthille.",
+      title: "Ota yhteyttä.",
+      description: "Ota yhteyttä HermoHealthiin, jos asiasi koskee esittelyä, klinikkapilottia, tutkimusta tai yhteistyötä.",
       intro: "Kerro meille, jos sinua kiinnostaa esittely, klinikkapilotti, tutkimus tai muu yhteistyö.",
       sections: [
         {
@@ -727,8 +733,8 @@ const fi: Dict = {
     }
   },
   meta: {
-    title: "HermoHealth – selkeyttä tinnituksen hoitoon",
-    description: "HermoHealth kehittää ammattilaisten johtamaan työhön digitaalista työtilaa tinnituksen arviointiin, suunnitteluun ja seurantaan."
+    title: "HermoHealth: selkeyttä tinnituksen hoitoon",
+    description: "HermoHealth kehittää ohjelmistoa, jolla kuulonhuollon ammattilaiset voivat pitää tinnituksen arvioinnin, äänisuunnitelman ja seurannan yhdessä."
   },
   common: {
     skip: "Siirry sisältöön",
@@ -737,11 +743,12 @@ const fi: Dict = {
     mobileNav: "Mobiilivalikko",
     openMenu: "Avaa valikko",
     closeMenu: "Sulje valikko",
+    backToTop: "Takaisin ylös", footerInvite: "Kerro meille, minkä parissa työskentelet.",
     getInTouch: "Ota yhteyttä",
     requestDemo: "Pyydä esittely",
     language: "Kieli",
     tagline: "Selkeyttä tinnituksen hoitoon.",
-    platform: "Kehitteillä oleva digitaalinen terveysalusta ammattilaisten johtamaan työhön.",
+    platform: "Ohjelmisto kuulonhuollon ammattilaisille, nyt kehitteillä.",
     product: "Tuote",
     audiences: "Kenelle",
     company: "Yritys",
@@ -779,7 +786,7 @@ const fi: Dict = {
   team: {
     eyebrow: "Tiimimme",
     title: "Ihmiset HermoHealthin takana.",
-    description: "Tutustu perustajiin ja vanhempaan neuvonantajaan, jotka kehittävät HermoHealthia, ammattilaisten johtaman tinnitushoidon työtilaa.",
+    description: "Tutustu perustajiin ja vanhempaan neuvonantajaan, jotka kehittävät HermoHealthia, tinnituksen hoidon ohjelmistoa.",
     intro: "Kolme perustajaa, joiden tausta on digitaalisessa terveydessä, lääkinnällisissä laitteissa sekä mielenterveydessä ja hyvinvoinnissa. Heitä ohjaa kokenut audiologian tutkija. Jokainen on työskennellyt tässä hankkeessa yli kaksi vuotta.",
     portrait: "Henkilökuva:",
     linkedin: "LinkedInissä",
@@ -855,7 +862,7 @@ const fi: Dict = {
     }
   },
   widgets: {
-    disclaimer: "Havainnollistava prototyyppi – ei kliinistä tietoa",
+    disclaimer: "Havainnollistava prototyyppi. Ei kliinistä tietoa.",
     art: {
       forms: [
         "Resonanssi",

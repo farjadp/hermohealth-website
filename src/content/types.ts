@@ -17,6 +17,8 @@ export type Section = {
   rows?: string[][];
 };
 export type Page = {
+  /** Search title. The eyebrow is used without it. */
+  metaTitle?: string;
   eyebrow: string;
   title: string;
   description: string;

@@ -12,6 +12,8 @@ import { advisor, founders, sources } from "@/content/links";
 import { pageKeys, type PageKey } from "@/content/types";
 import { href } from "@/lib/i18n";
 import { contactEmail, pageMetadata } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageData } from "@/lib/structured-data";
 
 type Props = { params: Promise<{ lang: string; slug: string }> };
 
@@ -34,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang: value, slug } = await params;
   if (!isPage(slug)) return {};
   const { lang, t } = getDict(value);
-  return pageMetadata(lang, `/${slug}`, t.pages[slug].eyebrow, t.pages[slug].description);
+  return pageMetadata(lang, `/${slug}`, t.pages[slug].metaTitle ?? t.pages[slug].eyebrow, t.pages[slug].description);
 }
 
 export default async function InfoPage({ params }: Props) {
@@ -46,6 +48,7 @@ export default async function InfoPage({ params }: Props) {
   const photo = photos[slug];
   return (
     <main id="main-content" className="shell inner-page">
+      <JsonLd data={pageData(lang, slug, page)} />
       <div className={photo || slug === "patients" ? "page-head" : "page-head with-art"}>
         <div>
           <p className="eyebrow">{page.eyebrow}</p>

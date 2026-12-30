@@ -2,10 +2,11 @@ import type { Pages } from "./types";
 
 const pages: Pages = {
   technology: {
+    metaTitle: "Tinnitus assessment software: how it works",
     eyebrow: "Technology",
-    title: "A connected approach to tinnitus assessment.",
-    description: "Explore the intended HermoHealth workflow and its validation priorities.",
-    intro: "HermoHealth is developing a workflow that links structured assessment information, proposed sound planning and follow-up records. Professional review stays at the centre.",
+    title: "How HermoHealth is meant to work.",
+    description: "How the HermoHealth workspace is meant to handle tinnitus assessment, sound plans and follow-up, and what we still have to test.",
+    intro: "We are developing software that keeps assessment notes, sound plans and follow-up records in one place. A hearing-care professional reviews every step.",
     sections: [
       { kind: "steps", title: "How the information is meant to flow", items: [
         { title: "Information comes in", body: "The clinician’s findings, the person’s own description and questionnaire answers are kept in one structured record." },
@@ -18,15 +19,16 @@ const pages: Pages = {
         { title: "Usability", body: "Can clinicians find the information they need during a normal appointment?" },
         { title: "Safety and privacy", body: "Which safeguards are needed for sound levels, personal data and access?" },
       ] },
-      { kind: "notice", title: "In development", body: ["These are evaluation priorities, not established performance results."] },
+      { kind: "notice", title: "In development", body: ["This is what we plan to test. We have not published any performance results."] },
     ],
     cta: { label: "Request a demo", href: "/contact#demo" },
   },
   "care-program": {
+    metaTitle: "Tinnitus care, from assessment to follow-up",
     eyebrow: "Care program",
     title: "From assessment to follow-up.",
-    description: "Learn about the proposed clinician-led tinnitus care workflow.",
-    intro: "The proposed workflow is designed to help clinicians and patients discuss tinnitus more consistently. It is not a standalone treatment program or a substitute for medical care.",
+    description: "The tinnitus care process we propose, from the first assessment to follow-up, led by a clinician.",
+    intro: "We propose a care process in which clinicians and patients can pick up the conversation where they left it. It is not a treatment program, and it does not replace medical care.",
     sections: [
       { kind: "steps", title: "Four stages, one shared record", items: [
         { title: "Assess", body: "The clinician organizes findings and records how the person describes their tinnitus." },
@@ -37,16 +39,17 @@ const pages: Pages = {
       { kind: "cards", title: "Who does what", items: [
         { title: "The person with tinnitus", body: "Describes daily life, asks questions and takes part in decisions." },
         { title: "The clinician", body: "Assesses, explains, and remains responsible for clinical decisions." },
-        { title: "HermoHealth", body: "Is intended to keep the information organized. It does not make the decision." },
+        { title: "HermoHealth", body: "Is meant to keep the information in order. It makes no clinical decisions." },
       ] },
     ],
     cta: { label: "Explore the clinician workflow", href: "/clinicians" },
   },
   clinicians: {
+    metaTitle: "Tinnitus workspace for hearing-care professionals",
     eyebrow: "For clinicians",
     title: "A workspace for hearing-care professionals.",
-    description: "Discuss a prototype demo or potential validation pilot with HermoHealth.",
-    intro: "HermoHealth aims to connect assessment documentation, clinician-reviewed planning and follow-up. We want to understand where today’s workflows create extra work or scattered information.",
+    description: "A tinnitus workspace in development for hearing-care professionals. Ask us for a prototype demo or talk to us about a pilot.",
+    intro: "We want to keep your assessment notes, the plan you approve and the follow-up together. First we need to learn where today’s way of working costs you time.",
     sections: [
       { kind: "cards", title: "Where it is meant to help", items: [
         { title: "Before the appointment", body: "See the earlier record and the open questions in one place." },
@@ -59,17 +62,18 @@ const pages: Pages = {
         { title: "Agreed protocol", body: "Roles, data protection, ethics and approvals are settled before anything starts." },
         { title: "Evaluation", body: "Results are reviewed openly, including what did not work." },
       ] },
-      { kind: "notice", title: "Before any clinical investigation", body: ["A clinical investigation would depend on the appropriate approvals and an agreed protocol."] },
+      { kind: "notice", title: "Before any clinical investigation", body: ["We would need the right approvals and an agreed protocol first."] },
     ],
     cta: { label: "Discuss a pilot", href: "/contact#pilot" },
   },
   evidence: {
+    metaTitle: "Tinnitus research and what we still test",
     eyebrow: "Science and evidence",
-    title: "Evidence guides development.",
-    description: "Understand the difference between tinnitus research and HermoHealth product validation.",
-    intro: "Tinnitus research is an important starting point. Evidence about existing care approaches does not establish the performance or effectiveness of HermoHealth.",
+    title: "What has been tested, and what has not.",
+    description: "What tinnitus research shows, and which questions about HermoHealth are still open.",
+    intro: "Researchers have studied tinnitus and its care for decades. None of those studies shows that HermoHealth works. We still have to test that.",
     sections: [
-      { kind: "table", title: "What we know and what we do not", head: ["Question", "Status today", "Next step"], rows: [
+      { kind: "table", title: "Where HermoHealth stands today", head: ["Question", "Status today", "Next step"], rows: [
         ["Do repeated measurements agree?", "Not established", "Repeat-measurement study against a reference method"],
         ["Can clinicians use it in daily work?", "Not established", "Usability sessions with fictional records"],
         ["Is it safe, and is data protected?", "Under design", "Risk and data-protection review before any pilot"],
@@ -85,9 +89,10 @@ const pages: Pages = {
     cta: { label: "Discuss research collaboration", href: "/contact#research" },
   },
   patients: {
+    metaTitle: "Help with tinnitus: prepare for your visit",
     eyebrow: "For patients",
-    title: "Understanding your tinnitus care options.",
-    description: "Learn about the intended role and limits of the HermoHealth platform.",
+    title: "Getting help with tinnitus.",
+    description: "How to prepare for a tinnitus appointment, and what HermoHealth can and cannot do for you today.",
     intro: "Tinnitus affects people in different ways. HermoHealth is being developed to support care led by a clinician. This website cannot diagnose tinnitus or give personal medical advice.",
     sections: [
       { kind: "steps", title: "Preparing for an appointment", items: [
@@ -105,6 +110,7 @@ const pages: Pages = {
     cta: { label: "Read about tinnitus", href: "/tinnitus" },
   },
   tinnitus: {
+    metaTitle: "Tinnitus: causes, care and when to get help",
     eyebrow: "About tinnitus",
     title: "A sound that only you can hear.",
     description: "What tinnitus is, what can cause it, how it is managed and when to seek medical help.",
@@ -125,13 +131,13 @@ const pages: Pages = {
   about: {
     eyebrow: "About HermoHealth",
     title: "Making tinnitus care easier to understand and review.",
-    description: "Learn about the mission and current development status of HermoHealth.",
-    intro: "Our mission is to develop clinician-led digital tools that connect assessment, sound planning and follow-up.",
+    description: "Who we are, why we work on tinnitus care and why we are starting in Finland.",
+    intro: "We build software for clinicians that keeps the assessment, the sound plan and the follow-up together.",
     sections: [
       { kind: "cards", title: "What we value", items: [
-        { title: "Clinical responsibility", body: "Software should support the professional’s judgment. It should not replace it." },
-        { title: "Clear evidence", body: "We say what is known, what is not known and what we plan to test." },
-        { title: "Access for everyone", body: "Plain language, readable design and several languages from the start." },
+        { title: "Clinical responsibility", body: "Clinical decisions belong to the professional. Our software is there to support them." },
+        { title: "Clear evidence", body: "We tell you what has been tested and what has not." },
+        { title: "Access for everyone", body: "We write in plain language, and in four languages." },
         { title: "Working together", body: "We want to learn from clinicians, researchers and people who live with tinnitus." },
       ] },
       { kind: "text", title: "Why Finland", body: ["HermoHealth is being set up as a new startup in Finland by three co-founders. Finland is our intended first market and the place where we want to validate our work.", "We aim to learn from hearing-care professionals and research organizations there before we grow further."] },
@@ -140,9 +146,9 @@ const pages: Pages = {
   },
   research: {
     eyebrow: "Research and partnerships",
-    title: "Let’s investigate what works.",
-    description: "Explore potential research collaboration and validation questions for HermoHealth.",
-    intro: "We welcome discussions with hearing-care professionals, researchers and health technology testbeds.",
+    title: "Let’s find out what works.",
+    description: "The questions we want to study about tinnitus care software, and how researchers and clinics can work with us.",
+    intro: "We would like to hear from hearing-care professionals, researchers and health technology testbeds.",
     sections: [
       { kind: "cards", title: "Questions we want to study", items: [
         { title: "Repeatability", body: "Would a second measurement agree with the first?" },
@@ -155,13 +161,13 @@ const pages: Pages = {
         { title: "Protocol", body: "Safety, ethics and regulatory requirements are written down and approved." },
         { title: "Open review", body: "Results are discussed with everyone who took part." },
       ] },
-      { kind: "notice", title: "Current status", body: ["We are looking for partners. No existing partnership is implied."] },
+      { kind: "notice", title: "Current status", body: ["We are looking for partners. This page does not claim any existing partnership."] },
     ],
     cta: { label: "Discuss research collaboration", href: "/contact#research" },
   },
   roadmap: {
     eyebrow: "Development roadmap",
-    title: "One careful step at a time.",
+    title: "What we plan to do, in order.",
     description: "See the planned development stages of HermoHealth, from concept to wider use.",
     intro: "This is the order in which we plan to work. Each stage depends on what we learn in the one before it, so we do not promise dates.",
     sections: [
@@ -172,15 +178,15 @@ const pages: Pages = {
         { tag: "Later", title: "Pilot in Finland", body: "A small pilot with a clinic, after the necessary approvals and agreements." },
         { tag: "Later", title: "Wider use", body: "Only if the evidence supports it and regulatory requirements are met." },
       ] },
-      { kind: "notice", title: "Plans can change", body: ["This roadmap describes intentions. It is not a promise of availability."] },
+      { kind: "notice", title: "Plans can change", body: ["This is what we intend to do. We cannot promise that the product will become available."] },
     ],
     cta: { label: "Take part in a pilot", href: "/contact#pilot" },
   },
   faq: {
     eyebrow: "Questions and answers",
-    title: "Good questions, plain answers.",
+    title: "Questions and short answers.",
     description: "Short answers about HermoHealth, its status, privacy and collaboration.",
-    intro: "These are short answers about what HermoHealth is today and what it is not.",
+    intro: "What HermoHealth is today, and what it is not.",
     sections: [
       { kind: "faq", items: [
         { title: "What is HermoHealth?", body: "A digital workspace in development. It is intended to help hearing-care professionals organize tinnitus assessment, planning and follow-up." },
@@ -197,8 +203,8 @@ const pages: Pages = {
   },
   contact: {
     eyebrow: "Contact HermoHealth",
-    title: "Start a conversation.",
-    description: "Professional and research inquiries for HermoHealth.",
+    title: "Get in touch.",
+    description: "Contact HermoHealth about a demo, a clinic pilot, research or business questions.",
     intro: "Talk to us about a demo, a clinic pilot, research or general business questions.",
     sections: [
       { kind: "cards", title: "What to tell us", items: [
@@ -254,11 +260,12 @@ const pages: Pages = {
 
 const en = {
   pages,
-  meta: { title: "HermoHealth — Clarity in tinnitus care", description: "HermoHealth is developing a clinician-led digital workspace for tinnitus assessment, planning and follow-up." },
+  meta: { title: "HermoHealth: clarity in tinnitus care", description: "HermoHealth is developing software that helps hearing-care professionals keep tinnitus assessments, sound plans and follow-up notes together." },
   common: {
     skip: "Skip to content", home: "HermoHealth home", primaryNav: "Primary", mobileNav: "Mobile", openMenu: "Open menu", closeMenu: "Close menu",
+    backToTop: "Back to top", footerInvite: "Tell us what you are working on.",
     getInTouch: "Get in touch", requestDemo: "Request a demo", language: "Language",
-    tagline: "Clarity in tinnitus care.", platform: "A developing clinician-led digital health platform.",
+    tagline: "Clarity in tinnitus care.", platform: "Software for hearing-care professionals, now in development.",
     product: "Product", audiences: "Audiences", company: "Company", information: "Information",
     inDevelopment: "Information about a product in development", madeBy: "Website made by", newTab: "opens in a new tab",
     sampleTitle: "Explore a sample record", sampleText: "Switch between visits to see how a clinician could trace a decision back to an earlier conversation. Choose “Show context” to see the reasoning behind each note.",
@@ -267,7 +274,7 @@ const en = {
   },
   labels: { technology: "Technology", "care-program": "Care program", evidence: "Evidence", clinicians: "For clinicians", patients: "For patients", tinnitus: "About tinnitus", about: "About", team: "Team", research: "Research", roadmap: "Roadmap", faq: "FAQ", contact: "Contact", privacy: "Privacy", legal: "Legal notice", accessibility: "Accessibility" },
   team: {
-    eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders and the senior advisor developing HermoHealth, a clinician-led workspace for tinnitus care.",
+    eyebrow: "Our team", title: "The people behind HermoHealth.", description: "Meet the founders and the senior advisor developing HermoHealth, software for tinnitus care.",
     intro: "Three founders with backgrounds in digital health, medical devices, and mental health and wellbeing, guided by a senior researcher in audiology. Each has worked on this project for more than two years.",
     portrait: "Portrait of", linkedin: "on LinkedIn", cta: "About HermoHealth",
     advisor: {
@@ -300,10 +307,10 @@ const en = {
     closing: { title: ["Have a question", "worth studying?"], research: "Discuss research" },
   },
   widgets: {
-    disclaimer: "Illustrative prototype concept — not clinical data",
+    disclaimer: "Illustrative prototype. Not clinical data.",
     art: { forms: ["Resonance", "Interference", "Phase shift", "Listening"], fig: "Fig.", play: "Play animation", pause: "Pause animation", prev: "Previous artwork", next: "Next artwork" },
     care: { label: "Care program", title: ["It starts with", "listening."], text: "What someone tells a clinician at the first visit can matter months later. Here’s how we propose keeping that conversation going.", alt: "A woman beside a lake", group: "Preview a care stage", preview: "Preview", link: "Explore the care program", steps: [
-      { field: "First visit", note: "Two settings came up in conversation — work meetings and quiet evenings at home.", title: "Assess and understand", description: "Start with how the person describes their tinnitus. Keep that account alongside the clinician’s findings." },
+      { field: "First visit", note: "Two settings came up: work meetings and quiet evenings at home.", title: "Assess and understand", description: "Start with how the person describes their tinnitus. Keep that account alongside the clinician’s findings." },
       { field: "Plan review", note: "The clinician kept work and home separate so each setting could be revisited.", title: "Review and plan", description: "The clinician reviews possible sound plans with the patient and records why they chose a particular approach." },
       { field: "Discussion list", note: "At the next visit, check whether the original work and home routines still apply.", title: "Manage with guidance", description: "Agree on what to discuss next and which decisions need professional review." },
       { field: "Follow-up note", note: "A new shift pattern came up. The previous evening routine is still on file.", title: "Follow up", description: "Return to the previous plan, document changes and decide together what to revisit." },

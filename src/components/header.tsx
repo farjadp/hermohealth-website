@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { barePath } from "@/lib/i18n";
 import { useI18n } from "./i18n";
-import { LanguageSwitch } from "./language-switch";
+import { LanguageMenu, LanguageRow } from "./language-switch";
 
 const navigation = ["technology", "care-program", "evidence", "clinicians", "about", "team"] as const;
 const mobileOnly = ["patients", "tinnitus", "research", "roadmap", "faq", "contact"] as const;
@@ -57,7 +57,7 @@ export function Header() {
             </Link>
           ))}
         </nav>
-        <LanguageSwitch className="header-languages" />
+        <LanguageMenu />
         <Link className="button button-primary header-cta" href={to("/contact")}>
           {t.common.getInTouch} <span aria-hidden="true">↗</span>
         </Link>
@@ -99,7 +99,7 @@ export function Header() {
         >
           {t.common.requestDemo} <span aria-hidden="true">→</span>
         </Link>
-        <LanguageSwitch />
+        <LanguageRow />
       </nav>
     </header>
   );

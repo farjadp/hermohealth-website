@@ -53,10 +53,12 @@ test("internal links work in every language and stay in it", async ({ page, requ
 test("the language switch keeps the page, and /en has one address", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/team");
-  await page.locator("header .header-languages").getByRole("link", { name: "FI, Suomi" }).click();
+  await page.locator(".language-menu button").click();
+  await page.locator(".language-menu").getByRole("link", { name: "Suomi" }).click();
   await expect(page).toHaveURL(/\/fi\/team$/);
   await expect(page.locator("html")).toHaveAttribute("lang", "fi");
-  await page.locator("header .header-languages").getByRole("link", { name: "EN, English" }).click();
+  await page.locator(".language-menu button").click();
+  await page.locator(".language-menu").getByRole("link", { name: "English" }).click();
   await expect(page).toHaveURL(/[^n]\/team$/);
   await page.goto("/en/team");
   await expect(page).toHaveURL(/\d\/team$/);

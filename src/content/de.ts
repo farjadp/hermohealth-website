@@ -3,10 +3,11 @@ import type { Dict } from "./en";
 const de: Dict = {
   pages: {
     technology: {
+      metaTitle: "Software für die Tinnitus-Diagnostik: so funktioniert sie",
       eyebrow: "Technologie",
-      title: "Ein verbundener Ansatz für die Tinnitus-Diagnostik.",
-      description: "Der geplante Arbeitsablauf von HermoHealth und was wir zuerst prüfen wollen.",
-      intro: "HermoHealth entwickelt einen Arbeitsablauf, der strukturierte Befunde, einen vorgeschlagenen Klangplan und Notizen aus der Verlaufskontrolle verbindet. Die fachliche Beurteilung bleibt im Mittelpunkt.",
+      title: "So soll HermoHealth funktionieren.",
+      description: "Wie HermoHealth Befunde, Klangplan und Verlaufskontrolle bei Tinnitus zusammenhalten soll und was wir noch prüfen müssen.",
+      intro: "Wir entwickeln eine Software, die Befunde, Klangplan und Verlaufsnotizen an einem Ort zusammenhält. Eine Fachperson für Hörversorgung prüft jeden Schritt.",
       sections: [
         {
           kind: "steps",
@@ -52,7 +53,7 @@ const de: Dict = {
           kind: "notice",
           title: "In Entwicklung",
           body: [
-            "Dies sind Schwerpunkte der Prüfung, keine nachgewiesenen Ergebnisse."
+            "Das wollen wir prüfen. Ergebnisse haben wir noch nicht veröffentlicht."
           ]
         }
       ],
@@ -62,10 +63,11 @@ const de: Dict = {
       }
     },
     "care-program": {
+      metaTitle: "Versorgungsweg bei Tinnitus, von Untersuchung bis Verlauf",
       eyebrow: "Versorgungsweg",
       title: "Von der Untersuchung bis zur Verlaufskontrolle.",
-      description: "Der vorgeschlagene, fachlich geleitete Versorgungsweg bei Tinnitus.",
-      intro: "Der vorgeschlagene Ablauf soll Fachpersonen und Patientinnen und Patienten helfen, einheitlicher über Tinnitus zu sprechen. Er ist kein eigenständiges Behandlungsprogramm und ersetzt keine medizinische Versorgung.",
+      description: "Unser Vorschlag für den Versorgungsweg bei Tinnitus: fachlich geleitet, von der ersten Untersuchung bis zur Verlaufskontrolle.",
+      intro: "Wir schlagen einen Ablauf vor, bei dem beide Seiten das Gespräch dort fortsetzen können, wo es beim letzten Termin aufgehört hat. Er ist kein Behandlungsprogramm und ersetzt keine medizinische Versorgung.",
       sections: [
         {
           kind: "steps",
@@ -103,7 +105,7 @@ const de: Dict = {
             },
             {
               title: "HermoHealth",
-              body: "Soll die Informationen geordnet halten. Es trifft keine Entscheidungen."
+              body: "Soll die Informationen geordnet halten. Klinische Entscheidungen trifft es nicht."
             }
           ]
         }
@@ -114,10 +116,11 @@ const de: Dict = {
       }
     },
     clinicians: {
+      metaTitle: "Tinnitus-Arbeitsbereich für Fachpersonen",
       eyebrow: "Für Fachpersonen",
       title: "Ein Arbeitsbereich für Fachpersonen der Hörversorgung.",
-      description: "Sprechen Sie mit HermoHealth über eine Prototyp-Demo oder ein mögliches Pilotprojekt.",
-      intro: "HermoHealth will die Dokumentation der Untersuchung, eine fachlich geprüfte Planung und die Verlaufskontrolle verbinden. Wir möchten verstehen, wo heutige Abläufe Mehrarbeit verursachen oder Informationen verstreuen.",
+      description: "Ein Arbeitsbereich für die Tinnitus-Versorgung, noch in Entwicklung. Fragen Sie nach einer Demo oder sprechen Sie mit uns über ein Pilotprojekt.",
+      intro: "Wir wollen Ihre Befunde, den von Ihnen freigegebenen Plan und die Verlaufskontrolle zusammenhalten. Zuerst müssen wir lernen, wo die heutigen Abläufe Sie Zeit kosten.",
       sections: [
         {
           kind: "cards",
@@ -163,7 +166,7 @@ const de: Dict = {
           kind: "notice",
           title: "Vor jeder klinischen Prüfung",
           body: [
-            "Eine klinische Prüfung würde die passenden Genehmigungen und einen vereinbarten Prüfplan voraussetzen."
+            "Dafür bräuchten wir zuerst die passenden Genehmigungen und einen vereinbarten Prüfplan."
           ]
         }
       ],
@@ -173,14 +176,15 @@ const de: Dict = {
       }
     },
     evidence: {
+      metaTitle: "Tinnitus-Forschung und was wir noch prüfen",
       eyebrow: "Wissenschaft und Evidenz",
-      title: "Evidenz leitet die Entwicklung.",
-      description: "Der Unterschied zwischen Tinnitus-Forschung und der Validierung des HermoHealth-Produkts.",
-      intro: "Die Tinnitus-Forschung ist ein wichtiger Ausgangspunkt. Evidenz zu bestehenden Versorgungsansätzen belegt aber nicht, dass HermoHealth funktioniert oder wirksam ist.",
+      title: "Was geprüft ist und was nicht.",
+      description: "Was die Tinnitus-Forschung zeigt und welche Fragen zu HermoHealth noch offen sind.",
+      intro: "Tinnitus und seine Versorgung werden seit Jahrzehnten erforscht. Keine dieser Studien zeigt, dass HermoHealth funktioniert. Das müssen wir erst noch prüfen.",
       sections: [
         {
           kind: "table",
-          title: "Was wir wissen und was nicht",
+          title: "Wo HermoHealth heute steht",
           head: [
             "Frage",
             "Stand heute",
@@ -241,9 +245,10 @@ const de: Dict = {
       }
     },
     patients: {
+      metaTitle: "Hilfe bei Tinnitus: den Termin vorbereiten",
       eyebrow: "Für Patientinnen und Patienten",
-      title: "Ihre Möglichkeiten bei Tinnitus verstehen.",
-      description: "Wofür die HermoHealth-Plattform gedacht ist und wo ihre Grenzen liegen.",
+      title: "Hilfe bei Tinnitus.",
+      description: "Wie Sie sich auf einen Termin wegen Tinnitus vorbereiten und was HermoHealth heute kann und nicht kann.",
       intro: "Tinnitus wirkt sich bei jedem Menschen anders aus. HermoHealth wird entwickelt, um eine fachlich geleitete Versorgung zu unterstützen. Diese Website kann keinen Tinnitus diagnostizieren und keine persönliche medizinische Beratung geben.",
       sections: [
         {
@@ -295,6 +300,7 @@ const de: Dict = {
       }
     },
     tinnitus: {
+      metaTitle: "Tinnitus: Ursachen, Hilfe und wann zum Arzt",
       eyebrow: "Über Tinnitus",
       title: "Ein Geräusch, das nur Sie hören.",
       description: "Was Tinnitus ist, welche Ursachen er haben kann, wie man damit umgeht und wann Sie ärztliche Hilfe brauchen.",
@@ -352,8 +358,8 @@ const de: Dict = {
     about: {
       eyebrow: "Über HermoHealth",
       title: "Wir machen die Tinnitus-Versorgung verständlicher und besser nachvollziehbar.",
-      description: "Die Aufgabe von HermoHealth und der heutige Stand der Entwicklung.",
-      intro: "Unsere Aufgabe ist es, digitale Werkzeuge für Fachpersonen zu entwickeln, die Untersuchung, Klangplan und Verlaufskontrolle verbinden.",
+      description: "Wer wir sind, warum wir an der Tinnitus-Versorgung arbeiten und warum wir in Finnland beginnen.",
+      intro: "Wir entwickeln Software für Fachpersonen, die Untersuchung, Klangplan und Verlaufskontrolle zusammenhält.",
       sections: [
         {
           kind: "cards",
@@ -361,15 +367,15 @@ const de: Dict = {
           items: [
             {
               title: "Klinische Verantwortung",
-              body: "Software soll das Urteil der Fachperson unterstützen, nicht ersetzen."
+              body: "Klinische Entscheidungen trifft die Fachperson. Unsere Software hilft ihr dabei."
             },
             {
               title: "Klare Evidenz",
-              body: "Wir sagen, was bekannt ist, was nicht bekannt ist und was wir prüfen wollen."
+              body: "Wir sagen, was geprüft ist und was nicht."
             },
             {
               title: "Zugang für alle",
-              body: "Einfache Sprache, gut lesbare Gestaltung und mehrere Sprachen von Anfang an."
+              body: "Wir schreiben einfach und in vier Sprachen."
             },
             {
               title: "Zusammenarbeit",
@@ -394,7 +400,7 @@ const de: Dict = {
     research: {
       eyebrow: "Forschung und Partnerschaften",
       title: "Finden wir heraus, was funktioniert.",
-      description: "Mögliche Forschungskooperationen und Validierungsfragen für HermoHealth.",
+      description: "Was wir an Software für die Tinnitus-Versorgung untersuchen wollen und wie Forschende und Kliniken mitarbeiten können.",
       intro: "Wir freuen uns auf Gespräche mit Fachpersonen der Hörversorgung, Forschenden und Testumgebungen für Gesundheitstechnologie.",
       sections: [
         {
@@ -441,7 +447,7 @@ const de: Dict = {
           kind: "notice",
           title: "Stand heute",
           body: [
-            "Wir suchen Partner. Daraus ist keine bestehende Partnerschaft abzuleiten."
+            "Wir suchen Partner. Diese Seite behauptet keine bestehende Partnerschaft."
           ]
         }
       ],
@@ -452,7 +458,7 @@ const de: Dict = {
     },
     roadmap: {
       eyebrow: "Entwicklungsplan",
-      title: "Sorgfältig, Schritt für Schritt.",
+      title: "Was wir vorhaben, der Reihe nach.",
       description: "Die geplanten Entwicklungsschritte von HermoHealth, vom Konzept bis zur breiteren Nutzung.",
       intro: "In dieser Reihenfolge wollen wir arbeiten. Jeder Schritt hängt davon ab, was wir im vorherigen lernen. Deshalb versprechen wir keine Termine.",
       sections: [
@@ -491,7 +497,7 @@ const de: Dict = {
           kind: "notice",
           title: "Pläne können sich ändern",
           body: [
-            "Dieser Plan beschreibt unsere Absichten. Er ist kein Versprechen, dass das Produkt verfügbar sein wird."
+            "Das haben wir vor. Wir können nicht versprechen, dass das Produkt verfügbar sein wird."
           ]
         }
       ],
@@ -502,9 +508,9 @@ const de: Dict = {
     },
     faq: {
       eyebrow: "Fragen und Antworten",
-      title: "Gute Fragen, klare Antworten.",
+      title: "Fragen und kurze Antworten.",
       description: "Kurze Antworten zu HermoHealth, zum Stand der Entwicklung, zum Datenschutz und zur Zusammenarbeit.",
-      intro: "Hier lesen Sie kurz, was HermoHealth heute ist und was nicht.",
+      intro: "Was HermoHealth heute ist und was nicht.",
       sections: [
         {
           kind: "faq",
@@ -551,8 +557,8 @@ const de: Dict = {
     },
     contact: {
       eyebrow: "Kontakt zu HermoHealth",
-      title: "Kommen wir ins Gespräch.",
-      description: "Anfragen von Fachpersonen und Forschenden an HermoHealth.",
+      title: "Schreiben Sie uns.",
+      description: "Kontakt zu HermoHealth: Demo, Pilotprojekt, Forschung und geschäftliche Fragen.",
       intro: "Sprechen Sie mit uns über eine Demo, ein Pilotprojekt in Ihrer Klinik, Forschung oder allgemeine geschäftliche Fragen.",
       sections: [
         {
@@ -727,8 +733,8 @@ const de: Dict = {
     }
   },
   meta: {
-    title: "HermoHealth – Klarheit in der Tinnitus-Versorgung",
-    description: "HermoHealth entwickelt einen digitalen, fachlich geleiteten Arbeitsbereich für Untersuchung, Planung und Verlaufskontrolle bei Tinnitus."
+    title: "HermoHealth: Klarheit in der Tinnitus-Versorgung",
+    description: "HermoHealth entwickelt Software, mit der Fachpersonen der Hörversorgung Befunde, Klangpläne und Verlaufsnotizen bei Tinnitus zusammenhalten."
   },
   common: {
     skip: "Zum Inhalt springen",
@@ -737,11 +743,12 @@ const de: Dict = {
     mobileNav: "Mobiles Menü",
     openMenu: "Menü öffnen",
     closeMenu: "Menü schließen",
+    backToTop: "Nach oben", footerInvite: "Erzählen Sie uns, woran Sie arbeiten.",
     getInTouch: "Kontakt aufnehmen",
     requestDemo: "Demo anfragen",
     language: "Sprache",
     tagline: "Klarheit in der Tinnitus-Versorgung.",
-    platform: "Eine fachlich geleitete digitale Gesundheitsplattform in Entwicklung.",
+    platform: "Software für die Hörversorgung, zurzeit in Entwicklung.",
     product: "Produkt",
     audiences: "Zielgruppen",
     company: "Unternehmen",
@@ -779,7 +786,7 @@ const de: Dict = {
   team: {
     eyebrow: "Unser Team",
     title: "Die Menschen hinter HermoHealth.",
-    description: "Lernen Sie das Gründungsteam und die Senior-Beratung kennen, die HermoHealth entwickeln, einen fachlich geleiteten Arbeitsbereich für die Tinnitus-Versorgung.",
+    description: "Lernen Sie das Gründungsteam und die Senior-Beratung kennen, die HermoHealth entwickeln, eine Software für die Tinnitus-Versorgung.",
     intro: "Drei Gründungsmitglieder mit Erfahrung in digitaler Gesundheit, Medizinprodukten sowie psychischer Gesundheit und Wohlbefinden, wissenschaftlich begleitet durch langjährige Forschung in der Audiologie. Alle arbeiten seit mehr als zwei Jahren an diesem Projekt.",
     portrait: "Porträt von",
     linkedin: "auf LinkedIn",
@@ -855,7 +862,7 @@ const de: Dict = {
     }
   },
   widgets: {
-    disclaimer: "Prototyp zur Veranschaulichung – keine klinischen Daten",
+    disclaimer: "Prototyp zur Veranschaulichung. Keine klinischen Daten.",
     art: {
       forms: [
         "Resonanz",

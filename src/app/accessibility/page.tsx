@@ -1,0 +1,3 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata = { title: 'Accessibility', description: 'Accessibility work and review status for the HermoHealth website.', alternates: { canonical: '/accessibility' } };
+export default function Accessibility() { return <main id="main-content" className="shell inner-page prose"><p className="eyebrow">Accessibility</p><h1>Accessibility is part of our work.</h1><p>We are building this website with keyboard access, readable content and responsive layouts in mind. An accessibility audit and a verified feedback contact route are required before public release.</p><p>This preview does not claim conformance or certification. The contact service is currently unavailable.</p></main>; }

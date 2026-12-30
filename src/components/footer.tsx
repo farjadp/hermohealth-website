@@ -4,7 +4,7 @@ import Link from 'next/link';
 const groups = [
   { title: 'Product', links: [['Technology', '/technology'], ['Care program', '/care-program'], ['Evidence', '/evidence']] },
   { title: 'Audiences', links: [['For clinicians', '/clinicians'], ['For patients', '/patients'], ['Research', '/research']] },
-  { title: 'Company', links: [['About', '/about'], ['Contact', '/contact']] },
+  { title: 'Company', links: [['About', '/about'], ['Team', '/team'], ['Contact', '/contact']] },
   { title: 'Information', links: [['Privacy', '/privacy'], ['Legal notice', '/legal'], ['Accessibility', '/accessibility']] }
 ];
 

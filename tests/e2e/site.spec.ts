@@ -9,6 +9,7 @@ const routes = [
   "/evidence",
   "/patients",
   "/about",
+  "/team",
   "/research",
   "/contact",
   "/privacy",

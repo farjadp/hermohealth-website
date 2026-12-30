@@ -5,6 +5,7 @@ export const routes = [
   { href: '/evidence', label: 'Evidence' },
   { href: '/patients', label: 'For patients' },
   { href: '/about', label: 'About' },
+  { href: '/team', label: 'Team' },
   { href: '/research', label: 'Research' },
   { href: '/contact', label: 'Contact' },
   { href: '/privacy', label: 'Privacy' },

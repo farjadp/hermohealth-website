@@ -11,6 +11,7 @@ const navigation = [
   { href: "/evidence", label: "Evidence" },
   { href: "/clinicians", label: "For clinicians" },
   { href: "/about", label: "About" },
+  { href: "/team", label: "Team" },
 ];
 
 export function Header() {

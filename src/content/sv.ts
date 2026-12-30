@@ -787,7 +787,7 @@ const sv: Dict = {
     people: [
       {
         role: "Grundare och vd",
-        bio: "Leder HermoHealth. Har mer än 10 års erfarenhet av digital hälsa och telemedicin, psykisk hälsa och välbefinnande samt medicinteknik."
+        bio: "Leder HermoHealth. Arbetar med digital hälsa, telemedicin och medicinteknik."
       },
       {
         role: "Medgrundare, forskning och utveckling",

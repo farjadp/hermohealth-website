@@ -787,7 +787,7 @@ const de: Dict = {
     people: [
       {
         role: "Gründung und Geschäftsführung (CEO)",
-        bio: "Leitet HermoHealth. Mehr als 10 Jahre Erfahrung in digitaler Gesundheit und Telemedizin, psychischer Gesundheit und Wohlbefinden sowie Medizinprodukten."
+        bio: "Leitet HermoHealth. Arbeitet in den Bereichen digitale Gesundheit, Telemedizin und Medizinprodukte."
       },
       {
         role: "Mitgründung, Forschung und Entwicklung",

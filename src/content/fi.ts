@@ -787,7 +787,7 @@ const fi: Dict = {
     people: [
       {
         role: "Perustaja ja toimitusjohtaja",
-        bio: "Johtaa HermoHealthia. Yli 10 vuoden kokemus digitaalisesta terveydestä ja etälääketieteestä, mielenterveydestä ja hyvinvoinnista sekä lääkinnällisistä laitteista."
+        bio: "Johtaa HermoHealthia. Työskentelee digitaalisen terveyden, etälääketieteen ja lääkinnällisten laitteiden parissa."
       },
       {
         role: "Perustajajäsen, tutkimus ja kehitys",

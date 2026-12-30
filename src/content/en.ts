@@ -271,7 +271,7 @@ const en = {
     intro: "Four founders with backgrounds in digital health, medical devices, and mental health and wellbeing. Each has worked on this project for more than two years.",
     portrait: "Portrait of", linkedin: "on LinkedIn", cta: "About HermoHealth",
     people: [
-      { role: "Founder and Chief Executive Officer", bio: "Leads HermoHealth. Has more than 10 years of experience in digital health and telemedicine, mental health and wellbeing, and medical devices." },
+      { role: "Founder and Chief Executive Officer", bio: "Leads HermoHealth. Works in digital health, telemedicine and medical devices." },
       { role: "Co-founder, Research and Development", bio: "Leads research and development. Has more than 10 years of experience in medical devices, digital health and telemedicine." },
       { role: "Co-founder and Chief Marketing Officer", bio: "Leads marketing. Has 3 to 5 years of experience in mental health and wellbeing." },
       { role: "Co-founder and Chief Operating Officer", bio: "Leads operations. Has more than 10 years of experience in digital health, telemedicine and medical devices." },

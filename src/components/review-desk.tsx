@@ -1,46 +1,28 @@
 "use client";
 import { useState } from "react";
+import { useI18n } from "./i18n";
 import { PreviewHeader } from "./visit-notes";
 
-const topics = [
-  {
-    name: "Work meetings",
-    before: "Regular daytime meetings",
-    after: "Meetings now span two shifts",
-    prompt: "How does the new shift pattern affect the original work plan?",
-  },
-  {
-    name: "Evenings at home",
-    before: "Quiet time after work",
-    after: "Evening routine unchanged",
-    prompt: "Does the earlier evening plan still fit the routine at home?",
-  },
-  {
-    name: "Plan rationale",
-    before: "Separate work and home notes",
-    after: "Work context needs review",
-    prompt: "Which reasons for separating work and home still apply?",
-  },
-];
-
 export function ReviewDesk() {
+  const { desk: text, workspace } = useI18n().t.widgets;
+  const topics = text.topics;
   const [chosen, setChosen] = useState([0]);
   const [review, setReview] = useState(false);
   return (
-    <section className="prototype review-desk" aria-label="Visit comparison">
-      <PreviewHeader title="Visit comparison" />
+    <section className="prototype review-desk" aria-label={text.region}>
+      <PreviewHeader title={text.bar} />
       <div className="case-body">
         <div className="case-id">
-          <span>Fictional case 01</span>
+          <span>{workspace.fictional}</span>
           <span aria-live="polite">
             <span key={chosen.length} className="selection-total">
-              {chosen.length} of 3 selected
+              {chosen.length} {workspace.of} 3 {text.selected}
             </span>
           </span>
         </div>
         {review ? (
           <div className="agenda" aria-live="polite">
-            <h3>Next visit agenda</h3>
+            <h3>{text.agenda}</h3>
             <ol>
               {topics.map(
                 (topic, i) =>
@@ -52,10 +34,10 @@ export function ReviewDesk() {
           </div>
         ) : (
           <fieldset>
-            <legend>What should we revisit?</legend>
+            <legend>{text.legend}</legend>
             <div className="compare-head" aria-hidden="true">
-              <span>First visit</span>
-              <span>Follow-up</span>
+              <span>{text.first}</span>
+              <span>{text.follow}</span>
             </div>
             {topics.map((topic, i) => (
               <label className="compare-line" key={topic.name}>
@@ -72,11 +54,11 @@ export function ReviewDesk() {
                 />
                 <strong>{topic.name}</strong>
                 <span>
-                  <b>First visit</b>
+                  <b>{text.first}</b>
                   {topic.before}
                 </span>
                 <span>
-                  <b>Follow-up</b>
+                  <b>{text.follow}</b>
                   {topic.after}
                 </span>
               </label>
@@ -90,10 +72,10 @@ export function ReviewDesk() {
               setReview(false);
             }}
           >
-            Reset
+            {text.reset}
           </button>
           <button disabled={!chosen.length} onClick={() => setReview(!review)}>
-            {review ? "Edit selection" : "Preview agenda →"}
+            {review ? text.edit : `${text.previewAgenda} →`}
           </button>
         </div>
       </div>

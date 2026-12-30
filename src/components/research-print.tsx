@@ -2,44 +2,12 @@
 import { useState } from "react";
 import { ToneDetail } from "./sound-details";
 import Link from "next/link";
-
-const questions = [
-  {
-    topic: "Repeatability",
-    steps: [
-      "Keep the setting and method consistent across two sessions.",
-      "Pair each observation with its repeat and a reference measurement.",
-      "Examine differences and document possible sources of variation.",
-    ],
-    question: "Would a second measurement agree with the first?",
-    method:
-      "We want to compare repeated measurements under the same conditions, then check them against an appropriate reference method.",
-  },
-  {
-    topic: "Usability",
-    steps: [
-      "Give a clinician the fictional case from the workspace preview.",
-      "Ask them to trace the work plan back to the first visit.",
-      "Record which parts of the reasoning were hard to locate.",
-    ],
-    question: "Can a clinician find the reason behind a plan?",
-    method:
-      "In a proposed usability study, clinicians would use fictional records to reconstruct a decision. We’d look for missing details and places where they lose the thread.",
-  },
-  {
-    topic: "Clinical value",
-    steps: [
-      "Discuss meaningful outcomes with patients and clinicians.",
-      "Agree on how and when an outcome would be assessed.",
-      "Review the study design and required approvals before any investigation.",
-    ],
-    question: "Which changes matter to the person receiving care?",
-    method:
-      "We want to work with clinicians and researchers to choose meaningful outcomes and agree on a study design before evaluating clinical benefit.",
-  },
-];
+import { useI18n } from "./i18n";
 
 export function ResearchPrint() {
+  const { t, to } = useI18n();
+  const text = t.widgets.research;
+  const questions = text.topics;
   const [active, setActive] = useState(0);
   const [protocol, setProtocol] = useState(false);
   const [stage, setStage] = useState(0);
@@ -48,7 +16,7 @@ export function ResearchPrint() {
     <section className="research" id="research">
       <div className="shell chapter">
         <div className="chapter-label">
-          04 / Research questions
+          04 / {text.label}
           <ToneDetail />
         </div>
         <div className="print-layout">
@@ -56,13 +24,13 @@ export function ResearchPrint() {
             {protocol ? (
               <section
                 className="protocol"
-                aria-label="Research protocol preview"
+                aria-label={text.region}
               >
                 <div className="sample-caption">
-                  Illustrative prototype concept — not clinical data
+                  {t.widgets.disclaimer}
                 </div>
                 <div className="case-id">
-                  <span>Draft study outline</span>
+                  <span>{text.draft}</span>
                   <span>0{stage + 1} / 03</span>
                 </div>
                 <div aria-live="polite" aria-atomic="true">
@@ -72,7 +40,7 @@ export function ResearchPrint() {
                   </p>
                 </div>
                 <div className="protocol-nav">
-                  {["Prepare", "Explore", "Review"].map((name, i) => (
+                  {text.stages.map((name, i) => (
                     <button
                       key={name}
                       aria-pressed={i === stage}
@@ -122,14 +90,14 @@ export function ResearchPrint() {
                 setStage(0);
               }}
             >
-              {protocol ? "← Back to artwork" : "Explore study outline →"}
+              {protocol ? `← ${text.back}` : `${text.explore} →`}
             </button>
           </div>
           <div className="inquiry">
             <div
               className="print-controls"
               role="group"
-              aria-label="Research topic"
+              aria-label={text.group}
             >
               {questions.map(({ topic }, i) => (
                 <button
@@ -150,14 +118,13 @@ export function ResearchPrint() {
                 <p>{item.method}</p>
               </div>
             </div>
-            <Link className="text-link" href="/evidence">
-              Review the evidence status ↗
+            <Link className="text-link" href={to("/evidence")}>
+              {text.link} ↗
             </Link>
           </div>
         </div>
         <p className="status">
-          HermoHealth is in development. Product-specific performance, safety
-          and clinical benefit still require evaluation.
+          {text.status}
         </p>
       </div>
     </section>

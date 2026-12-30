@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 
 import { drawEar } from "./ear";
-const forms = ["Resonance", "Interference", "Phase shift", "Listening"];
+import { useI18n } from "./i18n";
 const tau = Math.PI * 2;
 const { sin, cos } = Math;
 
@@ -85,6 +85,8 @@ function draw(
 }
 
 export function SoundField() {
+  const text = useI18n().t.widgets.art;
+  const forms = text.forms;
   const canvas = useRef<HTMLCanvasElement>(null);
   const clock = useRef(0);
   const [mode, setMode] = useState(3);
@@ -146,21 +148,21 @@ export function SoundField() {
       <figcaption>
         <button
           onClick={() => setPaused(!paused)}
-          aria-label={paused ? "Play animation" : "Pause animation"}
+          aria-label={paused ? text.play : text.pause}
         >
           {paused ? "▶" : "Ⅱ"}
         </button>
         <span aria-live="polite">
-          Fig. 0{((mode + 1) % forms.length) + 1} &nbsp; / &nbsp; {forms[mode]}
+          {text.fig} 0{((mode + 1) % forms.length) + 1} &nbsp; / &nbsp; {forms[mode]}
         </span>
         <button
-          aria-label="Previous artwork"
+          aria-label={text.prev}
           onClick={() => setMode((mode + forms.length - 1) % forms.length)}
         >
           ←
         </button>
         <button
-          aria-label="Next artwork"
+          aria-label={text.next}
           onClick={() => setMode((mode + 1) % forms.length)}
         >
           →

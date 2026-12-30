@@ -1,2 +1,0 @@
-import Link from 'next/link';
-export default function NotFound() { return <main id="main-content" className="shell inner-page error-page"><p className="eyebrow">Page not found</p><h1>We couldn’t find that page.</h1><p>The page may have moved or the address may be incomplete.</p><div className="hero-actions" style={{justifyContent:'center'}}><Link className="button button-primary" href="/">Go home</Link><Link className="button button-outline" href="/contact">Contact</Link></div></main>; }

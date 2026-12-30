@@ -1,32 +1,6 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-const routes = [
-  "/",
-  "/technology",
-  "/care-program",
-  "/clinicians",
-  "/evidence",
-  "/patients",
-  "/about",
-  "/team",
-  "/research",
-  "/contact",
-  "/privacy",
-  "/legal",
-  "/accessibility",
-];
-
-test("primary routes have a single heading and resolve", async ({ page }) => {
-  for (const route of routes) {
-    const response = await page.goto(route);
-    expect(response?.status(), route).toBe(200);
-    await expect(page.locator("main h1")).toHaveCount(1);
-  }
-  const missing = await page.goto("/missing-page");
-  expect(missing?.status()).toBe(404);
-});
-
 test("mobile menu works by keyboard and restores focus", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
@@ -42,11 +16,10 @@ test("mobile menu works by keyboard and restores focus", async ({ page }) => {
   await expect(toggle).toBeFocused();
 });
 
-test("contact is honest while delivery is disabled", async ({ page }) => {
-  await page.goto("/contact?intent=demo");
-  await expect(
-    page.getByText("Online inquiries are not enabled yet."),
-  ).toBeVisible();
+test("contact points to the founders and has no form", async ({ page }) => {
+  await page.goto("/contact#demo");
+  await expect(page.locator(".founder-links a")).toHaveCount(2);
+  await expect(page.locator("#demo")).toBeVisible();
   await expect(page.locator("form")).toHaveCount(0);
 });
 

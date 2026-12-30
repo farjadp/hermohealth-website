@@ -3,39 +3,12 @@ import { useState, useRef } from "react";
 import Link from "next/link";
 import { WaveDetail } from "./sound-details";
 import Image from "next/image";
-
-const steps = [
-  {
-    field: "First visit",
-    note: "Two settings came up in conversation — work meetings and quiet evenings at home.",
-    title: "Assess and understand",
-    description:
-      "Start with how the person describes their tinnitus. Keep that account alongside the clinician’s findings.",
-  },
-  {
-    field: "Plan review",
-    note: "The clinician kept work and home separate so each setting could be revisited.",
-    title: "Review and plan",
-    description:
-      "The clinician reviews possible sound plans with the patient and records why they chose a particular approach.",
-  },
-  {
-    field: "Discussion list",
-    note: "At the next visit, check whether the original work and home routines still apply.",
-    title: "Manage with guidance",
-    description:
-      "Agree on what to discuss next and which decisions need professional review.",
-  },
-  {
-    field: "Follow-up note",
-    note: "A new shift pattern came up. The previous evening routine is still on file.",
-    title: "Follow up",
-    description:
-      "Return to the previous plan, document changes and decide together what to revisit.",
-  },
-];
+import { useI18n } from "./i18n";
 
 export function CarePath() {
+  const { t, to } = useI18n();
+  const text = t.widgets.care;
+  const steps = text.steps;
   const [index, setIndex] = useState(0);
   const panels = useRef<Array<HTMLDetailsElement | null>>([]);
   const step = steps[index];
@@ -47,7 +20,7 @@ export function CarePath() {
   return (
     <section className="shell chapter" id="program">
       <div className="chapter-label">
-        01 / Care program
+        01 / {text.label}
         <WaveDetail />
       </div>
 
@@ -57,7 +30,7 @@ export function CarePath() {
             src="/images/portrait.webp"
             width={1536}
             height={1024}
-            alt="A woman beside a lake"
+            alt={text.alt}
             sizes="(max-width:760px) 90vw, 42vw"
           />
           <svg
@@ -80,7 +53,7 @@ export function CarePath() {
           </svg>
           <div className="path-note">
             <div className="sample-caption">
-              Illustrative prototype concept — not clinical data
+              {t.widgets.disclaimer}
             </div>
             <div aria-live="polite" aria-atomic="true">
               <div key={index} className="step-text">
@@ -91,12 +64,12 @@ export function CarePath() {
             <div
               className="path-track"
               role="group"
-              aria-label="Preview a care stage"
+              aria-label={text.group}
             >
               {steps.map((s, i) => (
                 <button
                   key={s.title}
-                  aria-label={`Preview ${s.title}`}
+                  aria-label={`${text.preview} ${s.title}`}
                   aria-pressed={i === index}
                   onClick={() => show(i)}
                 >
@@ -108,11 +81,10 @@ export function CarePath() {
         </div>
         <div>
           <h2>
-            It starts with <em>listening.</em>
+            {text.title[0]} <em>{text.title[1]}</em>
           </h2>
           <p>
-            What someone tells a clinician at the first visit can matter months
-            later. Here’s how we propose keeping that conversation going.
+            {text.text}
           </p>
           {steps.map((step, i) => (
             <details
@@ -133,8 +105,8 @@ export function CarePath() {
               <p>{step.description}</p>
             </details>
           ))}
-          <Link className="text-link" href="/care-program">
-            Explore the care program ↗
+          <Link className="text-link" href={to("/care-program")}>
+            {text.link} ↗
           </Link>
         </div>
       </div>

@@ -4,19 +4,18 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { barePath } from "@/lib/i18n";
+import { useI18n } from "./i18n";
+import { LanguageSwitch } from "./language-switch";
 
-const navigation = [
-  { href: "/technology", label: "Technology" },
-  { href: "/care-program", label: "Care program" },
-  { href: "/evidence", label: "Evidence" },
-  { href: "/clinicians", label: "For clinicians" },
-  { href: "/about", label: "About" },
-  { href: "/team", label: "Team" },
-];
+const navigation = ["technology", "care-program", "evidence", "clinicians", "about", "team"] as const;
+const mobileOnly = ["patients", "tinnitus", "research", "roadmap", "faq", "contact"] as const;
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const pathname = usePathname();
+  const { t, to } = useI18n();
+  const path = barePath(usePathname());
+  const current = (key: string) => (path === `/${key}` ? "page" : undefined);
   const button = useRef<HTMLButtonElement>(null);
   const firstLink = useRef<HTMLAnchorElement>(null);
   useEffect(() => {
@@ -38,9 +37,9 @@ export function Header() {
     <header className="site-header">
       <div className="header-inner shell">
         <Link
-          href="/"
+          href={to("/")}
           className="brand"
-          aria-label="HermoHealth home"
+          aria-label={t.common.home}
           onClick={() => setOpen(false)}
         >
           <Image
@@ -51,19 +50,16 @@ export function Header() {
             priority
           />
         </Link>
-        <nav className="desktop-nav" aria-label="Primary">
-          {navigation.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              aria-current={pathname === item.href ? "page" : undefined}
-            >
-              {item.label}
+        <nav className="desktop-nav" aria-label={t.common.primaryNav}>
+          {navigation.map((key) => (
+            <Link key={key} href={to(`/${key}`)} aria-current={current(key)}>
+              {t.labels[key]}
             </Link>
           ))}
         </nav>
-        <Link className="button button-primary header-cta" href="/contact">
-          Get in touch <span aria-hidden="true">↗</span>
+        <LanguageSwitch className="header-languages" />
+        <Link className="button button-primary header-cta" href={to("/contact")}>
+          {t.common.getInTouch} <span aria-hidden="true">↗</span>
         </Link>
         <button
           ref={button}
@@ -71,7 +67,7 @@ export function Header() {
           type="button"
           aria-controls="mobile-menu"
           aria-expanded={open}
-          aria-label={open ? "Close menu" : "Open menu"}
+          aria-label={open ? t.common.closeMenu : t.common.openMenu}
           onClick={() => setOpen(!open)}
         >
           <span />
@@ -82,33 +78,28 @@ export function Header() {
       <nav
         id="mobile-menu"
         className="mobile-nav"
-        aria-label="Mobile"
+        aria-label={t.common.mobileNav}
         hidden={!open}
       >
-        {navigation.map((item, index) => (
+        {[...navigation, ...mobileOnly].map((key, index) => (
           <Link
             ref={index === 0 ? firstLink : undefined}
-            key={item.href}
-            href={item.href}
+            key={key}
+            href={to(`/${key}`)}
             onClick={() => setOpen(false)}
-            aria-current={pathname === item.href ? "page" : undefined}
+            aria-current={current(key)}
           >
-            {item.label}
+            {t.labels[key]}
           </Link>
         ))}
-        <Link href="/patients" onClick={() => setOpen(false)}>
-          For patients
-        </Link>
-        <Link href="/research" onClick={() => setOpen(false)}>
-          Research
-        </Link>
         <Link
           className="button button-primary"
-          href="/contact?intent=demo"
+          href={to("/contact#demo")}
           onClick={() => setOpen(false)}
         >
-          Request a demo <span aria-hidden="true">→</span>
+          {t.common.requestDemo} <span aria-hidden="true">→</span>
         </Link>
+        <LanguageSwitch />
       </nav>
     </header>
   );

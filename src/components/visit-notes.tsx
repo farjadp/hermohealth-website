@@ -2,41 +2,13 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useI18n } from "./i18n";
 import "./workspace.css";
 import { OrbitMark } from "./sound-details";
 import { CurrentLines } from "./chapter-motion";
 
-const notes = [
-  {
-    name: "First visit",
-    title: "What brought us here?",
-    record:
-      "The conversation focused on listening at work and quiet evenings at home.",
-    next: "Compare the two settings at the plan review.",
-    reason:
-      "The initial discussion raised different questions for work and home. Keep both in view.",
-  },
-  {
-    name: "Plan review",
-    title: "What did we agree on?",
-    record:
-      "The clinician and the person reviewed sound options for each setting.",
-    next: "Revisit the reasoning behind the choices at follow-up.",
-    reason:
-      "Work and home were discussed separately because the first visit identified two distinct contexts.",
-  },
-  {
-    name: "Follow-up",
-    title: "What has changed?",
-    record:
-      "The conversation returned to the original plan. A new work schedule came up for discussion.",
-    next: "Review the work setting again with the clinician.",
-    reason:
-      "The earlier discussion assumed a different working day. The original evening notes are still available for comparison.",
-  },
-];
-
 export function PreviewHeader({ title }: { title: string }) {
+  const { t } = useI18n();
   return (
     <>
       <div className="app-bar">
@@ -49,12 +21,14 @@ export function PreviewHeader({ title }: { title: string }) {
         <span>{title}</span>
       </div>
       <p className="demo-label">
-        Illustrative prototype concept — not clinical data
+        {t.widgets.disclaimer}
       </p>
     </>
   );
 }
 export function Workspace({ start = 0 }: { start?: number }) {
+  const text = useI18n().t.widgets.workspace;
+  const notes = text.notes;
   const [index, select] = useState(start);
   const [forward, setForward] = useState(true);
   const [expanded, toggle] = useState(false);
@@ -65,18 +39,18 @@ export function Workspace({ start = 0 }: { start?: number }) {
     toggle(false);
   };
   return (
-    <section className="prototype" aria-label="Interactive workspace concept">
-      <PreviewHeader title="Workspace preview" />{" "}
+    <section className="prototype" aria-label={text.region}>
+      <PreviewHeader title={text.bar} />{" "}
       <div className="case-body">
         <div className="case-id">
-          <span>Fictional case 01</span>
-          <span>Visit {index + 1} of 3</span>
+          <span>{text.fictional}</span>
+          <span>{text.visit} {index + 1} {text.of} 3</span>
         </div>
         <div
           data-position={index}
           className="visit-switch"
           role="group"
-          aria-label="Choose a visit"
+          aria-label={text.choose}
         >
           {notes.map((n, i) => (
             <button
@@ -92,9 +66,9 @@ export function Workspace({ start = 0 }: { start?: number }) {
           <div className="turn-sheet" data-forward={forward} key={index}>
             <h3>{note.title}</h3>
             <dl>
-              <dt>Visit summary</dt>
+              <dt>{text.summary}</dt>
               <dd>{note.record}</dd>
-              <dt>Next discussion</dt>
+              <dt>{text.nextTalk}</dt>
               <dd>{note.next}</dd>
             </dl>
           </div>
@@ -102,10 +76,10 @@ export function Workspace({ start = 0 }: { start?: number }) {
         {expanded && <p className="context-note">{note.reason}</p>}
         <div className="demo-nav">
           <button aria-expanded={expanded} onClick={() => toggle(!expanded)}>
-            {expanded ? "Hide context" : "Show context"}
+            {expanded ? text.hide : text.show}
           </button>
           <button onClick={() => show((index + 1) % 3)}>
-            {index === 2 ? "Restart preview ↺" : "Next visit →"}
+            {index === 2 ? `${text.restart} ↺` : `${text.next} →`}
           </button>
         </div>
       </div>
@@ -114,23 +88,23 @@ export function Workspace({ start = 0 }: { start?: number }) {
 }
 
 export function VisitNotes() {
+  const { t, to } = useI18n();
+  const text = t.widgets.workspace;
   return (
     <section className="notebook" id="workspace">
       <div className="shell chapter">
-        <div className="chapter-label">02 / The workspace</div>
+        <div className="chapter-label">02 / {text.label}</div>
         <div className="folio">
           <div>
             <OrbitMark />
             <h2>
-              Where did we <em>leave off?</em>
+              {text.title[0]} <em>{text.title[1]}</em>
             </h2>
             <p>
-              At a follow-up visit, a clinician needs to know why a plan was
-              chosen. We’re designing a record that keeps that reasoning with
-              the plan.
+              {text.text}
             </p>
-            <Link className="text-link" href="/technology">
-              Inside the technology ↗
+            <Link className="text-link" href={to("/technology")}>
+              {text.link} ↗
             </Link>
           </div>
           <Workspace />

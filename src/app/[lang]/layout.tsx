@@ -1,0 +1,43 @@
+import type { Metadata } from "next";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { I18nProvider } from "@/components/i18n";
+import { getDict } from "@/content";
+import { langs } from "@/content/types";
+import { pageMetadata, preview, siteUrl } from "@/lib/site";
+import "@fontsource-variable/inter/index.css";
+import "../globals.css";
+import "../pages.css";
+
+type Props = { children: React.ReactNode; params: Promise<{ lang: string }> };
+
+export const generateStaticParams = () => langs.map((lang) => ({ lang }));
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lang, t } = getDict((await params).lang);
+  return {
+    ...pageMetadata(lang, "/", t.meta.title, t.meta.description),
+    metadataBase: new URL(siteUrl),
+    title: { default: t.meta.title, template: "%s | HermoHealth" },
+    twitter: { card: "summary_large_image" },
+    robots: preview ? { index: false, follow: false } : { index: true, follow: true },
+    manifest: "/manifest.webmanifest",
+    icons: { icon: "/favicon.ico", apple: "/icons/icon-192.png" },
+  };
+}
+
+export default async function RootLayout({ children, params }: Props) {
+  const { lang, t } = getDict((await params).lang);
+  return (
+    <html lang={lang}>
+      <body>
+        <I18nProvider value={{ lang, t: { common: t.common, labels: t.labels, widgets: t.widgets } }}>
+          <a className="skip-link" href="#main-content">{t.common.skip}</a>
+          <Header />
+          {children}
+          <Footer />
+        </I18nProvider>
+      </body>
+    </html>
+  );
+}

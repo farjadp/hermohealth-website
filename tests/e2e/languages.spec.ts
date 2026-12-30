@@ -102,3 +102,14 @@ test("articles carry structured data, and llms.txt lists them", async ({ page, r
   const index = await (await request.get("/llms.txt")).text();
   for (const key of articleKeys) expect(index).toContain(`/articles/${key})`);
 });
+
+test("the product section puts the chosen screen in the laptop", async ({ page }) => {
+  await page.goto("/");
+  const tabs = page.locator(".show-tabs button");
+  await expect(tabs).toHaveCount(4);
+  await expect(page.locator('.show-screen[data-place="0"] img')).toHaveAttribute("src", /radar/);
+  await tabs.nth(0).click();
+  await expect(tabs.nth(0)).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator('.show-screen[data-place="0"] img')).toHaveAttribute("src", /audiogram/);
+  await expect(page.locator("#product")).toContainText("Dr. Hamid Jalilvand");
+});

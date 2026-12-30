@@ -775,6 +775,27 @@ const fi: Dict = {
       }
     ]
   },
+  product: {
+    label: "Tuote",
+    title: ["Mittaa tinnitus.", "Muotoile ääni."],
+    text: "Neljä toisiinsa liittyvää näkymää vie klinikan ensimmäisestä kuulontutkimuksesta äänisuunnitelmaan. Jokainen vaihe on suunniteltu jatkamaan siitä, mihin edellinen päättyi.",
+    group: "Valitse näkymä",
+    note: "Prototyypin näkymiä HermoHealthin ulkoasussa, esimerkkitiedoilla.",
+    screens: [
+      { title: "Kuulontutkimus", body: "Katso molempia korvia rinnakkain. Audiogrammi tallentuu potilaan tietoihin.", alt: "Audiogramminäkymä, jossa on oikean ja vasemman korvan kuulokäyrät" },
+      { title: "Äänen sovitus", body: "Rakenna ihmisen kuulema ääni uudelleen 17 taajuuskaistalla, 63 hertsistä 20 kilohertsiin.", alt: "Äänen sovitusnäkymä, jossa on spektri ja 17-kaistainen taajuusmikseri" },
+      { title: "Tinnituskartta", body: "Merkitse äänen korkeus ja voimakkuus samaan karttaan, korva kerrallaan tai molemmille.", alt: "Tinnituskartta, jossa käyrät ympäröivät kohdetta 4 100 hertsin ja 52 prosentin kohdalla" },
+      { title: "Äänen muotoilu", body: "Suodata ääntä tinnitustaajuuden ympäriltä ja vertaa tulosta alkuperäiseen.", alt: "Äänen muotoilunäkymä, jossa ääneen on leikattu kapea aukko 4 100 hertsin kohdalle" },
+    ],
+    edgeTitle: "Mikä tekee HermoHealthista erilaisen",
+    edge: [
+      { title: "Suunnitelma alkaa mittauksesta", body: "Jokainen äänisuunnitelma on tarkoitus voida jäljittää kyseiseltä ihmiseltä mitattuun tinnitusprofiiliin." },
+      { title: "Ammattilainen päättää", body: "Ohjelmisto ehdottaa. Kuulon ammattilainen tarkistaa suunnitelman ja hyväksyy sen." },
+      { title: "Kuulokojetta ei tarvita", body: "Toimii selaimessa kuulokkeilla eikä ole sidottu mihinkään kuulokojemerkkiin." },
+      { title: "Samat tiedot alusta loppuun", body: "Kuulontutkimus, äänen sovitus, suunnitelma ja seuranta ovat samoissa potilastiedoissa eivätkä erillisissä ohjelmissa." },
+    ],
+    science: ["Toinen tekijä alustan taustalla olevassa tinnitusmallissa, joka julkaistiin Scientific Reports -lehdessä vuonna 2024.", "Toinen hakija joulukuussa 2025 jätetyssä kansainvälisessä patenttihakemuksessamme. Se koskee menetelmää, joka mittaa ja säätää sitten ääntä."],
+  },
   articles: {
     metaTitle: "Artikkeleita tinnituksesta: syyt, uni, äänet ja hoito", title: "Tinnitus selkokielellä.",
     description: "Kaksikymmentä lyhyttä artikkelia tinnituksesta ja kuulosta: syyt, uni, kuulontutkimus, hoidot, melu ja lapset. Lähteet mainitaan jokaisessa.",

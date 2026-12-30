@@ -775,6 +775,27 @@ const sv: Dict = {
       }
     ]
   },
+  product: {
+    label: "Produkten",
+    title: ["Mät tinnitusen.", "Forma ljudet."],
+    text: "Fyra sammanlänkade vyer tar kliniken från det första hörselprovet till en ljudplan. Varje steg är utformat för att bygga vidare på det förra.",
+    group: "Välj en vy",
+    note: "Vyer från prototypen i HermoHealths design, med exempeldata.",
+    screens: [
+      { title: "Hörselprov", body: "Se båda öronen sida vid sida. Audiogrammet sparas i patientens uppgifter.", alt: "Audiogram med hörselkurvor för höger och vänster öra" },
+      { title: "Ljudmatchning", body: "Återskapa ljudet som personen hör med 17 band från 63 Hz till 20 kHz.", alt: "Vy för ljudmatchning med spektrum och en frekvensmixer med 17 band" },
+      { title: "Tinnituskarta", body: "Markera tonhöjd och styrka på samma karta, för ett öra i taget eller båda.", alt: "Tinnituskarta med konturlinjer runt en punkt vid 4 100 hertz och 52 procents styrka" },
+      { title: "Ljuddesign", body: "Filtrera ett ljud runt tinnitusfrekvensen och jämför före och efter.", alt: "Vy för ljuddesign där ett smalt band vid 4 100 hertz har tagits bort ur ljudet" },
+    ],
+    edgeTitle: "Det här skiljer HermoHealth från andra",
+    edge: [
+      { title: "Planen börjar med en mätning", body: "Varje ljudplan ska gå att spåra tillbaka till den tinnitusprofil som mätts hos just den personen." },
+      { title: "Vårdgivaren har sista ordet", body: "Programmet föreslår. En hörselspecialist granskar planen och godkänner den." },
+      { title: "Ingen hörapparat behövs", body: "Det körs i webbläsaren med hörlurar och är inte bundet till något hörapparatsmärke." },
+      { title: "Samma uppgifter från början till slut", body: "Hörselprov, ljudmatchning, plan och uppföljning finns bland samma patientuppgifter i stället för i olika program." },
+    ],
+    science: ["Medförfattare till den tinnitusmodell som plattformen bygger på, publicerad i Scientific Reports 2024.", "Medsökande i vår internationella patentansökan från december 2025. Den gäller metoden som mäter och sedan justerar ljudet."],
+  },
   articles: {
     metaTitle: "Artiklar om tinnitus: orsaker, sömn, ljud och vård", title: "Tinnitus på vanlig svenska.",
     description: "Tjugo korta artiklar om tinnitus och hörsel: orsaker, sömn, hörselprov, behandling, buller och barn. Alla artiklar anger sina källor.",

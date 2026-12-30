@@ -775,6 +775,27 @@ const de: Dict = {
       }
     ]
   },
+  product: {
+    label: "Das Produkt",
+    title: ["Den Tinnitus messen.", "Den Klang formen."],
+    text: "Vier verbundene Ansichten führen die Praxis vom ersten Hörtest zum Klangplan. Jeder Schritt soll auf dem vorherigen aufbauen.",
+    group: "Ansicht wählen",
+    note: "Ansichten aus dem Prototyp im Design von HermoHealth, mit Beispieldaten.",
+    screens: [
+      { title: "Hörtest", body: "Beide Ohren nebeneinander sehen. Das Audiogramm wird in der Patientenakte gespeichert.", alt: "Audiogramm mit Hörkurven für das rechte und das linke Ohr" },
+      { title: "Klangabgleich", body: "Das gehörte Geräusch mit 17 Bändern von 63 Hz bis 20 kHz nachbilden.", alt: "Ansicht für den Klangabgleich mit Spektrum und Frequenzmischer mit 17 Bändern" },
+      { title: "Tinnitus-Karte", body: "Tonhöhe und Stärke auf einer Karte markieren, für jedes Ohr oder für beide.", alt: "Tinnitus-Karte mit Konturlinien um einen Punkt bei 4.100 Hertz und 52 Prozent Stärke" },
+      { title: "Klanggestaltung", body: "Einen Klang rund um die Tinnitusfrequenz filtern und vorher mit nachher vergleichen.", alt: "Ansicht zur Klanggestaltung, in der bei 4.100 Hertz ein schmales Band aus dem Klang entfernt ist" },
+    ],
+    edgeTitle: "Was HermoHealth unterscheidet",
+    edge: [
+      { title: "Der Plan beginnt mit einer Messung", body: "Jeder Klangplan soll sich auf das Tinnitusprofil zurückführen lassen, das bei dieser Person gemessen wurde." },
+      { title: "Die Fachkraft entscheidet", body: "Die Software schlägt vor. Eine Fachkraft für Hörversorgung prüft den Plan und gibt ihn frei." },
+      { title: "Kein Hörgerät nötig", body: "Läuft im Browser mit Kopfhörern und ist an keine Hörgerätemarke gebunden." },
+      { title: "Eine Akte von Anfang bis Ende", body: "Hörtest, Klangabgleich, Plan und Nachsorge liegen in derselben Patientenakte statt in getrennten Programmen." },
+    ],
+    science: ["Mitautor des Tinnitus-Modells, auf dem die Plattform beruht, 2024 in Scientific Reports veröffentlicht.", "Mitanmelder unserer internationalen Patentanmeldung vom Dezember 2025. Sie betrifft das Verfahren, das misst und danach den Klang anpasst."],
+  },
   articles: {
     metaTitle: "Artikel über Tinnitus: Ursachen, Schlaf, Klang, Hilfe", title: "Tinnitus, verständlich erklärt.",
     description: "Zwanzig kurze Artikel über Tinnitus und Hören: Ursachen, Schlaf, Hörtest, Therapien, Lärm und Kinder. Jeder Artikel nennt seine Quellen.",

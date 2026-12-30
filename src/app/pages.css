@@ -149,7 +149,6 @@
 .advisor .source-list li { border-color: #ffffff35; }
 .advisor .source-list li > span { color: #b6d4d1; }
 .advisor :focus-visible { outline-color: var(--ice); }
-.home-advisor { padding-top: clamp(20px, 3vw, 48px); }
 
 @media (max-width: 900px) {
   .advisor, .advisor-full { grid-template-columns: minmax(0, 1fr); }

@@ -286,6 +286,27 @@ const en = {
       { role: "Co-founder and Chief Operating Officer", bio: "Leads operations. Has more than 10 years of experience in digital health, telemedicine and medical devices." },
     ],
   },
+  product: {
+    label: "The product",
+    title: ["Measure the tinnitus.", "Shape the sound."],
+    text: "Four connected screens take a clinic from the first hearing test to a sound plan. Each step is designed to build on the one before it.",
+    group: "Choose a screen",
+    note: "Prototype screens in the HermoHealth design, with sample data.",
+    screens: [
+      { title: "Hearing test", body: "Read both ears side by side. The audiogram is saved in the patient record.", alt: "Audiogram screen with hearing curves for the right and the left ear" },
+      { title: "Sound matching", body: "Rebuild the sound a person hears with 17 bands from 63 Hz to 20 kHz.", alt: "Sound matching screen with a spectrum and a 17-band frequency mixer" },
+      { title: "Tinnitus map", body: "Place pitch and intensity on one map, for each ear or for both.", alt: "Tinnitus map with contour rings around a target at 4,100 hertz and 52 percent intensity" },
+      { title: "Sound design", body: "Filter a sound around the tinnitus frequency, then compare before and after.", alt: "Sound design screen with a narrow gap cut out of the sound at 4,100 hertz" },
+    ],
+    edgeTitle: "What sets HermoHealth apart",
+    edge: [
+      { title: "The plan starts from a measurement", body: "Each sound plan is built to trace back to the tinnitus profile measured for that person." },
+      { title: "A clinician has the last word", body: "The software suggests. A hearing-care professional reviews the plan and approves it." },
+      { title: "No hearing aid needed", body: "It runs in the browser with headphones and is not tied to any hearing-aid brand." },
+      { title: "One record, start to finish", body: "Hearing test, sound match, plan and follow-up are kept in the same patient record instead of in separate tools." },
+    ],
+    science: ["Co-author of the tinnitus framework behind the platform, published in Scientific Reports in 2024.", "Co-applicant of our international patent application, filed in December 2025, for the method that measures and then adjusts the sound."],
+  },
   articles: {
     metaTitle: "Tinnitus articles: causes, sleep, sound and care", title: "Tinnitus, explained in plain words.",
     description: "Twenty short articles about tinnitus and hearing: causes, sleep, hearing tests, therapies, noise and children. Every article lists its sources.",
